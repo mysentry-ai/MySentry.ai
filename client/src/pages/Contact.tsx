@@ -160,6 +160,8 @@ export const Contact = () => {
                         value={formData.name}
                         onChange={handleChange}
                         onBlur={handleBlur}
+                        aria-invalid={touched.name && Boolean(errors.name)}
+                        aria-describedby={touched.name && errors.name ? "contact-name-error" : undefined}
                         className={cn(
                           "w-full px-4 py-3 rounded-xl border outline-none transition-all bg-gray-50 h-12",
                           touched.name && errors.name 
@@ -175,7 +177,7 @@ export const Contact = () => {
                       )}
                     </div>
                     {touched.name && errors.name && (
-                      <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
+                      <p id="contact-name-error" className="text-red-500 text-xs mt-1 flex items-center gap-1">
                         <AlertCircle className="w-3 h-3" /> {errors.name}
                       </p>
                     )}
@@ -190,6 +192,8 @@ export const Contact = () => {
                         value={formData.email}
                         onChange={handleChange}
                         onBlur={handleBlur}
+                        aria-invalid={touched.email && Boolean(errors.email)}
+                        aria-describedby={touched.email && errors.email ? "contact-email-error" : undefined}
                         className={cn(
                           "w-full px-4 py-3 rounded-xl border outline-none transition-all bg-gray-50 h-12",
                           touched.email && errors.email 
@@ -205,7 +209,7 @@ export const Contact = () => {
                       )}
                     </div>
                     {touched.email && errors.email && (
-                      <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
+                      <p id="contact-email-error" className="text-red-500 text-xs mt-1 flex items-center gap-1">
                         <AlertCircle className="w-3 h-3" /> {errors.email}
                       </p>
                     )}
@@ -222,6 +226,8 @@ export const Contact = () => {
                       value={formData.subject}
                       onChange={handleChange}
                       onBlur={handleBlur}
+                      aria-invalid={touched.subject && Boolean(errors.subject)}
+                      aria-describedby={touched.subject && errors.subject ? "contact-subject-error" : undefined}
                       className={cn(
                         "w-full px-4 py-3 rounded-xl border outline-none transition-all bg-gray-50 h-12",
                         touched.subject && errors.subject 
@@ -237,7 +243,7 @@ export const Contact = () => {
                     )}
                   </div>
                   {touched.subject && errors.subject && (
-                    <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
+                    <p id="contact-subject-error" className="text-red-500 text-xs mt-1 flex items-center gap-1">
                       <AlertCircle className="w-3 h-3" /> {errors.subject}
                     </p>
                   )}
@@ -252,6 +258,8 @@ export const Contact = () => {
                       value={formData.message}
                       onChange={handleChange}
                       onBlur={handleBlur}
+                      aria-invalid={touched.message && Boolean(errors.message)}
+                      aria-describedby={touched.message && errors.message ? "contact-message-error" : undefined}
                       rows={5}
                       className={cn(
                         "w-full px-4 py-3 rounded-xl border outline-none transition-all bg-gray-50 resize-none",
@@ -268,7 +276,7 @@ export const Contact = () => {
                     )}
                   </div>
                   {touched.message && errors.message && (
-                    <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
+                    <p id="contact-message-error" className="text-red-500 text-xs mt-1 flex items-center gap-1">
                       <AlertCircle className="w-3 h-3" /> {errors.message}
                     </p>
                   )}
