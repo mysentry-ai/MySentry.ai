@@ -376,6 +376,7 @@ export default function Pricing() {
         <div className="inline-flex bg-white p-1.5 rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.08)] border border-[#E2E8F0]">
           <button
             onClick={() => setMode("b2c")}
+            aria-pressed={mode === "b2c"}
             className={cn(
               "flex items-center gap-2 px-6 md:px-8 py-3 rounded-full text-sm md:text-[15px] font-bold transition-all duration-300",
               mode === "b2c"
@@ -388,6 +389,7 @@ export default function Pricing() {
           </button>
           <button
             onClick={() => setMode("b2b")}
+            aria-pressed={mode === "b2b"}
             className={cn(
               "flex items-center gap-2 px-6 md:px-8 py-3 rounded-full text-sm md:text-[15px] font-bold transition-all duration-300",
               mode === "b2b"
@@ -454,6 +456,7 @@ export default function Pricing() {
                     <span className="text-[15px] font-semibold text-[#64748B]">Drag to adjust or type number:</span>
                   <input
                     type="number"
+                    aria-label="Number of Employees"
                     value={licenses}
                     min={2}
                     max={10000}
@@ -463,6 +466,7 @@ export default function Pricing() {
                   </div>
                   <input
                     type="range"
+                    aria-label="Number of Employees"
                     min={2}
                     max={500}
                     value={Math.min(licenses, 500)}
