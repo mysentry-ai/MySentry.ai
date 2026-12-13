@@ -488,8 +488,8 @@ export default function Pricing() {
             )}
 
             {/* Step 3/4: Billing Duration */}
-            <StepBlock stepNum={billingStepNum} title="Select Billing Duration">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <StepBlock stepNum={billingStepNum} title="Select Billing Duration" headingId="pricing-billing-duration-title">
+              <div role="group" aria-labelledby="pricing-billing-duration-title" className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <SelectCard
                   active={billing === "monthly"}
                   onClick={() => setBilling("monthly")}
@@ -590,10 +590,10 @@ export default function Pricing() {
 
 /* ─── Sub-components ─── */
 
-function StepBlock({ stepNum, title, children, id }: { stepNum: number; title: string; children: React.ReactNode; id?: string }) {
+function StepBlock({ stepNum, title, children, id, headingId }: { stepNum: number; title: string; children: React.ReactNode; id?: string; headingId?: string }) {
   return (
     <div id={id} className="scroll-mt-28 bg-white rounded-3xl p-8 shadow-[0_10px_30px_rgba(0,0,0,0.03)] border border-white/50">
-      <h2 className="text-lg font-bold text-[#0F172A] mb-6 flex items-center gap-3">
+      <h2 id={headingId} className="text-lg font-bold text-[#0F172A] mb-6 flex items-center gap-3">
         <span className="bg-[#DCFCE7] text-[#2E7D6F] w-7 h-7 rounded-full flex items-center justify-center text-sm font-extrabold">
           {stepNum}
         </span>
