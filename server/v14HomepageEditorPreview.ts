@@ -5,7 +5,9 @@ const sources = ["mysentry-home-screen-on-a-phone-held-in-hand", "mysentry-panic
 const names: Record<string, string> = { class: "className", srcset: "srcSet", fetchpriority: "fetchPriority" };
 const tags = (html: string) => Array.from(html.matchAll(/<img\b[^>]*>/g)).map(match => {
   const attrs = Object.fromEntries(Array.from(match[0].matchAll(/([^\s=<>/]+)="([^"]*)"/g)).map(m => [m[1], m[2]]));
-  const index = sources.findIndex(source => (attrs.src ?? "").includes(`/${source}-`));
+  const index = (attrs.class ?? "").split(/\s+/).includes("hero-people-photo")
+    ? 0
+    : sources.findIndex(source => (attrs.src ?? "").includes(`/${source}-`));
   return { tag: match[0], attrs, index, key: v14MockupKeys[index] };
 }).filter(image => image.index >= 0);
 
