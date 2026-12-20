@@ -157,6 +157,7 @@ export const Contact = () => {
                         type="text" 
                         id="name" 
                         name="name"
+                        autoComplete="name"
                         value={formData.name}
                         onChange={handleChange}
                         onBlur={handleBlur}
@@ -187,6 +188,7 @@ export const Contact = () => {
                         type="email" 
                         id="email" 
                         name="email"
+                        autoComplete="email"
                         value={formData.email}
                         onChange={handleChange}
                         onBlur={handleBlur}
