@@ -1,5 +1,9 @@
 const EXPLICIT_NOINDEX_PATHS = new Set([
   "/download",
+  "/nurses",
+  "/seniors",
+  "/families",
+  "/use-cases/family-safety-app",
   "/pricing-legacy",
   "/features/secure-route",
   "/integrations/oura-ring",

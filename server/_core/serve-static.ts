@@ -16,7 +16,7 @@ export function serveStatic(app: Express) {
   const preloadRoute = createRoutePreloader(distPath);
   const exactHomepagePath = path.resolve(
     distPath,
-    "mysentry-homepage-v17.html"
+    "mysentry-homepage-v14.html"
   );
   // A production artifact is immutable for the lifetime of this process.
   // Preserve the error path without an unhandled startup rejection.
@@ -67,13 +67,13 @@ export function serveStatic(app: Express) {
     try {
       const cleanPath = req.originalUrl.split("?")[0]; // strip query string
 
-      // The owner-supplied v17 homepage is a complete document with its own
+      // The owner-supplied V14 homepage is a complete document with its own
       // markup, CSS, and animation scripts. Its literal delivery is an explicit
       // requirement, so do not run it through HTML metadata replacement.
       // Canonical and crawl directives are retained as HTTP headers instead.
       if (cleanPath === "/") {
         if (!fs.existsSync(exactHomepagePath)) {
-          console.error("[Homepage] Missing required v17 static template");
+          console.error("[Homepage] Missing required V14 static template");
           return res
             .status(500)
             .type("text/plain")

@@ -118,7 +118,7 @@ describe("public source policy", () => {
 
     expect(hub).toContain("Choosing for myself");
     expect(hub).toContain("Choosing together");
-    expect(hub).toContain("not constant surveillance");
+    expect(hub).toContain("Family concern does not create a right to unrestricted location or wellness access.");
     expect(guide).toContain('id="individual-path"');
     expect(guide).toContain('id="family-path"');
     expect(guide).toContain("The older adult should remain part of every decision");
@@ -186,8 +186,8 @@ describe("public source policy", () => {
       "utf8"
     );
 
-    expect(growthPages).toContain("MySentry connects supported alerts, wellness context, trusted contacts, and eligible professional monitoring");
-    expect(growthPages).toContain("Feature operation depends on supported devices, app state, permissions, connectivity, plan, region, and service availability");
+    expect(growthPages).toContain("MySentry adds supported alerts, wellness context, and trusted contacts to the plan, subject to device, permissions, connectivity, and service requirements");
+    expect(growthPages).toContain("Check supported devices, app state, permissions, connectivity, plan, region, and service availability before relying on a workflow");
     expect(growthPages).toContain("does not replace employer policy");
     expect(growthPages).toContain("The Oura Ring page is explicitly Coming Soon");
     expect(growthPages).not.toMatch(/will always (?:detect|dispatch|protect|respond)|works everywhere/i);

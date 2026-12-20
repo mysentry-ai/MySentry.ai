@@ -243,6 +243,8 @@ const OuraRingIntegration = lazyPublicPage(
 const RingIntegration = lazyPublicPage(
   () => import("./pages/integrations/RingIntegration")
 );
+const AgingParents = lazyPublicPage(() => import("./pages/safety-for/AgingParents"));
+const PhoneAndWatchOwners = lazyPublicPage(() => import("./pages/safety-for/PhoneAndWatchOwners"));
 const LoneWorkerSafetyGuide = lazyPublicPage(
   () => import("./pages/guides/LoneWorkerSafetyGuide")
 );
@@ -311,6 +313,8 @@ function Router() {
       <Route path="/seniors" component={Seniors} />
       <Route path="/families" component={Families} />
       <Route path="/employers" component={Employers} />
+      <Route path="/safety-for/aging-parents" component={AgingParents} />
+      <Route path="/safety-for/phone-and-watch-owners" component={PhoneAndWatchOwners} />
       <Route path="/pricing" component={Pricing} />
       {/* Legacy pricing page preserved for future reactivation - hidden from navigation */}
       <Route path="/pricing-legacy" component={PricingLegacy} />

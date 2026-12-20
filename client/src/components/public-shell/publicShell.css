@@ -1,3 +1,5 @@
+@import url("/newsletter-v14.css");
+
 /*
  * Exact shared shell extraction from mysentry-homepage-v17.html, 2026-11-05.
  * Markup contract: unchanged #siteHeader header + .ring-marquee-banner under
@@ -1255,4 +1257,30 @@
     animation-iteration-count: 1 !important;
     transition-duration: .001ms !important;
   }
+}
+
+/* Active V14 homepage shell parity. These rules do not style page bodies. */
+.public-shell .topbar {
+  position: relative;
+  z-index: 90;
+  margin-top: var(--public-shell-header-height);
+  background: var(--blue);
+  color: #fff;
+  text-align: center;
+  font-family: "Proxima Nova", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  padding: 11px 18px;
+  -webkit-font-smoothing: antialiased;
+}
+.public-shell .topbar a {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 1px solid #ffffff70;
+  margin-left: 6px;
+}
+.public-shell .footer-brand img { height: 199px; }
+@media (max-width: 760px) {
+  .public-shell .topbar { font-size: 10px; padding: 9px 10px; }
 }

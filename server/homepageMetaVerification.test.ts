@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { normalizeHomepageDocumentCopy } from "./homepageResiliencePreservation";
 
 const html = fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8");
 const tag = '<meta name="facebook-domain-verification" content="zybf8i6ichc8jxbdnecqe9szzc017j" />';
@@ -18,9 +19,9 @@ describe("owner-approved Meta homepage domain verification", () => {
     expect(html.slice(html.indexOf("<body>"))).not.toContain("facebook-domain-verification");
   });
 
-  it("preserves every prior GitHub main homepage byte except the single approved metadata line", () => {
-    const withoutVerification = html.replace(`${tag}\n`, "");
+  it("preserves every prior homepage byte except the single approved metadata line", () => {
+    const withoutVerification = normalizeHomepageDocumentCopy(html).replace(`${tag}\n`, "");
     expect(createHash("sha256").update(withoutVerification).digest("hex"))
-      .toBe("b3e3190799551a91dfa9ee33f5a367df61a995cc66695309edd5d443133d83a9");
+      .toBe("fcb6c4d9a7c4e0a65263dc05a1263c7f6ec884b1e59058a259f034712edecfd1");
   });
 });

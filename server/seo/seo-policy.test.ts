@@ -100,7 +100,7 @@ describe("route-aware SEO rendering", () => {
     expect(meta.found).toBe(true);
     expect(meta.robots).toBe("index,follow");
     expect(meta.title).toContain("Family Caregivers");
-    expect(meta.description).toContain("individual and family paths");
+    expect(meta.description).toContain("individual and family MySentry service plans");
     expect(CANONICAL_REDIRECTS["/medical-alert-system-for-seniors"]).toBe(canonicalRoute);
     expect(CANONICAL_REDIRECTS["/who-we-protect/seniors"]).toBe(canonicalRoute);
     expect(CANONICAL_REDIRECTS["/safety-for/seniors-aging-in-place"]).toBe(canonicalRoute);

@@ -1,0 +1,1404 @@
+{
+  "baseline": "47660d71e19656e48daa6b6474008697671e46c5",
+  "files": {
+    "client/src/components/EmployerDemoModal.tsx": [
+      {
+        "before": "\n                Review supported alerts, permitted context, and eligible monitoring. Device, plan, permissions, and connectivity limits apply.\n              ",
+        "after": "\n                Connect worker alerts, chosen contacts and monitoring in one service. Plan, device, permission and connection requirements apply.\n              ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/components/IndustrySafetyPage.tsx": [
+      {
+        "before": "\"User-activated alerts, scheduled check-ins, eligible incident detection, and professional monitoring.\"",
+        "after": "\"Personal alerts, Safety Checks, supported-device signals and plan-based professional monitoring.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "`MySentry gives eligible ${industry.toLowerCase()} workers a configurable safety workflow that connects available panic triggers, permitted incident context, designated contacts, and 24/7 professional monitoring on supported devices.`",
+        "after": "`MySentry connects ${industry.toLowerCase()} worker alerts, permitted context and agreed contacts in one service, with 24/7 professional monitoring enabled in your plan and supported devices configured.`",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Employers need a practical way for eligible workers to signal that they want support and for designated contacts and professional monitoring to understand what happens next.\"",
+        "after": "\"Workers need a clear way to request help. Connect their alerts to agreed contacts and monitoring options alongside your workplace response procedures.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Configure Eligible Users\"",
+        "after": " \"Set Up Workers and Contacts\"",
+        "occurrences": 1
+      },
+      {
+        "before": "`MySentry connects eligible ${industry.toLowerCase()} workers to user-activated Panic Alarms, scheduled Safety Checks, supported-device incident detection, permission-based alert context, designated contacts, and 24/7 professional monitoring. After verification, monitoring can contact emergency services when appropriate.`",
+        "after": "`MySentry connects ${industry.toLowerCase()} worker alerts, Safety Checks, supported-device signals, permitted context and agreed contacts in one safety service. With monitoring included in your plan and enabled, agents review alerts. Emergency escalation follows verification and the applicable response process; dispatch and arrival are not guaranteed.`",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"An eligible worker installs MySentry on a currently supported device and completes the required setup.\"",
+        "after": "\n        \"Each worker installs MySentry on a currently supported device and completes the required setup.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"A worker can start a supported Panic Alarm or Safety Check. An eligible device-detected event may also begin a check-in.\"",
+        "after": "\n        \"Start a Panic Alarm or Safety Check with supported controls and completed setup. A supported-device signal starts a check-in when the configured event conditions are met.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Eligible 24/7 professional monitoring can review the available permitted context, attempt contact, and coordinate with designated contacts or emergency services when appropriate.\"",
+        "after": "\n        \"With monitoring included in the plan and enabled, agents review permitted alert context and attempt contact. Emergency escalation follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Eligible monitoring may review the context available for that alert.\"",
+        "after": "\n        \"With monitoring enabled in the plan, agents review permitted context received for that alert.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": "\n        \"Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " `How can MySentry support ${industry.toLowerCase()} workers?`",
+        "after": " `How does MySentry support ${industry.toLowerCase()} workers?`",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Eligible workers can use supported Panic Alarm and Safety Check controls. Compatible devices may also offer eligible fall or crash detection. An alert may include permitted location, audio, video, or account context when available.\"",
+        "after": " \"On a supported, configured setup, workers use Panic Alarm and Safety Checks to start an alert plan. Supported fall or crash signals follow configured event checks. Location, audio, video or account context depends on device support, permissions and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can an employer track workers continuously?\"",
+        "after": " \"What privacy boundaries apply to workforce use?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"If a worker can safely call 911 or local emergency services during an immediate emergency, they should follow the organization's approved procedure. MySentry adds configured alerts, context, contacts, and monitoring on supported setups.\"",
+        "after": " \"During an immediate emergency, call 911 or local emergency services directly when safe and able, following the organization's approved procedure. MySentry supports that plan through configured alerts, permitted context, contacts and monitoring options.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Currently supported phones and, for optional wearable features, an eligible watch configuration. Confirm exact compatibility before rollout.\"",
+        "after": " \"Currently supported phones and, for optional wearable features, a supported watch-phone configuration. Confirm exact compatibility before rollout.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Eligible workers may use available phone, watch, or configured voice controls to start a Panic Alarm.\"",
+        "after": " \"Start a Panic Alarm through supported phone, watch or configured voice controls, with the required device setup, permissions and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Teams can define designated contacts and internal procedures around eligible alerts without treating the service as a compliance guarantee.\"",
+        "after": " \"Agree designated contacts and internal response procedures around configured MySentry alerts. The service does not guarantee compliance.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/CompareHub.tsx": [
+      {
+        "before": "\n  \"What information can be shared, with whom, and under which permissions?\"",
+        "after": "\n  \"What information is shared, with whom, and under which permission settings?\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                MySentry connects supported device events and user-triggered Panic Alarms to configured contacts, permitted incident context, and eligible 24/7 professional monitoring. Each comparison explains the device, setup, permission, connectivity, plan, region, and service conditions that apply.\n              ",
+        "after": "\n                MySentry is a personal safety service that connects supported device events and user-triggered Panic Alarms to configured contacts and permitted incident context in one system. With 24/7 professional monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps. Any escalation to 911 follows verification and the applicable response process. Each comparison explains the device, setup, permission, connectivity, plan, region, and service conditions that apply. For immediate emergency help, contact local emergency services directly.\n              ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Employers.tsx": [
+      {
+        "before": " \"Use supported wearable wellness signals as additional context during an eligible alert. MySentry does not diagnose medical events or guarantee emergency-service response.\"",
+        "after": " \"With a supported wearable, setup complete, required permissions, and connectivity, wellness algorithms review supported signals as context during alerts. MySentry does not diagnose medical events or guarantee emergency-service response.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Eligible crash detection for delivery drivers and field agents may begin a safety check and configured alert workflow after a crash-like event.\"",
+        "after": " \"For delivery drivers and field agents, crash detection requires a supported device, completed setup, permissions, and connectivity. A crash-like event may begin the configured safety check and alert workflow; detection and alert delivery are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Meeting strangers in empty homes carries risk. Agents can trigger a silent alarm if they feel threatened during a showing.\"",
+        "after": " \"Meeting strangers in empty homes carries risk. With a supported device, panic alerts configured, permissions granted, and a network connection, agents trigger a silent alert when threatened during a showing.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"In noisy, busy warehouses, accidents happen. Ensure workers can signal for help even if they can't be heard over machinery.\"",
+        "after": " \"In noisy, busy warehouses, workers need a way to signal for help without being heard over machinery. Use panic alerts on supported devices with setup complete, required permissions, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Support drivers on long hauls with eligible crash detection and wearable wellness context. A possible crash may begin a configured safety check and alert workflow.\"",
+        "after": " \"For long-haul drivers, crash detection and wearable wellness context require supported devices, completed setup, permissions, and connectivity. A possible crash may begin the configured safety check and alert workflow; wellness signals are not a diagnosis.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Teachers and administrators can promptly alert security during campus emergencies or lockdowns with a single tap.\"",
+        "after": " \"During campus emergencies or lockdowns, teachers and administrators use single-tap panic alerts on supported, configured devices with required permissions and connectivity. Agree on who reviews alerts and coordinates security contact.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              A solo home visit, a changing client environment, and a route with weak signal each need a response plan. Decide who reviews an alert and how the worker can reach local help.\n            ",
+        "after": "\n              A solo home visit, a changing client environment, and a route with weak signal each need a response plan. Decide who reviews alerts and how workers reach local emergency help directly.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Review supported alert workflows for your industry alongside existing safety procedures, worker consent, and local emergency options.\n            ",
+        "after": "\n              For solo visits and field work, MySentry connects supported alerts, permitted context, and response coordination in one safety service alongside your safety procedures. With 24/7 professional monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps. Escalation to 911 follows verification and the applicable response process; dispatch and arrival are not guaranteed.\n            ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Families.tsx": [
+      {
+        "before": " \"Agree on contacts and a check-in plan before a drive. Eligible crash-like signals may start a Safety Check and configured alert workflow; detection and response are not guaranteed.\"",
+        "after": " \"Agree on contacts and a check-in plan before a drive. For crash-like signals to start a Safety Check and alert workflow, confirm device support, permissions, connectivity, and setup; detection and response are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Help a parent choose contacts, permissions, and supported alert features if they want your involvement. Eligible fall and wellness workflows supplement their care and local support.\"",
+        "after": " \"Help a parent choose contacts and permissions if they want your involvement. Fall and wellness workflows require supported devices and setup; wellness algorithms review supported signals without diagnosis, supplementing care and local support.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Supported, configured voice controls may start a Panic Alarm on an eligible device. Confirm permissions, connection, and device requirements, and keep another way to request help.\"",
+        "after": " \"Use supported, configured voice controls to start a Panic Alarm. Confirm device requirements, permissions, and connection, and keep another way to request help.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Before an evening dog walk, plan a Safety Check and keep supported Panic Alarm controls accessible. Chosen contacts and eligible monitoring may review a configured alert.\"",
+        "after": " \"Before an evening dog walk, plan a Safety Check and keep supported Panic Alarm controls accessible. Set up chosen contacts and alert permissions. With monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                Car crashes, falls, or medical issues can happen anytime. If they can't call you, how will you know they need help?\n              ",
+        "after": "\n                Car crashes, falls, or medical issues happen without warning. If they are unable to call you, how will you know they need help?\n              ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Start with check-ins, contacts, and permissions that fit your household. Detection, alert delivery, and emergency response are not guaranteed.\n            ",
+        "after": "\n              For school runs and care from a distance, MySentry's family safety service connects check-ins, chosen contacts, and permitted alert context in one system. Set up supported devices and permissions; detection, alert delivery, and emergency response are not guaranteed. Call local emergency services directly for immediate danger.\n            ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Females.tsx": [
+      {
+        "before": " \"Set a Safety Check for a date or meeting. If the check-in remains unresolved, an eligible alert workflow may notify configured contacts and monitoring.\"",
+        "after": " \"Set a Safety Check for a date or meeting. If a check-in remains unresolved, contact notification follows your configured alert process, subject to plan support, permissions, and connection.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"In an uncomfortable situation, use an available discreet Panic Alarm control. An eligible agent may review permitted context and coordinate next steps.\"",
+        "after": " \"In an uncomfortable situation, use a discreet Panic Alarm control supported and configured on your device. With monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Plan a Safety Check before walking to your car. A scheduled Automated Call can offer a reason to step away from an uncomfortable encounter; it is not an emergency call.\"",
+        "after": " \"Plan a Safety Check before walking to your car. Schedule an Automated Call to give yourself a reason to step away from an uncomfortable encounter; it is not an emergency call.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Before meeting a buyer or seller, plan a Safety Check and choose contacts. An unresolved check-in may continue the eligible alert workflow with the context you permit.\"",
+        "after": " \"Before meeting a buyer or seller, plan a Safety Check and choose contacts. If a check-in remains unresolved, the configured alert process uses context you permit, subject to plan support and connection.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"For a late bus or train, plan a Safety Check and chosen contacts. During an eligible alert, monitoring may review available permitted context; connection and settings matter.\"",
+        "after": " \"For a late bus or train, plan a Safety Check and choose contacts. With monitoring included in your plan and enabled, agents review permitted alert context; device support, settings, and connection determine what reaches them.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Keep prescribed care and direct emergency options in your plan. Supported wearable wellness signals can add informational context, but MySentry does not diagnose a medical emergency.\"",
+        "after": " \"Keep prescribed care and direct emergency options in your plan. With a supported wearable set up and connected, wellness signals add informational context; MySentry does not diagnose a medical emergency.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              A walk to the car, a late trip home, or a client meeting needs a plan you can use. Decide how to start an alert, who may receive it, and what to do if your phone has no signal.\n            ",
+        "after": "\n              A walk to the car, a late trip home, or a client meeting needs a practical plan. Decide how to start an alert, which contacts to notify, and what to do if your phone has no signal.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                Location alone does not resolve an unsafe situation. Chosen contacts and eligible monitoring may review an alert and permitted context, but response is not guaranteed.\n              ",
+        "after": "\n                Location alone does not resolve an unsafe situation. With monitoring included in your plan and enabled, agents review permitted alert context. Escalation to 911 follows verification and the applicable response process; dispatch and arrival are not guaranteed.\n              ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              MySentry adds a configurable safety workflow so you can prepare for solo activities without promising that every incident will be prevented or resolved.\n            ",
+        "after": "\n              MySentry connects personal alerts, Safety Checks, and chosen contacts in one safety service for solo activities. It does not promise to prevent or resolve every incident.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Supported personal alerts, eligible device detection, and Safety Checks for the situations you choose to prepare for.\"",
+        "after": " \"Plan personal alerts and Safety Checks around your supported devices. Device detection depends on supported signals, configuration, and connection.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Nurses.tsx": [
+      {
+        "before": " \"A nurse safety app can provide a user-activated alert, check-in workflow, trusted contacts, and other supported safety tools. It should supplement, not replace, employer policies, security teams, training, supervision, or emergency procedures.\"",
+        "after": " \"On supported devices with the required plan, setup, permissions, and connection, a nurse safety app supports user-activated alerts, check-ins, and trusted contacts. It should supplement, not replace, employer policies, security teams, training, supervision, or emergency procedures.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"What can MySentry share during an alert?\"",
+        "after": " \"What does MySentry share during an alert?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Available context depends on the feature, device, settings, permissions, app state, plan, and connection. It may include location and other supported alert information. Continuous family or employer access to private wellness data is not implied.\"",
+        "after": " \"During an alert, MySentry shares supported location and incident context when your device and plan support sharing, the required settings and permissions are enabled, and the app state and network connection support delivery. Continuous family or employer access to private wellness data is not implied.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Plan personal alerts and Safety Checks around solo visits and commutes. Chosen contacts and eligible 24/7 monitoring may review permitted context alongside workplace procedures.\"",
+        "after": "\"Plan alerts and Safety Checks for solo visits and commutes. With monitoring included in your plan and enabled, agents review permitted context alongside workplace procedures.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "What MySentry can add to a nurse safety plan",
+        "after": "One personal safety service for solo visits and commutes",
+        "occurrences": 1
+      },
+      {
+        "before": "\n            MySentry helps a nurse start an alert, run a timed Safety Check, involve selected contacts, share permitted incident context, and connect an eligible event to 24/7 professional monitoring on supported phones and watch configurations. It works alongside workplace controls, clinical care, and local emergency procedures.\n          ",
+        "after": "\n            MySentry is a personal safety service that connects your alerts, timed Safety Checks, selected contacts, and permitted incident context in one system on supported phones and watch configurations. With professional monitoring included in your plan and enabled, agents review alert context and coordinate next steps 24/7. Escalation to 911 follows verification and the applicable response process. Use the service alongside workplace controls, clinical care, and local emergency procedures.\n          ",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Home visits, mobile assignments, and isolated areas can place a nurse beyond immediate support.\"",
+        "after": " \"During home visits, mobile assignments, and work in isolated areas, immediate support is not always close by.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "Fit the app to the safety procedure",
+        "after": "Fit the service to the safety procedure",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Pricing.tsx": [
+      {
+        "before": "\n  \"Eligible 24/7 Professional Monitoring\"",
+        "after": "\n  \"24/7 Professional Monitoring When Included in Your Plan and Enabled\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n  \"Eligible Essential Safety Features\"",
+        "after": "\n  \"Essential Safety for Supported, Configured Devices\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                  I would like to schedule a live product demo with an expert.\n                ",
+        "after": "\n                  I would like to schedule a live service demo with an expert.\n                ",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Supported safety tools and wellness signals, trusted contacts, and eligible monitoring that may review permitted alert context.\"",
+        "after": "\"When you need help, MySentry connects supported alerts, wellness signals, and trusted contacts in one service. With monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                Availability depends on plan, supported device, permissions, connectivity, region, and third-party services. Delivery, escalation, and arrival are not guaranteed. MySentry is not a medical device or a substitute for calling 911 or local emergency services.\n              ",
+        "after": "\n                Service depends on your plan, supported device, setup, permissions, connectivity, region, and third-party services. Escalation to 911 follows verification and the applicable response process. Delivery, escalation, dispatch, and arrival are not guaranteed. MySentry is not a medical device. In an emergency, call 911 or local emergency services directly.\n              ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/Seniors.tsx": [
+      {
+        "before": " \"No. An older adult can review and choose MySentry for themselves. A family member, caregiver, friend, neighbor, or other trusted person may also help compare options when the older adult wants that support.\"",
+        "after": " \"No. Review and choose MySentry for yourself, or ask a family member, caregiver, friend, neighbor, or other trusted person to help compare options.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"No. Supported-device detection can miss an event or activate when no emergency exists. It depends on eligible hardware, how it is carried or worn, app state, settings, permissions, connectivity, and event conditions.\"",
+        "after": " \"No. A supported device might miss a fall or trigger an alert when no emergency exists. Detection depends on hardware that supports it, how it is carried or worn, app state, settings, permissions, connectivity, and event conditions.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"MySentry adds configured alerts, supported wellness context, trusted contacts, and eligible professional monitoring to the older adult's wider plan. Clinical care, prescribed devices, home modifications, transportation, supervision, and community support keep their own important roles.\"",
+        "after": " \"MySentry's safety service connects configured alerts, supported wellness context, and trusted contacts with professional monitoring when it is included in the plan and enabled. Clinical care, prescribed devices, home modifications, transportation, supervision, and community support keep their own important roles.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Choose based on who needs a separate license, who should be a trusted contact, which devices are eligible, and how the household wants to coordinate. Review the pricing page for current plan terms, license totals, billing options, and eligibility.\"",
+        "after": " \"Choose based on who needs a separate license, who should be a trusted contact, which phones and optional wearables support MySentry, and how the household wants to coordinate. Review the pricing page for current plan terms, license totals, billing options, and eligibility.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"An eligible user may start the configured alert workflow from an available phone or supported control when able.\"",
+        "after": " \"When you are able to activate it, start an alert from a phone or control that supports MySentry, with the alert workflow configured, required permissions enabled, and connectivity in place.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A timed check-in can support a planned walk, appointment, errand, or other activity when the user chooses to schedule it.\"",
+        "after": " \"Schedule a timed check-in for a planned walk, appointment, errand, or other activity as part of your safety plan.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Eligible device configurations may detect certain events, but detection is not guaranteed and should never be the only plan.\"",
+        "after": " \"Event detection requires a device that supports it and the detection settings enabled. It depends on app state, permissions, connectivity, and event conditions. Detection is not guaranteed; keep another way to get help.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                Start a supported alert or plan a Safety Check. Your chosen contacts and eligible professional monitoring may review the details you permit as part of your independent-living plan.\n              ",
+        "after": "\n                Connect your alerts and chosen contacts through MySentry's safety service. With monitoring in your plan and enabled, agents review permitted alert context.\n              ",
+        "occurrences": 1
+      },
+      {
+        "before": "What MySentry can add to an aging-in-place plan",
+        "after": "What MySentry adds to an aging-in-place plan",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Choose trusted contacts, confirm your supported setup, then start an alert or schedule a check-in. Permitted incident context may help contacts and eligible monitoring coordinate next steps. MySentry supplements clinical care, prescribed devices, home modifications, transportation, and local support; it does not guarantee a response.\n            ",
+        "after": "\n              MySentry is a safety service that connects your alerts, trusted contacts, and professional monitoring in one system. Choose contacts, confirm your supported setup, then start an alert or schedule a check-in. With monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps. MySentry supplements clinical care, prescribed devices, home modifications, transportation, and local support; it does not guarantee a response.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Confirm that your phone and optional wearable are eligible.\"",
+        "after": "\"Confirm that your phone and optional wearable support MySentry and that required settings and permissions are enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "Possible MySentry layers",
+        "after": "Your MySentry service setup",
+        "occurrences": 1
+      },
+      {
+        "before": "Use only the tools that fit the person.",
+        "after": "Set up the service to fit the person.",
+        "occurrences": 1
+      },
+      {
+        "before": "\n                Current feature behavior depends on the plan, device, software, permissions, settings, app state, connectivity, region, and service availability.\n              ",
+        "after": "\n                Service behavior depends on the plan, device, software, permissions, settings, app state, connectivity, region, and service availability.\n              ",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/compare/WearableSafetyComparison.tsx": [
+      {
+        "before": " \"Your Apple Watch can detect a fall. Who helps coordinate what happens next?\"",
+        "after": " \"Your Apple Watch detects some falls. Who helps coordinate what happens next?\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Keep Apple's native safety features on. MySentry supplements them with eligible watch events, configured voice panic, chosen contacts, permitted phone context, and eligible 24/7 professional monitoring in one safety plan.\"",
+        "after": "\n    \"Keep Apple's native safety features on. MySentry connects supported watch events, voice panic, your people and permitted context in one service, with monitoring enabled in your plan.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Apple Watch already provides useful safety tools. Apple says Fall Detection can show an alert after a hard fall and can contact emergency services and Medical ID emergency contacts after its documented immobility sequence. A wearer can also start Emergency SOS from the side button.\"",
+        "after": "\n    \"Apple Watch already provides useful safety tools. Apple documents Fall Detection alerts after detected hard falls, emergency-service calls, and notifications to Medical ID emergency contacts after its immobility sequence when calling requirements are met. The wearer also has Emergency SOS through the side button.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Apple Watch can detect some hard falls and contact emergency services after its no-response sequence. Automatic fall calling requires Wrist Detection.\"",
+        "after": "\n    \"Apple documents detection of some hard falls and emergency calls after its no-response sequence. Automatic fall calling requires Wrist Detection and the documented settings and connection.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Emergency SOS can call local emergency services and notify Medical ID emergency contacts with location when its requirements are met.\"",
+        "after": "\n    \"Emergency SOS calls local emergency services and notifies Medical ID emergency contacts with location when Apple's calling and connection requirements are met.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"On a supported Apple Watch and iPhone setup, MySentry receives eligible Apple fall outcomes and starts its own configured Panic Alarm workflow. MySentry also analyzes supported wellness readings against a personal baseline, gives the wearer several ways to ask for help, and connects the event to family and eligible 24/7 professional monitoring.\"",
+        "after": "\n    \"On a supported Apple Watch and iPhone setup, MySentry receives supported Apple fall outcomes and starts its configured Panic Alarm workflow. The service analyzes supported wellness readings against a personal baseline, gives the wearer several ways to ask for help, and connects the event to family. With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"A configured voice command can trigger the MySentry Panic Alarm when the wearer cannot reach the phone or watch.\"",
+        "after": "\n    \"A configured voice command triggers the MySentry Panic Alarm on supported devices when assistant settings, permissions, device state, and connectivity support voice activation, even when the wearer cannot reach the phone or watch.\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n    \"An active online Panic Alarm can share live location, phone battery level, and permitted phone audio or video when enabled.\"",
+        "after": "\n    \"During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n    \"Configured family members and responders can receive alerts through MySentry on iOS or Android.\"",
+        "after": "\n    \"Configured family members and responders receive MySentry alerts on supported iOS or Android phones with the required permissions and connectivity.\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n    \"The 24/7 monitoring team can review an eligible event and, after verification, contact emergency services, including 911, when appropriate.\"",
+        "after": "\n    \"With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context. Any escalation to emergency services, including 911, follows verification and the applicable response process.\"",
+        "occurrences": 2
+      },
+      {
+        "before": " \"Apple detects an eligible fall outcome, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.\"",
+        "after": " \"MySentry receives a supported Apple fall outcome on a configured watch and phone setup, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"MySentry receives an eligible Apple fall outcome and connects it to the configured MySentry Panic Alarm workflow.\"",
+        "after": " \"With a supported Apple Watch and iPhone setup, MySentry receives supported Apple fall outcomes and connects them to the configured Panic Alarm workflow.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"The wearer can use Apple's fall alert or start Emergency SOS from the watch.\"",
+        "after": " \"The wearer uses Apple's fall alert or starts Emergency SOS from the watch under Apple's documented settings and connection requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"The wearer can trigger MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command.\"",
+        "after": " \"The wearer starts MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command, with the required device settings, permissions, and connectivity.\"",
+        "occurrences": 2
+      },
+      {
+        "before": " \"Apple can notify Medical ID emergency contacts after an emergency call when its requirements are met.\"",
+        "after": " \"Apple notifies Medical ID emergency contacts after an emergency call when its documented requirements are met.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A MySentry family can include iOS and Android members, with configured responders receiving alerts and authorized context through one safety workflow.\"",
+        "after": " \"Add iOS and Android family members on supported phones to one MySentry safety workflow. Configured responders receive alerts and authorized context when permissions and connectivity support it.\"",
+        "occurrences": 2
+      },
+      {
+        "before": " \"Apple can share location with emergency services and emergency contacts during supported native emergency flows.\"",
+        "after": " \"Apple shares location with emergency services and emergency contacts during native emergency flows under its documented setup and connection requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"MySentry can share live location, phone battery level, and permitted phone audio or video during an eligible online Panic Alarm when enabled.\"",
+        "after": " \"During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.\"",
+        "occurrences": 4
+      },
+      {
+        "before": " \"Apple's native features can call emergency services directly under Apple's documented conditions.\"",
+        "after": " \"Apple's native features call emergency services directly under Apple's documented conditions.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"When enabled and included in the plan, eligible alerts can reach 24/7 professional monitoring. After verification, monitoring can contact emergency services when appropriate. Delivery and response are not guaranteed.\"",
+        "after": " \"With monitoring included in the plan and enabled, the 24/7 team reviews permitted context from online Panic Alarms. Any emergency-service escalation follows verification and the applicable response process. Delivery and response are not guaranteed.\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n        \"Apple Watch provides the fall signal and native emergency actions. MySentry adds a connected workflow around that signal: hands-free panic options, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.\"",
+        "after": "\n        \"Apple Watch provides the fall signal and native emergency actions. MySentry connects supported events, configured voice panic, supported wellness analysis, mixed-device family alerts, and permitted live context in one service. With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context; any emergency-service escalation follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can I trigger MySentry if I cannot reach my phone or watch?\"",
+        "after": " \"How do I trigger MySentry if I cannot reach my phone or watch?\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n        \"A configured voice command can trigger the MySentry Panic Alarm on a supported setup. This gives the wearer another way to ask for help when their hands are occupied or a device is out of reach. Voice behavior depends on the supported assistant, device state, permissions, connectivity, and setup.\"",
+        "after": "\n        \"Use a configured voice command to trigger the MySentry Panic Alarm on a supported setup when your hands are occupied or a device is out of reach. Voice activation depends on the supported assistant, device state, permissions, connectivity, and setup.\"",
+        "occurrences": 2
+      },
+      {
+        "before": " \"Can family members use Android if the wearer uses an iPhone and Apple Watch?\"",
+        "after": " \"Does MySentry support Android family members when the wearer uses an iPhone and Apple Watch?\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Yes. A MySentry family can include members and responders using iOS or Android. The wearer can use a supported Apple Watch and iPhone while configured family members receive MySentry alerts and authorized context on their supported phones.\"",
+        "after": "\n        \"Yes. Add family members and responders using supported iOS or Android phones. With a supported Apple Watch and iPhone setup, the wearer's configured family members receive MySentry alerts and authorized context when permissions and connectivity support it.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"An eligible Panic Alarm alerts MySentry's 24/7 professional monitoring team. After the event is verified, monitoring can contact emergency services, including 911, when appropriate. Actual contact and response depend on the event, available context, account setup, connectivity, region, and service availability.\"",
+        "after": "\n        \"With monitoring included in your plan and enabled, online Panic Alarms go to MySentry's 24/7 monitoring team. Any escalation to emergency services, including 911, follows verification and the applicable response process. Contact and response depend on the event, context received, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.\"",
+        "occurrences": 2
+      },
+      {
+        "before": "\n        \"No. Apple says falls can be missed and high-impact activity can trigger a false alert. Follow Apple's cancellation instructions for native alerts. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.\"",
+        "after": "\n        \"No. Apple says some falls go undetected and high-impact activity sometimes triggers a false alert. Follow Apple's cancellation instructions for native alerts. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Your Galaxy Watch can send an SOS. Who keeps the whole safety plan connected?\"",
+        "after": " \"Your Galaxy Watch has SOS. Who keeps the whole safety plan connected?\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Keep Samsung's native safety features on. MySentry supplements them with supported watch events, configured voice panic, chosen contacts, permitted phone context, and eligible 24/7 professional monitoring in one safety plan.\"",
+        "after": "\n    \"Keep Samsung's native safety features on. MySentry connects supported watch events, voice panic, your people and permitted context in one service, with monitoring enabled in your plan.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Samsung Galaxy Watch already provides useful safety tools. Samsung says supported models can offer hard-fall detection, SOS messages, assigned emergency contacts, location sharing, and configured emergency calls. Available settings vary by watch, phone, provider, software, and location.\"",
+        "after": "\n    \"Samsung Galaxy Watch already provides useful safety tools. Samsung documents hard-fall detection, SOS messages, assigned emergency contacts, location sharing, and configured emergency calls on supported models. Settings vary by watch, phone, provider, software, and location.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Samsung says supported Galaxy Watch models can notify assigned emergency contacts after a detected hard fall.\"",
+        "after": "\n    \"Samsung documents notifications to assigned emergency contacts after a detected hard fall on supported Galaxy Watch models with fall detection and contacts configured.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Samsung safety settings can include Emergency SOS, emergency calls, medical information, and location sharing.\"",
+        "after": "\n    \"Samsung documents Emergency SOS, emergency calls, medical information, and location sharing settings, with options depending on the watch, phone, provider, software, and location.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Supported watch controls can start SOS. Enable hard-fall detection in Galaxy Wearable with the watch connected, and select contacts and calling options.\"",
+        "after": "\n    \"Start SOS through supported watch controls with Samsung's documented setup and connection in place. Enable hard-fall detection in Galaxy Wearable with the watch connected, and select contacts and calling options.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"Samsung says high-impact activities can sometimes register as a fall.\"",
+        "after": "\n    \"Samsung says high-impact activities sometimes register as a fall.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n    \"On a supported Samsung Galaxy Watch and Android setup, MySentry uses supported Samsung Health APIs and wearable signals for its configured fall and wellness workflows. MySentry adds multiple panic options, family and responder coordination, permitted incident context, and eligible 24/7 professional monitoring.\"",
+        "after": "\n    \"On a supported Samsung Galaxy Watch and Android setup, MySentry uses supported Samsung Health APIs and wearable signals for its configured fall and wellness workflows. The service connects panic options, family and responders, and permitted incident context. With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A supported Samsung fall event or wellness event qualifies, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.\"",
+        "after": " \"A supported Samsung fall event meets configured post-impact checks, a wellness event meets confirmation conditions, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"On supported Samsung configurations, MySentry uses watch motion signals and post-impact checks to connect a qualifying event to its Panic Alarm workflow.\"",
+        "after": " \"On supported Samsung configurations, MySentry uses watch motion signals and connects an event to its configured Panic Alarm workflow when post-impact checks are met.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"The wearer can start Samsung's configured SOS request from supported watch controls.\"",
+        "after": " \"The wearer starts Samsung's configured SOS request from supported watch controls with the documented connection in place.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Samsung can notify assigned emergency contacts through configured native SOS and fall settings.\"",
+        "after": " \"Samsung notifies assigned emergency contacts through configured native SOS and fall settings on supported watch and phone setups.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Samsung can send location and configured SOS information to assigned contacts on supported setups.\"",
+        "after": " \"Samsung sends location and configured SOS information to assigned contacts on supported setups with the documented connection in place.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Samsung's native settings can place a configured emergency call or contact assigned people, depending on the model and setup.\"",
+        "after": " \"Samsung's native settings place a configured emergency call or contact assigned people under the model's documented setup and connection requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Galaxy Watch provides native fall and SOS tools. MySentry adds a connected workflow around supported events: hands-free panic options, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.\"",
+        "after": "\n        \"Galaxy Watch provides native fall and SOS tools. MySentry connects supported events, configured voice panic, supported wellness analysis, mixed-device family alerts, and permitted live context in one service. With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context; any emergency-service escalation follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can family members use iPhone if the wearer uses Android and Galaxy Watch?\"",
+        "after": " \"Does MySentry support iPhone family members when the wearer uses Android and Galaxy Watch?\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Yes. A MySentry family can include members and responders using iOS or Android. The wearer can use a supported Samsung Galaxy Watch and Android phone while configured family members receive MySentry alerts and authorized context on their supported phones.\"",
+        "after": "\n        \"Yes. Add family members and responders using supported iOS or Android phones. With a supported Samsung Galaxy Watch and Android phone setup, the wearer's configured family members receive MySentry alerts and authorized context when permissions and connectivity support it.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"No system detects every fall. Samsung notes that high-impact activity can trigger a false alert. Follow Samsung's model-specific cancellation instructions for native SOS. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.\"",
+        "after": "\n        \"No system detects every fall. Samsung notes that high-impact activity sometimes triggers a false alert. Follow Samsung's model-specific cancellation instructions for native SOS. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"The wearer can confirm safety, ask for help, or let the configured no-response workflow continue.\"",
+        "after": " \"Choose to confirm safety or ask for help through the supported controls, or let the configured no-response workflow continue.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"MySentry can share live location, phone battery level, and permitted phone audio or video when enabled and available.\"",
+        "after": " \"During an online Panic Alarm on a supported setup, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Family and monitoring can be alerted\"",
+        "after": " \"Alerts connect family and monitoring\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Configured contacts and eligible 24/7 professional monitoring can receive the event when the plan, permissions, and connections support it.\"",
+        "after": " \"Configured contacts receive alerts with the required permissions and connectivity. The 24/7 team reviews permitted context when monitoring is included in the plan and enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Verified escalation can reach emergency services\"",
+        "after": " \"Emergency escalation follows verification\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": " \"Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " provides valuable wrist-based safety features. MySentry connects supported events to family, permitted incident context, and eligible 24/7 professional monitoring.",
+        "after": " provides wrist-based safety features. MySentry connects supported events, family and permitted context, with monitoring enabled in your plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "A supported watch event can begin a MySentry workflow",
+        "after": "From supported watch events to configured MySentry workflows",
+        "occurrences": 1
+      },
+      {
+        "before": "The watch remains an important safety tool. MySentry adds the people, context, wellness workflow, and professional monitoring that help the event move beyond one device.",
+        "after": "MySentry is a safety service that connects supported watch events and wellness analysis, your chosen responders, and permitted phone context in one system. With monitoring included in your plan and enabled, the 24/7 team reviews permitted alert context and coordinates next steps.",
+        "occurrences": 1
+      },
+      {
+        "before": "iOS and Android can stay in the same plan",
+        "after": "One family plan for supported iOS and Android phones",
+        "occurrences": 1
+      },
+      {
+        "before": "The wearer needs a supported Apple Watch and iPhone or Galaxy Watch and Android setup. Responders can use supported iOS or Android phones. Confirm each person's device, permissions, and plan; mixed-device family use does not mean every watch-phone pairing works.",
+        "after": "The wearer needs a supported Apple Watch and iPhone or Galaxy Watch and Android setup. Responders use supported iOS or Android phones. Confirm each person's device, permissions, and plan; mixed-device family use does not mean every watch-phone pairing works.",
+        "occurrences": 1
+      },
+      {
+        "before": "Help can start even when the watch does not detect a fall",
+        "after": "Ask for help even when the watch does not detect a fall",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Share live location and permitted phone audio or video during an eligible online Panic Alarm when enabled.\"",
+        "after": " \"Share live location and permitted phone audio or video during an active online Panic Alarm when enabled on the supported setup.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Eligible alerts reach a 24/7 team that can verify the event and contact emergency services when appropriate.\"",
+        "after": " \"With monitoring included in the plan and enabled, the 24/7 team reviews permitted alert context. Any emergency escalation follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "Watch features and MySentry compatibility can change. Read the current manufacturer instructions and confirm your MySentry device, plan, region, and monitoring eligibility before enrolling.",
+        "after": "Watch features and MySentry compatibility depend on current device and software support. Read the current manufacturer instructions and confirm your MySentry device, plan, region, and monitoring setup before enrolling.",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/guides/SeniorSafetyPlanningGuide.tsx": [
+      {
+        "before": "\"Changes in mobility, balance, vision, hearing, medication, memory, or living arrangements can affect how an older adult prepares for everyday risks.\"",
+        "after": "\"Changes in mobility, balance, vision, hearing, medication, memory, or living arrangements affect how an older adult prepares for everyday risks.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"A senior safety plan is a written, consent-based plan for reducing avoidable hazards, organizing contacts and medical information, preparing emergency steps, and choosing appropriate support. MySentry can add supported-device fall checks, a user-activated Panic Alarm, Safety Checks, trusted contacts, supported wellness context, and professional monitoring. It is not a medical device or a substitute for clinical care.\"",
+        "after": "\"A senior safety plan is a written, consent-based plan for reducing avoidable hazards, organizing contacts and medical information, preparing emergency steps, and choosing appropriate support. MySentry supports that plan as one connected safety service, linking supported-device fall checks, a user-activated Panic Alarm, Safety Checks, and supported wellness context with trusted contacts and professional monitoring. Monitoring requires a plan that includes it and enabled setup. It is not a medical device or a substitute for clinical care.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"If technology is included, confirm that the older adult can and wants to use the supported device, permissions, charging routine, and connection it requires.\"",
+        "after": "\n        \"If technology is included, confirm that the older adult is willing and able to use the supported device and manage its required permissions, charging routine, and connection.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"An eligible monitoring agent may attempt contact and coordinate with trusted contacts or emergency services when appropriate.\"",
+        "after": "\n        \"With monitoring included in your plan and enabled, agents review permitted alert context, attempt contact, and coordinate next steps with trusted contacts or emergency services. Escalation to 911 follows verification and the applicable response process; dispatch and arrival are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can family members monitor wellness data continuously?\"",
+        "after": " \"Does MySentry give family members continuous access to wellness data?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A currently supported smartphone and, for optional wearable features, an eligible watch configuration. Confirm compatibility before enrollment.\"",
+        "after": " \"A currently supported smartphone and, for optional wearable features, a supported watch-phone configuration. Confirm compatibility before enrollment.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"An eligible device may identify a fall-like event and begin a safety check, but no system detects every event.\"",
+        "after": " \"Fall checks use a supported device to identify fall-like events and begin a safety check, subject to how it is carried or worn, app state, settings, permissions, connectivity, and event conditions. No system detects every event.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/industries/HomeHealthcare.tsx": [
+      {
+        "before": "\"A supplemental personal-safety workflow for eligible home healthcare teams, including supported Panic Alarm, Safety Checks, device signals, and monitoring availability.\"",
+        "after": "\"MySentry connects home healthcare teams' supported alerts, permitted context, and contacts in one supplemental safety service. Monitoring requires a plan that includes it and must be enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Solo home visits can leave a nurse out of sight. Household conditions can change during a visit. Travel between appointments can cross weak-signal areas. Before rollout, agree on worker consent, agency contacts, escalation responsibilities, and a separate backup procedure.\"",
+        "after": "\"During solo home visits, nurses work out of sight of colleagues. Household conditions sometimes change during a visit. Some routes between appointments cross weak-signal areas. Before rollout, agree on worker consent, agency contacts, escalation responsibilities, and a separate backup procedure.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/integrations/AppleWatchIntegration.tsx": [
+      {
+        "before": "\"Your Apple Watch can detect some hard falls and call for help. You may still want a second way to trigger an alert, a shared plan for family members on iOS or Android, and professionals who can review an eligible event when you cannot explain what happened.\"",
+        "after": "\"Apple Watch supports detection of some hard falls and emergency calls under Apple's setup and connectivity requirements. A second alert trigger, a shared plan for family on iOS or Android, and professional review when you cannot explain what happened still need coordination.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"A watch is most useful when the people around it know what to do next. MySentry connects supported Apple events and user triggers to one configured response workflow.\"",
+        "after": "\"When an alert starts, the people around you need a shared next step. MySentry is a safety service connecting supported Apple events and your triggers to family and professional monitoring in one configured response system. Monitoring requires inclusion in your plan and activation.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Apple Watch supplies valuable native Fall Detection and Emergency SOS. MySentry adds hands-free voice panic, supported wellness analysis, live location and permitted phone audio or video, mixed iOS and Android family alerts, and eligible 24/7 professional monitoring. After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": "\"Apple Watch supplies valuable native Fall Detection and Emergency SOS. MySentry adds hands-free voice panic on supported setups, supported non-medical wellness analysis, live location and permitted phone audio or video, and mixed iOS and Android family alerts. With monitoring included in your plan and enabled, the 24/7 team reviews permitted alert context and coordinates next steps. Contacting emergency services, including 911, follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Apple produces an eligible fall outcome, supported wellness readings qualify, or the wearer starts MySentry from the watch, phone, phone shake, supported button action, or configured voice command.\"",
+        "after": "\n        \"Apple supplies a fall outcome on a supported configuration, supported wellness readings meet the configured confirmation conditions, or the wearer starts MySentry from the watch, phone, phone shake, supported button action, or configured voice command.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Configured contacts and eligible 24/7 professional monitoring can receive the event when plan, permissions, and connections support it.\"",
+        "after": "\n        \"With the required plan, permissions, and connections, MySentry sends the event to configured contacts and to the 24/7 monitoring team when monitoring is included in your plan and enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Live location, phone battery level, and permitted phone audio or video can be shared during an eligible online Panic Alarm when enabled.\"",
+        "after": "\n        \"During an online Panic Alarm, MySentry shares live location, phone battery level, and phone audio or video with the required plan, permissions, and sharing settings enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": "\n        \"Contacting emergency services, including 911, follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"The wearer can confirm safety or request help when able.\"",
+        "after": "\n        \"When able, the wearer has the option to confirm safety or request help.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Configured family members or responders can receive the supported alert and authorized context on iOS or Android.\"",
+        "after": "\n        \"MySentry sends supported alerts and authorized context to configured family members or responders on supported iOS or Android phones, with required permissions and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"The 24/7 professional monitoring team can review the eligible event and available context.\"",
+        "after": "\n        \"With monitoring included in your plan and enabled, the 24/7 team reviews permitted event context and coordinates next steps.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"After verification, monitoring can contact emergency services when appropriate for the situation.\"",
+        "after": "\n        \"Contacting emergency services follows verification and the applicable response process for the situation.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Family members on iOS or Android and eligible 24/7 professional monitoring can participate in one configured response plan.\"",
+        "after": "\n        \"One configured response plan connects family on supported iOS or Android phones and 24/7 professional monitoring when it is included in your plan and enabled. Permissions and connectivity govern alert sharing.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Apple Watch supplies the native fall signal and direct Apple emergency actions. MySentry adds voice panic, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.\"",
+        "after": " \"Apple Watch supplies the native fall signal and direct Apple emergency actions. MySentry connects voice panic on supported setups, supported non-medical wellness analysis, mixed-device family alerts, live location and permitted phone context in one service. With monitoring included in your plan and enabled, the 24/7 team reviews permitted context and coordinates next steps, with escalation following verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can I trigger MySentry when I cannot reach my phone or watch?\"",
+        "after": " \"How do I trigger MySentry when I cannot reach my phone or watch?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A configured voice command can trigger the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.\"",
+        "after": " \"A configured voice command triggers the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can my Android family members receive MySentry alerts?\"",
+        "after": " \"How do my Android family members receive MySentry alerts?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Yes. The wearer can use a supported Apple Watch and iPhone while configured family members or responders use MySentry on supported iOS or Android phones.\"",
+        "after": " \"The wearer uses a supported Apple Watch and iPhone while configured family members or responders use MySentry on supported iOS or Android phones. Alert sharing requires the configured plan, permissions, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Apple provides the native Fall Detection engine. On a supported configuration, MySentry receives an eligible Apple fall outcome and connects it to the configured MySentry Panic Alarm, family, and monitoring workflow.\"",
+        "after": " \"Apple provides the native Fall Detection engine. On a supported configuration with the required permissions and connectivity, MySentry connects Apple's fall outcome to the configured Panic Alarm, family, and monitoring workflow. Professional monitoring requires inclusion in your plan and activation.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"An eligible Panic Alarm alerts MySentry's 24/7 professional monitoring team. After verification, monitoring can contact emergency services, including 911, when appropriate. Actual contact and response depend on the event, available context, account setup, connectivity, region, and service availability.\"",
+        "after": " \"With 24/7 monitoring included in your plan and enabled, a supported Panic Alarm alerts MySentry's professional monitoring team. Contacting emergency services, including 911, follows verification and the applicable response process. Actual contact and response depend on the event, permitted context, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A currently supported Apple Watch, watchOS version, and eligible iPhone. Confirm exact requirements before enrollment.\"",
+        "after": " \"A currently supported Apple Watch, watchOS version, and supported iPhone. Confirm exact requirements before enrollment.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal.\"",
+        "after": " \"Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal. For immediate danger, contact local emergency services directly.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Configured family, permitted phone context, and eligible 24/7 professional monitoring can participate in the same MySentry event.\"",
+        "after": " \"With required permissions and connectivity, MySentry connects configured family and permitted phone context in the same event. The 24/7 monitoring team joins that response when included in your plan and enabled.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/integrations/RingIntegration.tsx": [
+      {
+        "before": " \"Camera Context During Eligible Alerts\"",
+        "after": " \"Camera Context During Panic Alarms\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Selected Ring camera context may support an eligible active Panic Alarm when permitted and available. Camera context is not part of every event.\"",
+        "after": " \"During an active Panic Alarm, selected Ring camera context depends on support for that alert, a connected camera, and your account, camera, and sharing permissions. Camera context is not part of every event.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Combine Ring home-camera context with MySentry's user-activated Panic Alarm, supported-device detection, wellness signals, trusted contacts, and eligible monitoring.\"",
+        "after": " \"MySentry connects supported Ring camera context, your user-activated Panic Alarm, supported-device detection, nonmedical wellness signals, and trusted contacts in one safety service. With 24/7 professional monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps. Any 911 escalation follows verification and the applicable response process. For immediate danger, contact local emergency services directly.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Review the current Ring App Store listing during enrollment. Pricing, billing, eligible plans, supported devices, and promotional terms are controlled by the active offer and can change.\"",
+        "after": " \"Review the current Ring App Store listing during enrollment. Pricing, billing, plan requirements, supported devices, and promotional terms follow the active offer.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Why can't I see my Ring camera in MySentry?\"",
+        "after": " \"Why is my Ring camera missing from MySentry?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can my emergency contacts always see my Ring camera?\"",
+        "after": " \"Do my emergency contacts always see my Ring camera?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"No. Camera context is not available in every event or as continuous contact access. Eligible Panic Alarm context depends on integration support, camera availability, and the account, camera, and sharing permissions you enable.\"",
+        "after": " \"No. Camera context is not part of every event or continuous contact access. Panic Alarm camera context depends on support for that alert, camera connectivity, and the account, camera, and sharing permissions you enable.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Connect eligible Ring camera context to a MySentry Panic Alarm workflow. When supported and permitted, selected camera context may help the monitoring team understand an active alert.\n            ",
+        "after": "\n              Bring personal safety and home security into one connected service. With supported Ring cameras linked and permissions enabled, camera context joins your MySentry alert.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Current pricing, eligible plans, supported devices, and promotional terms are confirmed in the Ring App Store during enrollment.\n            ",
+        "after": "\n              Confirm pricing, plan requirements, supported devices and promotional terms in the Ring App Store during enrollment.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": " Review the active Ring App Store listing before enrollment. Pricing, billing, plan eligibility, device support, account linking, and promotional terms can change.\n            ",
+        "after": " Review the active Ring App Store listing before enrollment. Pricing, billing, plan eligibility, device support, account linking, and promotional terms follow the active offer.\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Link Eligible Accounts and Devices\"",
+        "after": " \"Link Your Ring Account and Camera\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Review camera permissions and supported live streaming for eligible active Panic Alarms. Camera context depends on availability and camera view.\"",
+        "after": " \"Review camera permissions and supported live streaming for active Panic Alarms. Streaming depends on support for that alert, camera connectivity, and camera view.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              Ring + MySentry Features\n            ",
+        "after": "\n              Ring + MySentry Service\n            ",
+        "occurrences": 1
+      },
+      {
+        "before": "\n              \"A MySentry plan eligible under the current Ring listing\"",
+        "after": "\n              \"A MySentry plan that meets the requirements in the current Ring listing\"",
+        "occurrences": 1
+      }
+    ],
+    "client/src/pages/integrations/SamsungGalaxyWatchIntegration.tsx": [
+      {
+        "before": "\"Your Galaxy Watch can provide useful hard-fall and SOS tools. You may still want a second way to trigger an alert, a shared plan for family members on iOS or Android, and professionals who can review an eligible event when you cannot explain what happened.\"",
+        "after": "\"Your Galaxy Watch provides useful hard-fall and SOS tools. You may still want a second way to trigger an alert, a shared plan for family on iOS or Android, and professional review of permitted alert context when you cannot explain what happened. Professional review requires monitoring in your plan and enabled in your setup.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"A watch is most useful when the people around it know what to do next. MySentry connects supported Samsung events and user triggers to one configured response workflow.\"",
+        "after": "\"A watch is most useful when the people around it know what to do next. MySentry is a service that connects supported Samsung events and your alert triggers to one configured response system, with permitted context for family responders and professional review when monitoring is included in your plan and enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\"Samsung Galaxy Watch supplies useful native fall and SOS features. MySentry adds hands-free voice panic, supported wellness analysis, live location and permitted phone audio or video, mixed iOS and Android family alerts, and eligible 24/7 professional monitoring. After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": "\"Samsung Galaxy Watch supplies useful native fall and SOS features. MySentry's service connects hands-free voice panic and supported wellness analysis to one response system with live location, permitted phone audio or video, and family alerts across iOS and Android. These functions require supported devices, setup, permissions, and connectivity. With 24/7 monitoring included in your plan and enabled, agents review permitted alert context and coordinate next steps. Escalation to emergency services, including 911, follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"A supported Samsung fall or wellness event qualifies, or the wearer starts MySentry from the watch, phone, phone shake, supported button action, or configured voice command.\"",
+        "after": "\n        \"A supported Samsung fall or wellness event meets the configured alert conditions, or the wearer starts MySentry from the watch, phone, phone shake, supported button action, or configured voice command.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Configured contacts and eligible 24/7 professional monitoring can receive the event when plan, permissions, and connections support it.\"",
+        "after": "\n        \"MySentry sends the supported alert to configured contacts when the required permissions and connections are in place, and to 24/7 professional monitoring when it is included in your plan and enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Live location, phone battery level, and permitted phone audio or video can be shared during an eligible online Panic Alarm when enabled.\"",
+        "after": "\n        \"During an online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on a supported setup.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"After verification, monitoring can contact emergency services, including 911, when appropriate.\"",
+        "after": "\n        \"Escalation to emergency services, including 911, follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"The wearer can confirm safety or request help when able.\"",
+        "after": "\n        \"When able, the wearer chooses whether to confirm safety or request help.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Configured family members or responders can receive the supported alert and authorized context on iOS or Android.\"",
+        "after": "\n        \"MySentry sends supported alerts and authorized context to configured family members or responders on supported iOS or Android phones, subject to permissions, app state, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"The 24/7 professional monitoring team can review the eligible event and available context.\"",
+        "after": "\n        \"With monitoring included in your plan and enabled, the 24/7 professional monitoring team reviews permitted alert context to coordinate next steps.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"After verification, monitoring can contact emergency services when appropriate for the situation.\"",
+        "after": "\n        \"Escalation to emergency services follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n        \"Family members on iOS or Android and eligible 24/7 professional monitoring can participate in one configured response plan.\"",
+        "after": "\n        \"Family members on supported iOS or Android phones and 24/7 professional monitoring share one configured response plan when monitoring is included in your plan and enabled, with required permissions and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Galaxy Watch supplies native hard-fall and SOS tools. MySentry adds voice panic, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.\"",
+        "after": " \"Galaxy Watch supplies native hard-fall and SOS tools. MySentry's service connects voice panic, supported wellness analysis, mixed-device family alerts, live location, and permitted phone context to one response system. With monitoring included in your plan and enabled, the 24/7 team reviews permitted alert context and coordinates next steps; escalation follows verification and the applicable response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can I trigger MySentry when I cannot reach my phone or watch?\"",
+        "after": " \"How do I trigger MySentry when I cannot reach my phone or watch?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A configured voice command can trigger the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.\"",
+        "after": " \"A configured voice command triggers the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Can my iPhone family members receive MySentry alerts?\"",
+        "after": " \"Do my iPhone family members receive MySentry alerts?\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Yes. The wearer can use a supported Galaxy Watch and Android phone while configured family members or responders use MySentry on supported iOS or Android phones.\"",
+        "after": " \"Yes. Use a supported Galaxy Watch and Android phone, and configure family members or responders in MySentry on supported iOS or Android phones. Alert delivery requires the relevant permissions, app state, and connectivity.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"On a supported configuration, MySentry uses supported Samsung Health APIs and watch signals for its fall and wellness workflows, then connects a qualifying event to the configured MySentry Panic Alarm, family, and monitoring response.\"",
+        "after": " \"On a supported configuration, MySentry uses supported Samsung Health APIs and watch signals for its fall and wellness workflows, then connects events that meet the configured alert conditions to your Panic Alarm response and family. Professional review requires monitoring in your plan and enabled.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"An eligible Panic Alarm alerts MySentry's 24/7 professional monitoring team. After verification, monitoring can contact emergency services, including 911, when appropriate. Actual contact and response depend on the event, available context, account setup, connectivity, region, and service availability.\"",
+        "after": " \"With monitoring included in your plan and enabled, a Panic Alarm alerts MySentry's 24/7 professional monitoring team, subject to the required app state, permissions, and connectivity. Escalation to emergency services, including 911, follows verification and the applicable response process. Actual contact and response depend on the event, permitted context, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"A currently supported Samsung Galaxy Watch, software version, and eligible Android phone. Confirm exact requirements before enrollment.\"",
+        "after": " \"A currently supported Samsung Galaxy Watch, software version, and supported Android phone. Confirm exact requirements before enrollment.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal.\"",
+        "after": " \"Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal. In an emergency, contact local emergency services directly.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Configured family, permitted phone context, and eligible 24/7 professional monitoring can participate in the same MySentry event.\"",
+        "after": " \"Configured family responders and the 24/7 professional monitoring team review permitted context within the same MySentry event when monitoring is included in your plan and enabled, with required permissions and connectivity.\"",
+        "occurrences": 1
+      }
+    ],
+    "shared/seo/route-meta.ts": [
+      {
+        "before": "\n      \"Never face an emergency alone. MySentry connects safety alerts to trusted family members and eligible 24/7 professional monitoring. Explore plans and get the app.\"",
+        "after": "\n      \"MySentry connects personal safety alerts, your chosen people and plan-based 24/7 monitoring in one service. Review setup and service requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"See how MySentry alerts can begin, which context may be shared, how eligible monitoring works, and which device, permission, connectivity, and service limits apply.\"",
+        "after": "\n      \"See how MySentry connects your alert plan, permitted incident context, chosen contacts and plan-based monitoring. Review device, setup and connection needs.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review current MySentry plan information, eligible Ring offers, billing routes, supported features, device requirements, and service limitations before enrolling.\"",
+        "after": "\n      \"Choose a MySentry safety service plan for yourself or your family. Review monitoring, Ring account requirements, billing and supported devices before enrolling.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Explore partner opportunities with MySentry for personal safety, supported wearable wellness context, and eligible workforce programs.\"",
+        "after": "\n      \"Explore partnerships around MySentry's connected safety service, supported wearable wellness context and workforce response planning.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Explore app-based panic alerts, supported-device fall signals, safety check-ins, and professional monitoring options for lone and mobile workers.\"",
+        "after": "\n      \"Connect lone-worker alerts, agreed contacts and professional monitoring in one MySentry service. Review device and plan requirements alongside workplace procedures.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Plan alerts for teens and aging parents with Panic Alarm, Safety Checks, consent-based sharing, trusted contacts, and eligible monitoring. Review device needs.\"",
+        "after": "\n      \"Bring your family's alert plans, supported devices and chosen contacts into one MySentry safety service, with monitoring included and enabled in your plan.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Prepare for walks, commutes, and client meetings with Panic Alarm, Safety Checks, chosen contacts, and eligible monitoring. Review device and permission needs.\"",
+        "after": "\n      \"Connect your safety plan to chosen contacts and plan-based monitoring through MySentry. Prepare for walks, commutes and meetings with clear setup requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Choose safety support for independent living with Panic Alarm, Safety Checks, trusted contacts, and eligible monitoring. Review device, setup, and plan needs.\"",
+        "after": "\n      \"Keep your independence and choose your support. MySentry connects personal alerts, agreed contacts and plan-based monitoring with supported devices and setup.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"See how MySentry can supplement facility procedures with eligible personal alerts, trusted contacts, setup guidance, and clear limitations.\"",
+        "after": "\n      \"Connect personal alerts and chosen contacts through MySentry alongside facility procedures. Review device setup, monitoring options and service requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Prepare for after-hours transitions, parking, and commutes with Safety Checks, eligible alerts, trusted contacts, and clear limitations.\"",
+        "after": "\n      \"Prepare for late shifts, parking and commutes with MySentry Safety Checks, configured alerts and chosen contacts. Review setup and service requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Plan for unfamiliar facilities, housing, parking, and commutes with eligible MySentry alerts, trusted contacts, setup guidance, and limitations.\"",
+        "after": "\n      \"Plan personal alerts and trusted contacts for new assignments, housing and commutes through MySentry. Review supported devices, setup and service requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn how MySentry panic alerts can share permitted safety context with professional monitoring and selected emergency contacts on supported devices.\"",
+        "after": "\n      \"See how a configured MySentry Panic Alarm connects permitted alert context, chosen contacts and monitoring enabled in your plan on supported devices.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"See how MySentry routes eligible safety alerts to professional monitoring for review, contact attempts, and possible escalation based on the situation.\"",
+        "after": "\n      \"With monitoring enabled in your MySentry plan, agents review alerts and attempt contact. Emergency escalation follows verification and the response process.\"",
+        "occurrences": 1
+      },
+      {
+        "before": " \"Video Context During Eligible Alerts\"",
+        "after": " \"Video Context During Supported Alerts\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn when permitted video context may be available during an eligible alert, how monitoring may use it, and which privacy and connectivity limits apply.\"",
+        "after": "\n      \"With supported devices and video access enabled, permitted phone video adds context to MySentry alerts. Review privacy, connection and monitoring requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Schedule a MeetSafe check-in and learn how MySentry can begin the configured alert workflow if you do not confirm that you are safe.\"",
+        "after": "\n      \"Set a MeetSafe check-in before a solo activity. An unresolved check-in follows your configured MySentry alert plan with the contacts and permissions you choose.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Plan time-based safety check-ins for solo activities and learn how a missed response can begin the configured MySentry alert workflow.\"",
+        "after": "\n      \"Set timed Safety Checks before working or traveling alone. An unresolved response follows your configured MySentry alert plan. Review setup and connection needs.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Compare individual and family paths for supported-device alerts, Safety Checks, trusted contacts, eligible monitoring, privacy, setup, and limitations.\"",
+        "after": "\n      \"Compare individual and family MySentry service plans for supported-device alerts, agreed contacts and plan-based monitoring. Review setup and care boundaries.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review Panic Alarm, Safety Checks, eligible device detection, monitoring, permissions, connectivity, and program limitations for lone workers.\"",
+        "after": "\n      \"Connect lone-worker Panic Alarm, Safety Checks, supported-device signals and plan-based monitoring through MySentry alongside workplace response procedures.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review eligible crash signals, user response windows, trusted contacts, permitted location context, monitoring, and limitations for teen-driver plans.\"",
+        "after": "\n      \"Prepare a teen-driver alert plan with supported crash signals, response windows, chosen contacts and permitted location. Review monitoring and device requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review supplemental Panic Alarm, Safety Checks, eligible device detection, monitoring, connectivity, and response-planning considerations for security teams.\"",
+        "after": "\n      \"Connect guard alerts, Safety Checks and supported-device signals with MySentry monitoring options alongside training, connectivity and response planning.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"See why Apple Watch owners connect MySentry for voice panic, wellness analysis, family alerts, live context, 24/7 monitoring, and emergency escalation.\"",
+        "after": "\n      \"Compare Apple Watch safety functions with MySentry's connected service for voice panic, wellness context, mixed-device family alerts and plan-based monitoring.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"See why Galaxy Watch owners connect MySentry for voice panic, wellness analysis, family alerts, live context, 24/7 monitoring, and emergency escalation.\"",
+        "after": "\n      \"Compare Galaxy Watch safety functions with MySentry's connected service for voice panic, wellness context, mixed-device family alerts and plan-based monitoring.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review MySentry Panic Alarm, eligible crash detection, Safety Checks, monitoring, permissions, and limits for delivery-driver teams.\"",
+        "after": "\n      \"Connect delivery-driver alerts, supported crash signals and Safety Checks through MySentry. Review monitoring, permissions and connectivity before rollout.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Women living alone can feel secure with MySentry. Get peace of mind with fall detection, voice-activated panic alarms, and 24/7 monitoring. Review Plans and Eligibility today.\"",
+        "after": "\n      \"Connect personal alerts, agreed contacts and plan-based monitoring with MySentry. Prepare for independent routines with supported devices and a backup plan.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Plan check-ins, trusted contacts, and eligible safety features with a supplemental personal safety app for independent routines.\"",
+        "after": "\n      \"Keep independent routines with an agreed safety plan. MySentry connects configured alerts, chosen contacts and monitoring options. Review setup requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"A concise employer overview of MySentry Panic Alarm, Safety Checks, eligible incident detection, professional monitoring, privacy, and limitations.\"",
+        "after": "\n      \"Review MySentry as a connected workforce safety service: personal alerts, Safety Checks, supported-device signals and monitoring with clear setup requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review current Apple Watch eligibility, setup, supported controls, wearable wellness context, monitoring, and important limitations for MySentry.\"",
+        "after": "\n      \"Connect your supported Apple Watch setup to MySentry's safety service, chosen contacts, wellness context and monitoring options. Review device and plan requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review current Samsung Galaxy Watch eligibility, setup, supported controls, wearable wellness context, monitoring, and important limitations for MySentry.\"",
+        "after": "\n      \"Connect your supported Galaxy Watch setup to MySentry's safety service, chosen contacts, wellness context and monitoring options. Review device and plan requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review the MySentry Panic Alarm, Safety Checks, eligible device detection, trusted contacts, professional monitoring, requirements, and limitations.\"",
+        "after": "\n      \"MySentry connects personal alerts, supported-device signals, chosen contacts and plan-based monitoring in one safety service. Review setup and response boundaries.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn how families can use user-activated panic alerts, supported-device crash signals, and consent-based location sharing with age-appropriate boundaries.\"",
+        "after": "\n      \"Build a family alert plan with MySentry Panic Alarm, supported-device crash signals and consent-based location sharing. Keep age-appropriate privacy boundaries.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn how MySentry's scheduled Automated Call can provide a discreet reason to step away from an uncomfortable situation without implying emergency escalation.\"",
+        "after": "\n      \"Schedule MySentry Automated Call for a discreet reason to step away from an uncomfortable situation. It supports your exit plan and is not an emergency call.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn how time-bounded, consent-based location sharing and safety notifications can help selected family members stay connected without continuous health surveillance.\"",
+        "after": "\n      \"Bring agreed check-ins, time-bounded location sharing and safety alerts into one family service with MySentry. Set consent and privacy boundaries together.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Learn how eligible Ring camera context may complement MySentry's personal safety workflows, subject to account, camera, subscription, consent, and regional requirements.\"",
+        "after": "\n      \"Connect personal safety and supported Ring camera context through MySentry. Review account, camera, subscription, consent and regional requirements.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Review MySentry and Ring eligibility, setup, billing, camera selection, consent, subscription dependencies, and current integration limitations.\"",
+        "after": "\n      \"Connect MySentry personal safety with Ring camera context. Review account setup, billing, camera permissions, subscription requirements and service limitations.\"",
+        "occurrences": 1
+      },
+      {
+        "before": "\n      \"Understand what eligible consumer devices may detect, why events can be missed, and which settings, permissions, wearing conditions, and connections matter.\"",
+        "after": "\n      \"Understand supported-device fall signals, missed-event limits and the settings, permissions, wearing conditions and connections needed for an alert plan.\"",
+        "occurrences": 1
+      }
+    ],
+    "client/public/mysentry-homepage-v17.html": [
+      {
+        "before": "PRODUCT FEATURES",
+        "after": "SERVICE CAPABILITIES",
+        "occurrences": 1
+      },
+      {
+        "before": "Eligible device crash signals",
+        "after": "Supported-device crash signals",
+        "occurrences": 1
+      },
+      {
+        "before": "Trained agents for eligible alerts",
+        "after": "Alert review with monitoring enabled",
+        "occurrences": 1
+      },
+      {
+        "before": "Eligible crash signals and alert context",
+        "after": "Supported crash signals and alert context",
+        "occurrences": 1
+      },
+      {
+        "before": "Review eligible MySentry support",
+        "after": "Review device and service requirements",
+        "occurrences": 2
+      },
+      {
+        "before": "Plans and Eligibility",
+        "after": "Plans and Setup",
+        "occurrences": 2
+      },
+      {
+        "before": "Ring users can explore MySentry on the Ring App Store. Eligibility, pricing, and availability are confirmed during enrollment.",
+        "after": "Connect personal safety with home security through MySentry on the Ring App Store. Confirm account requirements, pricing and availability at enrollment.",
+        "occurrences": 4
+      },
+      {
+        "before": "MySentry can send safety alerts to chosen contacts. Eligible 24/7 monitoring agents can review alerts and coordinate next steps.",
+        "after": "MySentry connects safety alerts, your chosen people and 24/7 monitoring in one service, with monitoring enabled in your plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "Start an alert or a supported Safety Check. Share permitted details with chosen contacts. Eligible monitoring can review alerts and help coordinate next steps.",
+        "after": "Start an alert or a supported Safety Check. MySentry connects permitted details, your chosen contacts and alert review when monitoring is enabled in your plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "Play MySentry product overview video",
+        "after": "Play MySentry service overview video",
+        "occurrences": 1
+      },
+      {
+        "before": "Worried about a fall when no one is home? MySentry can help start the next step.",
+        "after": "Living on your own? Connect your safety plan to the people you choose.",
+        "occurrences": 1
+      },
+      {
+        "before": "A compatible watch can notice a fall.",
+        "after": "Supported watch fall signals start a check-in.",
+        "occurrences": 1
+      },
+      {
+        "before": "No reply? MySentry can check on you.",
+        "after": "An unresolved check-in follows your alert plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "Your family can stay informed.",
+        "after": "Chosen contacts receive permitted alert details.",
+        "occurrences": 1
+      },
+      {
+        "before": "Can't be there?",
+        "after": "Away from them?",
+        "occurrences": 1
+      },
+      {
+        "before": "Their alert can reach trusted people.",
+        "after": "Configured alerts notify chosen contacts.",
+        "occurrences": 1
+      },
+      {
+        "before": "A shared location can show where they are.",
+        "after": "Permitted location adds context to an alert.",
+        "occurrences": 1
+      },
+      {
+        "before": "With monitoring, help can be arranged.",
+        "after": "With monitoring enabled, agents review alerts.",
+        "occurrences": 1
+      },
+      {
+        "before": "Miss it? MySentry can follow up.",
+        "after": "A missed check-in follows your alert plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "One tap can reach people you trust.",
+        "after": "A configured Panic Alarm notifies your contacts.",
+        "occurrences": 1
+      },
+      {
+        "before": "Everyday safety tools. One connected response.",
+        "after": "Your alerts, your people and monitoring. One connected service.",
+        "occurrences": 1
+      },
+      {
+        "before": "EXPLORE THE APP",
+        "after": "EXPLORE THE SERVICE",
+        "occurrences": 1
+      },
+      {
+        "before": "Help can start.",
+        "after": "Start your plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "Press Panic once. MySentry alerts your trusted people and can connect you to monitoring so help can start fast.",
+        "after": "Press Panic. Your configured alert notifies chosen contacts and reaches agents when monitoring is enabled in your plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "On supported phones, MySentry checks on you and can start the next alert step right away.",
+        "after": "A supported crash signal starts a check-in. An unresolved response follows your configured MySentry alert plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "Set a quick check-in before a date, ride, or meetup. If you do not check in, MySentry can follow the plan you set.",
+        "after": "Set a check-in before a date, ride or meetup. An unresolved check-in follows the MySentry alert plan you set.",
+        "occurrences": 1
+      },
+      {
+        "before": "Choose the people you trust most. MySentry can keep them in the loop with the details you choose to share.",
+        "after": "Choose your contacts and sharing permissions. MySentry brings those people and permitted details into your alert plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "If a supported device senses a fall, MySentry can check in and begin your safety plan when you can't respond.",
+        "after": "If a supported device signals a possible fall, MySentry starts a check-in. No response starts your configured alert plan.",
+        "occurrences": 1
+      },
+      {
+        "before": "When Panic is triggered, Ring live video and camera context can appear inside MySentry, alongside your alert details when permitted.",
+        "after": "With connected Ring cameras and video access enabled, permitted camera context joins your MySentry Panic Alarm details.",
+        "occurrences": 1
+      },
+      {
+        "before": "One app for your alarm and compatible Ring cameras.",
+        "after": "One service connecting alerts and compatible Ring cameras.",
+        "occurrences": 1
+      },
+      {
+        "before": "MYSENTRY CAN RESPOND,",
+        "after": "MYSENTRY BRINGS TOGETHER,",
+        "occurrences": 1
+      },
+      {
+        "before": "COORDINATE EMERGENCY HELP,",
+        "after": "YOUR ALERTS AND MONITORING,",
+        "occurrences": 1
+      },
+      {
+        "before": "When enabled and included in your plan, 24/7 monitoring can review available alert details and help coordinate next steps.",
+        "after": "With monitoring enabled and included in your plan, agents review permitted alert details and coordinate next steps, 24/7.",
+        "occurrences": 1
+      },
+      {
+        "before": "Can MySentry get emergency help?",
+        "after": "How does MySentry coordinate emergency help?",
+        "occurrences": 1
+      },
+      {
+        "before": "Eligible monitoring may review an alert and contact emergency services when appropriate. Dispatch and arrival are not guaranteed. Call 911 or local emergency services directly when safe and able.",
+        "after": "With monitoring enabled in your plan, agents review alerts. After verification, emergency escalation follows the applicable response process. Device detection and alert delivery are not guaranteed. Dispatch and arrival are not guaranteed. Call 911 or local emergency services directly when safe and able.",
+        "occurrences": 1
+      },
+      {
+        "before": "Can I use MySentry with Ring?",
+        "after": "How does MySentry work with Ring?",
+        "occurrences": 1
+      },
+      {
+        "before": "Choose the people you trust. See the safety tools available to you. Start with MySentry.",
+        "after": "Choose your people, connect supported devices and set your alert plan. Bring them together with MySentry.",
+        "occurrences": 1
+      },
+      {
+        "before": "Personal Safety and Health Monitoring with 24/7 Emergency Response.",
+        "after": "Connected personal safety, wellness context and 24/7 monitoring.",
+        "occurrences": 1
+      },
+      {
+        "before": "Subscribe to our newsletter for the latest safety tips and product updates.",
+        "after": "Subscribe to our newsletter for safety tips and MySentry service updates.",
+        "occurrences": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,508 @@
+/* Mobile-only companion to the owner-supplied V14 page.
+   Load after how-it-works-v14.css. The controller owns rail state and
+   disclosure insertion; no copy, media source or desktop rule is replaced. */
+
+@media (max-width: 760px) {
+  .hiw-v14 {
+    min-width: 0;
+    overflow-x: visible;
+    scroll-padding-top: 86px;
+  }
+
+  .hiw-v14 .wrap { width: calc(100% - 32px); }
+  .hiw-v14 .section { padding: 40px 0; }
+  .hiw-v14 .section-head { margin-bottom: 20px; }
+  .hiw-v14 .section-head h2 { max-width: 22ch; }
+  .hiw-v14 .section-head p { margin-top: 12px; max-width: 44ch; }
+  .hiw-v14 .eyebrow { gap: 8px; margin-bottom: 10px; letter-spacing: .065em; }
+  .hiw-v14 .eyebrow::before { width: 8px; height: 8px; }
+  .hiw-v14 .chapter { padding-right: 8px; flex: none; }
+  .hiw-v14 p { overflow-wrap: break-word; }
+  .hiw-v14 h1, .hiw-v14 h2, .hiw-v14 h3 { overflow-wrap: break-word; }
+  .hiw-v14 .btn { width: 100%; min-height: 50px; padding: 14px 16px; gap: 9px; }
+  .hiw-v14 .btn:hover { transform: none; }
+
+  /* Keep the original phone, branching signal and both recipient panels. */
+  .hiw-v14 #overview { padding: 32px 0 28px; }
+  .hiw-v14 #overview .hero-layout { grid-template-columns: minmax(0, 1fr); gap: 22px; min-height: 0; }
+  .hiw-v14 #overview h1 { max-width: none; letter-spacing: -.035em; }
+  .hiw-v14 #overview h1 span,
+  .hiw-v14 #overview h1 em { white-space: normal; }
+  .hiw-v14 #overview .hero-lead { max-width: 44ch; margin: 15px 0 18px; }
+  .hiw-v14 #overview .hero-text .micro { margin: 9px 0 0; text-align: center; }
+  .hiw-v14 #overview .service-visual { width: 100%; max-width: 460px; padding: 12px; border-radius: 22px; overflow: visible; }
+  .hiw-v14 #overview .v7-flow {
+    grid-template-columns: minmax(0, 1fr) minmax(26px, .24fr) minmax(0, 1.08fr);
+    gap: 0;
+    min-height: 0;
+    padding-block: 4px;
+  }
+  .hiw-v14 #overview .flow-devices,
+  .hiw-v14 #overview .flow-people { min-width: 0; min-height: 0; transform: none; }
+  .hiw-v14 #overview .flow-devices .hero-phone { height: auto; width: 100%; max-height: clamp(164px, 48vw, 196px); object-fit: contain; }
+  .hiw-v14 #overview .flow-people { grid-template-rows: auto auto; gap: 9px; }
+  .hiw-v14 #overview .mini-alert,
+  .hiw-v14 #overview .mini-contacts { padding: 8px; gap: 5px; min-height: 0; overflow: visible; border-radius: 12px; }
+  .hiw-v14 #overview .mini-photo { height: clamp(44px, 13.5vw, 56px); width: 100%; }
+  .hiw-v14 #overview .avatar-stack { margin: 0 0 2px; padding-block: 2px; }
+  .hiw-v14 #overview .avatar-stack span { width: 22px; height: 22px; }
+  .hiw-v14 #overview .signal-corridor { height: clamp(186px, 53vw, 214px); min-width: 26px; overflow: visible; }
+  .hiw-v14 #overview .signal-corridor svg { overflow: visible; }
+
+  /* One readable card with a clear next-card peek, all four native rails. */
+  .hiw-v14 #activation .rail,
+  .hiw-v14 #information .rail,
+  .hiw-v14 #devices .rail,
+  .hiw-v14 #ecosystem .rail { min-width: 0; overflow: visible; }
+  .hiw-v14 #activation #triggers,
+  .hiw-v14 #information #info-track,
+  .hiw-v14 #devices #device-track,
+  .hiw-v14 #ecosystem #eco-track {
+    display: grid;
+    grid-template-columns: none;
+    grid-template-rows: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 88%;
+    align-items: stretch;
+    gap: 12px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0;
+    padding: 2px 0 10px;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hiw-v14 #activation .trigger,
+  .hiw-v14 #information .info-feature,
+  .hiw-v14 #devices #device-track .device-card,
+  .hiw-v14 #ecosystem #eco-track .eco-card {
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+    scroll-snap-align: start;
+    border-radius: 20px;
+    overflow: visible;
+  }
+  .hiw-v14 #ecosystem #eco-track .eco-card,
+  .hiw-v14 #ecosystem #eco-track .eco-card.is-current { opacity: 1; transform: none !important; box-shadow: none; }
+  .hiw-v14 #activation .tile-art { height: 172px; border-radius: 19px 19px 0 0; }
+  .hiw-v14 #activation .tile-art img,
+  .hiw-v14 #activation .tile-art.manual img,
+  .hiw-v14 #activation .tile-art.fall img { height: auto; max-height: 150px; max-width: 88%; object-fit: contain; }
+  .hiw-v14 #activation .tile-copy { min-height: 0; height: auto; grid-template-rows: auto auto auto; gap: 8px; padding: 16px; }
+  .hiw-v14 #activation .tile-copy h3 { min-height: 0; margin: 0; }
+  .hiw-v14 #activation .detect-note { top: 10px; right: 10px; }
+  .hiw-v14 #activation .art-index { bottom: -5px; }
+
+  /* The actual 300 x 190 SVGs scale as a whole, never a cropped viewport. */
+  .hiw-v14 #information .info-feature { grid-template-rows: auto auto !important; min-height: 0; }
+  .hiw-v14 #information .info-stage.v14-stage {
+    height: auto !important;
+    min-height: 0;
+    aspect-ratio: 300 / 190;
+    padding: 12px !important;
+    overflow: visible !important;
+    flex: 0 0 auto;
+    border-radius: 19px 19px 0 0;
+  }
+  .hiw-v14 #information .v14-stage > svg {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 300px !important;
+    max-height: none !important;
+    aspect-ratio: 300 / 190;
+  }
+  .hiw-v14 #information .info-copy { padding: 16px; min-height: 0; height: auto; gap: 7px; }
+  .hiw-v14 #information .info-copy h3 { margin: 0; }
+  .hiw-v14 #information .ring-note { margin-top: 18px; padding: 16px; grid-template-columns: 44px minmax(0, 1fr); align-items: start; gap: 11px; overflow: visible; }
+  .hiw-v14 #information .ring-thumb { height: 44px; width: 44px; }
+  .hiw-v14 #information .ring-note h3 { margin: 0 0 8px; }
+  .hiw-v14 #information .ring-note .inline-link { display: inline-flex; align-items: center; min-height: 44px; }
+
+  .hiw-v14 #devices #device-track .device-art {
+    height: 180px !important;
+    min-height: 0 !important;
+    flex: 0 0 180px !important;
+    padding: 12px !important;
+    overflow: visible !important;
+    border-radius: 19px 19px 0 0;
+  }
+  .hiw-v14 #devices #device-track .device-art img { height: auto !important; width: auto !important; max-width: 92% !important; max-height: 156px !important; object-fit: contain !important; }
+  .hiw-v14 #devices #device-track .device-card .tile-copy { padding: 16px !important; gap: 9px; min-height: 0 !important; height: auto; }
+  .hiw-v14 #devices #device-track .device-card h3 { min-height: 0 !important; }
+  .hiw-v14 #devices #device-track .device-note { min-height: 0; max-width: none; padding: 0; }
+  .hiw-v14 #devices .launch-tag { top: 8px; right: 8px; padding: 5px 8px; }
+  .hiw-v14 #ecosystem #eco-track .eco-card { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; }
+  .hiw-v14 #ecosystem .eco-visual { height: 172px; min-height: 0; padding: 12px; border-radius: 19px 19px 0 0; }
+  .hiw-v14 #ecosystem .eco-app img,
+  .hiw-v14 #ecosystem .eco-watch img { width: auto; height: auto; max-height: 148px; max-width: 88%; object-fit: contain; }
+  .hiw-v14 #ecosystem .eco-monitor { padding: 0; }
+  .hiw-v14 #ecosystem .eco-monitor img { width: 100%; height: 100%; max-height: 172px; object-fit: contain; }
+  .hiw-v14 #ecosystem .eco-partner-real img { width: 100%; height: 100%; max-width: 100%; max-height: 148px; object-fit: contain; padding: 0; }
+  .hiw-v14 #ecosystem .eco-card .tile-copy { min-height: 0; height: auto; padding: 16px; gap: 8px; }
+  .hiw-v14 #ecosystem .eco-card p { max-width: none; }
+
+  /* A single control surface, enabled only when the controller is active. */
+  .hiw-v14 .rail.hiw-single-scroller .rail-nav { display: block; margin-top: 3px; min-height: 0; }
+  .hiw-v14 .rail.hiw-single-scroller .rail-nav > .rail-count,
+  .hiw-v14 .rail.hiw-single-scroller .rail-dots,
+  .hiw-v14 .rail.hiw-single-scroller .rail-arrows,
+  .hiw-v14 .rail.hiw-single-scroller .hiw-motion-toggle { display: none !important; }
+  .hiw-v14 .rail.hiw-single-scroller .track { scrollbar-width: none; -ms-overflow-style: none; }
+  .hiw-v14 .rail.hiw-single-scroller .track::-webkit-scrollbar { display: none; width: 0; height: 0; }
+  .hiw-v14 .rail.hiw-single-scroller .hiw-mobile-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 12px;
+    width: 100%;
+    min-width: 0;
+    padding: 8px 12px 12px;
+    background: #eef7f2;
+    border: 1px solid #c2dccd;
+    border-radius: 16px;
+  }
+  .hiw-v14 .rail.hiw-single-scroller .hiw-mobile-controls[hidden] { display: none; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider {
+    --hiw-slider-progress: 0%;
+    grid-column: 1 / -1;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    accent-color: #004f7b;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    touch-action: pan-y;
+  }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-webkit-slider-runnable-track { height: 8px; border: 1px solid #86bda1; border-radius: 8px; background: #6ad990; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -11px; border: 3px solid #fff; border-radius: 50%; background: #004f7b; box-shadow: 0 0 0 1px #004f7b; appearance: none; -webkit-appearance: none; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-track { height: 8px; border: 1px solid #86bda1; border-radius: 8px; background: #6ad990; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-progress { height: 8px; border-radius: 8px; background: #004f7b; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-thumb { width: 22px; height: 22px; border: 3px solid #fff; border-radius: 50%; background: #004f7b; box-shadow: 0 0 0 1px #004f7b; }
+  .hiw-v14 .rail.hiw-single-scroller p.hiw-mobile-count { margin: 0; color: #004f7b; font-variant-numeric: tabular-nums; }
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation { min-width: 88px; min-height: 44px; padding: 10px 14px; border: 1px solid #004f7b; border-radius: 24px; background: #004f7b; color: #fff; font-size: 14px; font-weight: 700; line-height: 1.35; }
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation[aria-pressed="true"] { background: #6ad990; border-color: #386758; color: #003d5c; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider:focus-visible,
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation:focus-visible { outline: 3px solid #004f7b; outline-offset: 4px; box-shadow: 0 0 0 2px #fff; }
+
+  /* Supporting information stays available through native disclosures. */
+  .hiw-v14 details.hiw-mobile-disclosure { margin-top: 18px; border: 1px solid #c8ddd1; border-radius: 16px; background: #f7fbf8; min-width: 0; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary,
+  .hiw-v14 details.service-detail > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    padding: 13px 15px;
+    border-radius: 15px;
+    color: #004f7b;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    list-style: none;
+    cursor: pointer;
+  }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::-webkit-details-marker,
+  .hiw-v14 details.service-detail > summary::-webkit-details-marker { display: none; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::marker,
+  .hiw-v14 details.service-detail > summary::marker { content: ''; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::after,
+  .hiw-v14 details.service-detail > summary::after { content: '+'; display: grid; place-items: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; background: #dff3e7; color: #004f7b; font-size: 22px; font-weight: 600; line-height: 1; }
+  .hiw-v14 details.hiw-mobile-disclosure[open] > summary::after,
+  .hiw-v14 details.service-detail[open] > summary::after { content: '−'; }
+  .hiw-v14 details.hiw-mobile-disclosure[open] > summary { border-bottom: 1px solid #d5e5db; border-radius: 15px 15px 0 0; }
+  .hiw-v14 .hiw-mobile-disclosure > .fineprint { max-width: none; margin: 12px 15px 16px; }
+  .hiw-v14 #devices .hiw-mobile-disclosure .connect-band { margin: 0; padding: 16px; border: 0; border-radius: 0; background: transparent; }
+  .hiw-v14 #devices .connect-band > div { grid-template-columns: minmax(0, 1fr); gap: 13px; }
+  .hiw-v14 #devices .connect-band h3 { margin-bottom: 14px; }
+  .hiw-v14 #devices .connect-band span { min-width: 0; gap: 10px; }
+  .hiw-v14 #devices .connect-band b { flex: 0 0 24px; }
+  .hiw-v14 #ecosystem .hiw-mobile-disclosure .partner-band { margin: 0; padding: 16px; border: 0; border-radius: 0; background: transparent; align-items: start; gap: 14px; }
+  .hiw-v14 #ecosystem .partner-band .partner-cta { width: 100%; min-height: 50px; }
+  .hiw-v14 .service-detail { margin-top: 18px; border: 1px solid #c8ddd1; border-radius: 16px; background: #f7fbf8; }
+  .hiw-v14 .service-detail p { margin: 0; padding: 0 15px 16px; }
+
+  /* Compact, readable outcomes and the original animated safety check. */
+  .hiw-v14 #escalation .sim-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .hiw-v14 #escalation .sim-visual { padding: 12px; border-radius: 20px; }
+  .hiw-v14 #escalation .sim-canvas { grid-template-columns: minmax(0, 1fr) 16px minmax(0, .95fr); min-height: 0; gap: 5px; padding-block: 8px; }
+  .hiw-v14 #escalation .sim-phone { height: 268px; max-width: 150px; }
+  .hiw-v14 #escalation .prompt-card { top: 48px; padding: 10px 5px; }
+  .hiw-v14 #escalation .sim-action { padding: 8px 3px; }
+  .hiw-v14 #escalation .dest-notice { padding: 9px 6px; min-height: 52px; gap: 6px; }
+  .hiw-v14 #escalation .dest-notice > div { min-width: 0; }
+  .hiw-v14 #escalation .sim-explain { padding: 0; gap: 9px; }
+  .hiw-v14 #escalation .outcome-rail { grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; gap: 8px; }
+  .hiw-v14 #escalation .outcome-choice { min-height: 64px; padding: 12px; grid-template-columns: 27px minmax(0, 1fr); gap: 9px; }
+  .hiw-v14 #escalation .outcome-choice b { margin-bottom: 4px; }
+
+  /* Steps come first on mobile; both live connector segments remain intact. */
+  .hiw-v14 #monitoring { margin-inline: 8px; border-radius: 24px; }
+  .hiw-v14 #monitoring .wrap { width: calc(100% - 32px); }
+  .hiw-v14 #monitoring .monitor-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .hiw-v14 #monitoring .monitor-steps { order: 0; }
+  .hiw-v14 #monitoring .monitor-scene { order: 1; width: 100%; max-width: 440px; height: auto; aspect-ratio: 4 / 3; border-radius: 18px; }
+  .hiw-v14 #monitoring .monitor-scene img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 18px; }
+  .hiw-v14 #monitoring .monitor-step { padding: 12px 0; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; }
+  .hiw-v14 #monitoring .monitor-step > span { width: 36px; height: 36px; }
+  .hiw-v14 #monitoring .monitor-step h3 { margin-bottom: 6px; }
+  .hiw-v14 #monitoring .monitor-step p { margin: 0; }
+
+  /* Actual quoted feedback stays visible; illustrations stay labelled inside. */
+  .hiw-v14 #reviews .review-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .hiw-v14 #reviews .rating-panel { padding: 18px; border-radius: 20px; gap: 8px; }
+  .hiw-v14 #reviews .rating-panel .inline-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .hiw-v14 #reviews .actual-review { padding: 20px; border-radius: 20px; gap: 14px; }
+  .hiw-v14 #reviews .hiw-mobile-disclosure .review-preview { margin: 0; padding: 15px; border: 0; border-radius: 0 0 15px 15px; background: transparent; }
+  .hiw-v14 #reviews .preview-heading { gap: 5px; margin-bottom: 14px; align-items: flex-start; }
+  .hiw-v14 #reviews .preview-heading span { display: block; }
+  .hiw-v14 #reviews .v14-usecases #review-track { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .hiw-v14 #reviews .v14-usecases .sample-review { padding: 14px; gap: 10px; }
+  .hiw-v14 #reviews .v14-usecases .sample-person { gap: 10px; min-width: 0; }
+  .hiw-v14 #reviews .v14-usecases .sample-person img { width: 42px; height: 42px; }
+
+  /* All three setup steps remain visible, without fixed text rows. */
+  .hiw-v14 #setup { padding-top: 36px; padding-bottom: 88px; }
+  .hiw-v14 #setup .setup-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .hiw-v14 #setup .setup-step { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 6px 12px; min-height: 0; padding: 15px; border-radius: 16px; align-items: start; }
+  .hiw-v14 #setup .setup-step > span { grid-row: 1 / 3; width: 38px; height: 38px; border-radius: 11px; margin: 0; }
+  .hiw-v14 #setup .setup-step h3 { margin: 0; }
+  .hiw-v14 #setup .setup-step p { grid-column: 2; margin: 0; }
+  .hiw-v14 #setup .final-cta { margin-top: 24px; padding: 24px 18px; grid-template-columns: minmax(0, 1fr); gap: 20px; border-radius: 22px; }
+  .hiw-v14 #setup .final-cta h2 { letter-spacing: -.035em; }
+  .hiw-v14 #setup .final-cta p { margin-top: 12px; }
+  .hiw-v14 #setup .final-actions { min-width: 0; }
+  .hiw-v14 #setup .final-actions .micro { margin: 10px 0 0; }
+  .hiw-v14 #setup .store-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-items: center; gap: 10px; margin: 18px 0 0; }
+  .hiw-v14 #setup .store-row a { display: flex; align-items: center; justify-content: center; min-height: 48px; min-width: 0; max-width: 100%; }
+  .hiw-v14 #setup .store-row a:last-child { grid-column: 1 / -1; }
+  .hiw-v14 #setup .store-row img { width: auto; height: auto; max-width: 128px; max-height: 42px; }
+  .hiw-v14 #setup .store-row a:last-child img { max-width: 148px; max-height: 54px; }
+  .hiw-v14 dialog { padding: 28px 20px 22px; }
+  .hiw-v14 dialog .dialogstores img { max-width: 150px; height: auto; max-height: 48px; }
+  .hiw-v14 dialog .dialogstores a { min-height: 52px; min-width: 0; gap: 10px; }
+
+  /* Important typography belongs in the same layer as the original rules. */
+  @layer base {
+    .hiw-v14 p { font-size: 15.5px !important; line-height: 1.5 !important; }
+    .hiw-v14 h1, .hiw-v14 h2 { font-size: clamp(28px, 8vw, 32px) !important; line-height: 1.14 !important; }
+    .hiw-v14 h3 { font-size: 22px !important; line-height: 1.2 !important; }
+    .hiw-v14 #overview h1 { font-size: clamp(28px, 8vw, 32px) !important; line-height: 1.14 !important; }
+    .hiw-v14 #activation .section-head h2,
+    .hiw-v14 #ecosystem .section-head h2,
+    .hiw-v14 #setup .section-head h2,
+    .hiw-v14 #setup .final-cta h2 { font-size: clamp(28px, 8vw, 32px) !important; line-height: 1.14 !important; }
+    .hiw-v14 .section-head p,
+    .hiw-v14 #overview .hero-lead { font-size: 15.5px !important; line-height: 1.5 !important; }
+    .hiw-v14 .eyebrow,
+    .hiw-v14 .chapter { font-size: 11px !important; line-height: 1.45 !important; }
+    .hiw-v14 .overline { font-size: 11px !important; line-height: 1.45 !important; }
+    .hiw-v14 .btn,
+    .hiw-v14 #setup .final-actions .btn,
+    .hiw-v14 #ecosystem .partner-band .partner-cta { font-size: 15px !important; line-height: 1.35 !important; }
+    .hiw-v14 .micro { font-size: 13px !important; line-height: 1.5 !important; }
+    .hiw-v14 #overview .mini-alert b,
+    .hiw-v14 #overview .mini-contacts b { font-size: 11.5px !important; line-height: 1.25 !important; }
+    .hiw-v14 #overview .mini-alert small,
+    .hiw-v14 #overview .mini-contacts small { font-size: 10.5px !important; line-height: 1.3 !important; }
+    .hiw-v14 #overview .avatar-stack span { font-size: 9px !important; }
+    .hiw-v14 #activation .tile-copy h3,
+    .hiw-v14 #information .info-copy h3,
+    .hiw-v14 #devices #device-track .device-card h3,
+    .hiw-v14 #ecosystem .eco-card h3 { font-size: 22px !important; line-height: 1.2 !important; }
+    .hiw-v14 #activation .tile-copy p,
+    .hiw-v14 #information .info-copy p,
+    .hiw-v14 #devices #device-track .device-note,
+    .hiw-v14 #ecosystem .eco-card p,
+    .hiw-v14 #ecosystem .tile-copy p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #activation .art-index { font-size: 78px !important; }
+    .hiw-v14 #information .ring-note h3 { font-size: 20px !important; line-height: 1.2 !important; }
+    .hiw-v14 #information .ring-note p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #escalation .prompt-card h3 { font-size: 18px !important; line-height: 1.15 !important; }
+    .hiw-v14 #escalation .prompt-card .overline { font-size: 9px !important; }
+    .hiw-v14 #escalation .sim-action { font-size: 12px !important; line-height: 1.3 !important; }
+    .hiw-v14 #escalation .dest-notice b { font-size: 11.5px !important; line-height: 1.3 !important; }
+    .hiw-v14 #escalation .dest-notice small { font-size: 10.5px !important; line-height: 1.3 !important; }
+    .hiw-v14 #escalation .dest-wait,
+    .hiw-v14 #escalation .dest-safe { font-size: 12px !important; }
+    .hiw-v14 #escalation .outcome-choice b { font-size: 16px !important; line-height: 1.25 !important; }
+    .hiw-v14 #escalation .outcome-choice small { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #monitoring .monitor-step h3 { font-size: 22px !important; line-height: 1.2 !important; }
+    .hiw-v14 #monitoring .monitor-step p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #monitoring .monitor-step > span { font-size: 14px !important; }
+    .hiw-v14 .rail.hiw-single-scroller p.hiw-mobile-count { font-size: 14px !important; line-height: 1.4 !important; font-weight: 700 !important; }
+    .hiw-v14 .service-detail summary { font-size: 15px !important; line-height: 1.4 !important; font-weight: 700 !important; }
+    .hiw-v14 .service-detail p,
+    .hiw-v14 .fineprint { font-size: 14px !important; line-height: 1.5 !important; }
+    .hiw-v14 #devices .connect-band h3,
+    .hiw-v14 #ecosystem .partner-band h3 { font-size: 21px !important; line-height: 1.2 !important; }
+    .hiw-v14 #devices .connect-band span,
+    .hiw-v14 #ecosystem .partner-band p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #reviews .rating-panel strong { font-size: 42px !important; }
+    .hiw-v14 #reviews .rating-panel strong span { font-size: 22px !important; }
+    .hiw-v14 #reviews .rating-panel p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #reviews .actual-review blockquote { font-size: 23px !important; line-height: 1.35 !important; }
+    .hiw-v14 #reviews .review-stars { font-size: 16px !important; }
+    .hiw-v14 #reviews .preview-heading span { font-size: 12px !important; line-height: 1.4 !important; }
+    .hiw-v14 #reviews .v14-usecases .sample-person b { font-size: 15px !important; }
+    .hiw-v14 #reviews .v14-usecases .sample-person small { font-size: 12px !important; }
+    .hiw-v14 #reviews .v14-usecases .sample-review p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #setup .setup-step h3 { font-size: 21px !important; line-height: 1.2 !important; }
+    .hiw-v14 #setup .setup-step > span { font-size: 17px !important; }
+    .hiw-v14 #setup .setup-step p,
+    .hiw-v14 #setup .final-cta p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #setup .final-actions .micro { font-size: 13px !important; }
+  }
+}
+
+/* A rotated touch phone gets compact controls, not desktop-pointer changes. */
+@media (min-width: 761px) and (max-width: 980px) and (max-height: 500px) and (hover: none) and (pointer: coarse) {
+  .hiw-v14 .wrap { width: calc(100% - 48px); }
+  .hiw-v14 .section { padding: 36px 0; }
+  .hiw-v14 .section-head { margin-bottom: 20px; }
+  .hiw-v14 .eyebrow { margin-bottom: 9px; letter-spacing: .065em; }
+  .hiw-v14 .btn { min-height: 50px; width: 100%; padding: 14px 16px; }
+  .hiw-v14 #overview { padding: 28px 0; }
+  .hiw-v14 #overview .hero-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; min-height: 0; }
+  .hiw-v14 #overview h1 span,
+  .hiw-v14 #overview h1 em { white-space: normal; }
+  .hiw-v14 #overview .hero-lead { margin: 12px 0 16px; }
+  .hiw-v14 #overview .service-visual { padding: 12px; overflow: visible; border-radius: 20px; }
+  .hiw-v14 #overview .v7-flow { grid-template-columns: minmax(0, 1fr) minmax(26px, .24fr) minmax(0, 1.08fr); min-height: 0; }
+  .hiw-v14 #overview .flow-people { grid-template-rows: auto auto; gap: 8px; }
+  .hiw-v14 #overview .mini-alert,
+  .hiw-v14 #overview .mini-contacts { padding: 8px; gap: 5px; overflow: visible; min-height: 0; }
+  .hiw-v14 #overview .mini-photo { height: 54px; }
+  .hiw-v14 #overview .flow-devices .hero-phone { max-height: 198px; height: auto; }
+  .hiw-v14 #overview .signal-corridor { height: 208px; overflow: visible; }
+  .hiw-v14 #overview .signal-corridor svg { overflow: visible; }
+  .hiw-v14 #activation .rail,
+  .hiw-v14 #information .rail,
+  .hiw-v14 #devices .rail,
+  .hiw-v14 #ecosystem .rail { min-width: 0; overflow: visible; }
+  .hiw-v14 #activation #triggers,
+  .hiw-v14 #information #info-track,
+  .hiw-v14 #devices #device-track,
+  .hiw-v14 #ecosystem #eco-track { display: grid; grid-template-columns: none; grid-template-rows: auto; grid-auto-flow: column; grid-auto-columns: 88%; gap: 14px; max-width: 100%; min-width: 0; overflow-x: auto; padding: 2px 0 10px; scroll-padding-inline: 0; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
+  .hiw-v14 #ecosystem #eco-track .eco-card,
+  .hiw-v14 #ecosystem #eco-track .eco-card.is-current { opacity: 1; transform: none !important; scroll-snap-align: start; height: auto; }
+  .hiw-v14 #activation .tile-copy,
+  .hiw-v14 #information .info-copy,
+  .hiw-v14 #ecosystem .eco-card .tile-copy { min-height: 0; height: auto; padding: 16px; }
+  .hiw-v14 #activation .tile-copy { grid-template-rows: auto auto auto; }
+  .hiw-v14 #activation .tile-art { height: 170px; }
+  .hiw-v14 #activation .tile-art img,
+  .hiw-v14 #activation .tile-art.manual img { max-height: 150px; height: auto; }
+  .hiw-v14 #information .info-feature { grid-template-rows: auto auto !important; min-height: 0; }
+  .hiw-v14 #information .info-stage.v14-stage { height: auto !important; min-height: 0; padding: 12px !important; overflow: visible !important; }
+  .hiw-v14 #information .v14-stage > svg { height: auto !important; width: 100% !important; max-width: 270px !important; max-height: none !important; aspect-ratio: 300 / 190; }
+  .hiw-v14 #devices #device-track .device-art { height: 178px !important; min-height: 0 !important; flex-basis: 178px !important; padding: 12px !important; }
+  .hiw-v14 #devices #device-track .device-art img { max-height: 154px !important; }
+  .hiw-v14 #devices #device-track .device-card .tile-copy { min-height: 0 !important; padding: 16px !important; }
+  .hiw-v14 #devices #device-track .device-card h3 { min-height: 0 !important; }
+  .hiw-v14 #devices #device-track .device-note { min-height: 0; }
+  .hiw-v14 #ecosystem .eco-card { grid-template-rows: auto auto; }
+  .hiw-v14 #ecosystem .eco-visual { height: 172px; min-height: 0; padding: 12px; }
+  .hiw-v14 #ecosystem .eco-app img,
+  .hiw-v14 #ecosystem .eco-watch img { height: auto; width: auto; max-height: 148px; }
+  .hiw-v14 #ecosystem .eco-monitor img,
+  .hiw-v14 #ecosystem .eco-partner-real img { height: 100%; max-height: 148px; object-fit: contain; }
+  .hiw-v14 .rail.hiw-single-scroller .rail-nav { display: block; min-height: 0; margin-top: 3px; }
+  .hiw-v14 .rail.hiw-single-scroller .rail-nav > .rail-count,
+  .hiw-v14 .rail.hiw-single-scroller .rail-dots,
+  .hiw-v14 .rail.hiw-single-scroller .rail-arrows,
+  .hiw-v14 .rail.hiw-single-scroller .hiw-motion-toggle { display: none !important; }
+  .hiw-v14 .rail.hiw-single-scroller .track { scrollbar-width: none; -ms-overflow-style: none; }
+  .hiw-v14 .rail.hiw-single-scroller .track::-webkit-scrollbar { display: none; width: 0; height: 0; }
+  .hiw-v14 .rail.hiw-single-scroller .hiw-mobile-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; min-width: 0; width: 100%; padding: 8px 12px 12px; border: 1px solid #c2dccd; border-radius: 16px; background: #eef7f2; }
+  .hiw-v14 .rail.hiw-single-scroller .hiw-mobile-controls[hidden] { display: none; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider { grid-column: 1 / -1; display: block; width: 100%; min-width: 0; height: 44px; min-height: 44px; padding: 0; margin: 0; border: 0; border-radius: 10px; background: transparent; accent-color: #004f7b; cursor: pointer; appearance: none; -webkit-appearance: none; touch-action: pan-y; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-webkit-slider-runnable-track { height: 8px; border: 1px solid #86bda1; border-radius: 8px; background: #6ad990; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -11px; border: 3px solid #fff; border-radius: 50%; background: #004f7b; box-shadow: 0 0 0 1px #004f7b; appearance: none; -webkit-appearance: none; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-track { height: 8px; border: 1px solid #86bda1; border-radius: 8px; background: #6ad990; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-progress { height: 8px; border-radius: 8px; background: #004f7b; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider::-moz-range-thumb { width: 22px; height: 22px; border: 3px solid #fff; border-radius: 50%; background: #004f7b; box-shadow: 0 0 0 1px #004f7b; }
+  .hiw-v14 .rail.hiw-single-scroller p.hiw-mobile-count { margin: 0; color: #004f7b; font-variant-numeric: tabular-nums; }
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation { min-height: 44px; min-width: 88px; padding: 10px 14px; border: 1px solid #004f7b; border-radius: 24px; background: #004f7b; color: #fff; font-size: 14px; font-weight: 700; line-height: 1.35; }
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation[aria-pressed="true"] { background: #6ad990; border-color: #386758; color: #003d5c; }
+  .hiw-v14 .rail.hiw-single-scroller input.hiw-mobile-slider:focus-visible,
+  .hiw-v14 .rail.hiw-single-scroller button.hiw-mobile-rotation:focus-visible { outline: 3px solid #004f7b; outline-offset: 4px; box-shadow: 0 0 0 2px #fff; }
+  .hiw-v14 details.hiw-mobile-disclosure,
+  .hiw-v14 details.service-detail { margin-top: 16px; border: 1px solid #c8ddd1; border-radius: 16px; background: #f7fbf8; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary,
+  .hiw-v14 details.service-detail > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 13px 15px; border-radius: 15px; color: #004f7b; font-size: 15px; line-height: 1.4; font-weight: 700; list-style: none; cursor: pointer; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::-webkit-details-marker,
+  .hiw-v14 details.service-detail > summary::-webkit-details-marker { display: none; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::marker,
+  .hiw-v14 details.service-detail > summary::marker { content: ''; }
+  .hiw-v14 details.hiw-mobile-disclosure > summary::after,
+  .hiw-v14 details.service-detail > summary::after { content: '+'; display: grid; place-items: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; background: #dff3e7; color: #004f7b; font-size: 22px; line-height: 1; }
+  .hiw-v14 details.hiw-mobile-disclosure[open] > summary::after,
+  .hiw-v14 details.service-detail[open] > summary::after { content: '−'; }
+  .hiw-v14 .service-detail p { margin: 0; padding: 0 15px 16px; }
+  .hiw-v14 .hiw-mobile-disclosure > .fineprint { margin: 12px 15px 16px; }
+  .hiw-v14 #devices .hiw-mobile-disclosure .connect-band,
+  .hiw-v14 #ecosystem .hiw-mobile-disclosure .partner-band,
+  .hiw-v14 #reviews .hiw-mobile-disclosure .review-preview { margin: 0; padding: 16px; border: 0; border-radius: 0; background: transparent; }
+  .hiw-v14 #reviews .preview-heading span { display: block; }
+  .hiw-v14 #monitoring .monitor-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; }
+  .hiw-v14 #monitoring .monitor-steps { order: 0; }
+  .hiw-v14 #monitoring .monitor-scene { order: 1; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .hiw-v14 #monitoring .monitor-scene img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+  .hiw-v14 #monitoring .monitor-step { padding: 12px 0; }
+  .hiw-v14 #setup .setup-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .hiw-v14 #setup .setup-step { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 6px 12px; padding: 15px; min-height: 0; }
+  .hiw-v14 #setup .setup-step > span { grid-row: 1 / 3; width: 38px; height: 38px; }
+  .hiw-v14 #setup .setup-step p { grid-column: 2; }
+  .hiw-v14 #setup .final-cta { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; padding: 24px; }
+  .hiw-v14 #setup .final-actions { min-width: 0; }
+  .hiw-v14 #setup .store-row a { display: flex; align-items: center; min-height: 48px; }
+  .hiw-v14 #setup .store-row img { height: auto; max-height: 40px; max-width: 120px; }
+  .hiw-v14 #setup { padding-bottom: 88px; }
+
+  @layer base {
+    .hiw-v14 p { font-size: 15.5px !important; line-height: 1.5 !important; }
+    .hiw-v14 #overview h1,
+    .hiw-v14 h2,
+    .hiw-v14 #activation .section-head h2,
+    .hiw-v14 #ecosystem .section-head h2,
+    .hiw-v14 #setup .section-head h2,
+    .hiw-v14 #setup .final-cta h2 { font-size: 32px !important; line-height: 1.14 !important; }
+    .hiw-v14 #overview .hero-lead,
+    .hiw-v14 .section-head p { font-size: 15.5px !important; line-height: 1.5 !important; }
+    .hiw-v14 .eyebrow,
+    .hiw-v14 .chapter { font-size: 11px !important; }
+    .hiw-v14 #overview .mini-alert b,
+    .hiw-v14 #overview .mini-contacts b { font-size: 11.5px !important; line-height: 1.25 !important; }
+    .hiw-v14 #overview .mini-alert small,
+    .hiw-v14 #overview .mini-contacts small { font-size: 10.5px !important; line-height: 1.3 !important; }
+    .hiw-v14 #activation .tile-copy h3,
+    .hiw-v14 #information .info-copy h3,
+    .hiw-v14 #devices #device-track .device-card h3,
+    .hiw-v14 #ecosystem .eco-card h3,
+    .hiw-v14 #monitoring .monitor-step h3 { font-size: 22px !important; line-height: 1.2 !important; }
+    .hiw-v14 #activation .tile-copy p,
+    .hiw-v14 #information .info-copy p,
+    .hiw-v14 #devices #device-track .device-note,
+    .hiw-v14 #ecosystem .eco-card p,
+    .hiw-v14 #monitoring .monitor-step p,
+    .hiw-v14 #setup .setup-step p { font-size: 15px !important; line-height: 1.5 !important; }
+    .hiw-v14 #setup .setup-step h3 { font-size: 21px !important; line-height: 1.2 !important; }
+    .hiw-v14 .rail.hiw-single-scroller p.hiw-mobile-count { font-size: 14px !important; line-height: 1.4 !important; font-weight: 700 !important; }
+    .hiw-v14 .service-detail summary { font-size: 15px !important; line-height: 1.4 !important; font-weight: 700 !important; }
+    .hiw-v14 .service-detail p,
+    .hiw-v14 .fineprint { font-size: 14px !important; line-height: 1.5 !important; }
+    .hiw-v14 #setup .final-actions .micro { font-size: 13px !important; }
+  }
+}

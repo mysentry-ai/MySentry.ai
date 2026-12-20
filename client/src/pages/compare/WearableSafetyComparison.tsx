@@ -47,17 +47,17 @@ const appleConfig: ComparisonConfig = {
   canonical: "https://mysentry.ai/compare/apple-watch-fall-detection-vs-mysentry",
   title: "Apple Watch Fall Detection vs MySentry",
   description:
-    "See why Apple Watch owners connect MySentry for voice panic, wellness analysis, family alerts, live context, 24/7 monitoring, and emergency escalation.",
+    "Compare Apple Watch native safety features with MySentry family alerts, configured ways to ask for help, wellness context, and permitted incident details.",
   label: "Apple Watch plus MySentry",
-  heroQuestion: "Your Apple Watch can detect a fall. Who helps coordinate what happens next?",
+  heroQuestion: "Your Apple Watch detects some falls. Who helps coordinate what happens next?",
   heroAnswer:
-    "Keep Apple's native safety features on. Connect MySentry when you want eligible watch events, hands-free panic options, family contacts, permitted phone context, and 24/7 professional monitoring to work as one safety plan.",
+    "Keep Apple's native safety features on. MySentry connects supported watch events, configured ways to ask for help, your people, and permitted context in one safety workflow.",
   nativeSummary:
-    "Apple Watch already provides useful safety tools. Apple says Fall Detection can show an alert after a hard fall and can contact emergency services and Medical ID emergency contacts after its documented immobility sequence. A wearer can also start Emergency SOS from the side button.",
+    "Apple Watch already provides useful safety tools. Apple documents Fall Detection alerts after detected hard falls, emergency-service calls, and notifications to Medical ID emergency contacts after its immobility sequence when calling requirements are met. The wearer also has Emergency SOS through the side button.",
   nativeFacts: [
-    "Apple Watch can detect some hard falls, ask whether the wearer is okay, and contact emergency services after the documented no-response sequence.",
-    "Emergency SOS can call local emergency services and notify Medical ID emergency contacts with location when its requirements are met.",
-    "The watch gives the wearer a direct wrist-based way to call for help.",
+    "Apple documents detection of some hard falls and emergency calls after its no-response sequence. Automatic fall calling requires Wrist Detection and the documented settings and connection.",
+    "Emergency SOS calls local emergency services and notifies Medical ID emergency contacts with location when Apple's calling and connection requirements are met.",
+    "Apple's native Fall Detection is for adults 18 or older. Its compatible models do not establish MySentry feature compatibility.",
   ],
   nativeLimits: [
     "Apple states that Apple Watch cannot detect all falls and that some high-impact activity may be detected as a fall.",
@@ -65,15 +65,15 @@ const appleConfig: ComparisonConfig = {
     "A non-cellular Apple Watch may need its paired iPhone nearby for emergency calling.",
   ],
   mySentryDetail:
-    "On a supported Apple Watch and iPhone setup, MySentry receives eligible Apple fall outcomes and starts its own configured Panic Alarm workflow. MySentry also analyzes supported wellness readings against a personal baseline, gives the wearer several ways to ask for help, and connects the event to family and eligible 24/7 professional monitoring.",
+    "On a supported Apple Watch and iPhone setup, MySentry receives supported Apple fall outcomes and starts its configured Panic Alarm workflow. The service analyzes supported wellness readings against a personal baseline, gives the wearer several ways to ask for help, and connects the event to family and permitted incident context.",
   mySentryFacts: [
-    "A configured voice command can trigger the MySentry Panic Alarm when the wearer cannot reach the phone or watch.",
-    "MySentry algorithms analyze supported wellness readings against a personalized baseline and can start a Panic Alarm for a verified critical reading.",
-    "An active online Panic Alarm can share live location, phone battery level, and permitted phone audio or video when enabled.",
-    "Configured family members and responders can receive alerts through MySentry on iOS or Android.",
-    "The 24/7 monitoring team can review an eligible event and, after verification, contact emergency services, including 911, when appropriate.",
+    "A configured voice command triggers the MySentry Panic Alarm on supported devices when assistant settings, permissions, device state, and connectivity support voice activation, even when the wearer cannot reach the phone or watch.",
+    "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met.",
+    "During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.",
+    "Configured family members and responders receive MySentry alerts on supported iOS or Android phones with the required permissions and connectivity.",
+    "When professional monitoring is active, the 24/7 team reviews permitted alert context. Any escalation to emergency services, including 911, follows verification and the applicable response process.",
   ],
-  flowStart: "Apple detects an eligible fall outcome, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.",
+  flowStart: "MySentry receives a supported Apple fall outcome on a configured watch and phone setup, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.",
   nativeSourceLabel: "Apple Support: Use Fall Detection with Apple Watch",
   nativeSourceHref: "https://support.apple.com/en-us/108896",
   setupSourceLabel: "Apple Support: Use Emergency SOS on your Apple Watch",
@@ -82,59 +82,59 @@ const appleConfig: ComparisonConfig = {
     {
       topic: "Fall signal",
       watch: "Apple provides the native Fall Detection engine and its documented emergency sequence.",
-      mysentry: "MySentry receives an eligible Apple fall outcome and connects it to the configured MySentry Panic Alarm workflow.",
+      mysentry: "With a supported Apple Watch and iPhone setup, MySentry receives supported Apple fall outcomes and connects them to the configured Panic Alarm workflow.",
     },
     {
       topic: "Ways to ask for help",
-      watch: "The wearer can use Apple's fall alert or start Emergency SOS from the watch.",
-      mysentry: "The wearer can trigger MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command.",
+      watch: "The wearer uses Apple's fall alert or starts Emergency SOS from the watch under Apple's documented settings and connection requirements.",
+      mysentry: "The wearer starts MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command, with the required device settings, permissions, and connectivity.",
     },
     {
       topic: "Wellness signals",
       watch: "Apple Health records supported watch health information for permitted apps and services.",
-      mysentry: "MySentry analyzes supported wellness readings against a personal baseline, checks rest state, and uses multiple readings before a critical panic workflow. This is wellness analysis, not a medical diagnosis.",
+      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met. This is informational wellness context, not diagnosis.",
     },
     {
       topic: "Family network",
-      watch: "Apple can notify Medical ID emergency contacts after an emergency call when its requirements are met.",
-      mysentry: "A MySentry family can include iOS and Android members, with configured responders receiving alerts and authorized context through one safety workflow.",
+      watch: "Apple notifies Medical ID emergency contacts after an emergency call when its documented requirements are met.",
+      mysentry: "Add iOS and Android family members on supported phones to one MySentry safety workflow. Configured responders receive alerts and authorized context when permissions and connectivity support it.",
     },
     {
       topic: "Incident context",
-      watch: "Apple can share location with emergency services and emergency contacts during supported native emergency flows.",
-      mysentry: "MySentry can share live location, phone battery level, and permitted phone audio or video during an eligible online Panic Alarm when enabled.",
+      watch: "Apple shares location with emergency services and emergency contacts during native emergency flows under its documented setup and connection requirements.",
+      mysentry: "During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.",
     },
     {
       topic: "Professional response",
-      watch: "Apple's native features can call emergency services directly under Apple's documented conditions.",
-      mysentry: "Eligible alerts reach MySentry's 24/7 professional monitoring team. After verification, monitoring can contact emergency services, including 911, when appropriate.",
+      watch: "Apple's native features call emergency services directly under Apple's documented conditions.",
+      mysentry: "When professional monitoring is active, the 24/7 team reviews permitted context from online Panic Alarms. Any emergency-service escalation follows verification and the applicable response process. Delivery and response are not guaranteed.",
     },
   ],
   faqs: [
     {
       question: "Why add MySentry if Apple Watch already has Fall Detection and Emergency SOS?",
       answer:
-        "Apple Watch provides the fall signal and native emergency actions. MySentry adds a connected workflow around that signal: hands-free panic options, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.",
+        "Apple Watch provides the fall signal and native emergency actions. MySentry connects supported events, configured voice panic, supported wellness analysis, mixed-device family alerts, and permitted live context in one service. When professional monitoring is active, the 24/7 team reviews permitted alert context; any emergency-service escalation follows verification and the applicable response process.",
     },
     {
-      question: "Can I trigger MySentry if I cannot reach my phone or watch?",
+      question: "How do I trigger MySentry if I cannot reach my phone or watch?",
       answer:
-        "A configured voice command can trigger the MySentry Panic Alarm on a supported setup. This gives the wearer another way to ask for help when their hands are occupied or a device is out of reach. Voice behavior depends on the supported assistant, device state, permissions, connectivity, and setup.",
+        "Use a configured voice command to trigger the MySentry Panic Alarm on a supported setup when your hands are occupied or a device is out of reach. Voice activation depends on the supported assistant, device state, permissions, connectivity, and setup.",
     },
     {
-      question: "Can family members use Android if the wearer uses an iPhone and Apple Watch?",
+      question: "Does MySentry support Android family members when the wearer uses an iPhone and Apple Watch?",
       answer:
-        "Yes. A MySentry family can include members and responders using iOS or Android. The wearer can use a supported Apple Watch and iPhone while configured family members receive MySentry alerts and authorized context on their supported phones.",
+        "Yes. Add family members and responders using supported iOS or Android phones. With a supported Apple Watch and iPhone setup, the wearer's configured family members receive MySentry alerts and authorized context when permissions and connectivity support it.",
     },
     {
       question: "Does MySentry professional monitoring contact 911?",
       answer:
-        "An eligible Panic Alarm alerts MySentry's 24/7 professional monitoring team. After the event is verified, monitoring can contact emergency services, including 911, when appropriate. Actual contact and response depend on the event, available context, account setup, connectivity, region, and service availability.",
+        "Online Panic Alarms may reach MySentry's 24/7 professional monitoring team through the configured workflow. Any escalation to emergency services, including 911, follows verification and the applicable response process. Contact and response depend on the event, context received, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
     },
     {
       question: "Does Apple Watch detect every fall?",
       answer:
-        "No. Apple states that Apple Watch cannot detect all falls and that some high-impact activity may be detected as a fall. Keep Apple's settings current and build a safety plan with more than one way to ask for help.",
+        "No. Apple says some falls go undetected and high-impact activity sometimes triggers a false alert. Follow Apple's cancellation instructions for native alerts. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.",
     },
   ],
 };
@@ -145,33 +145,33 @@ const samsungConfig: ComparisonConfig = {
   canonical: "https://mysentry.ai/compare/samsung-galaxy-watch-vs-mysentry",
   title: "Samsung Galaxy Watch vs MySentry",
   description:
-    "See why Galaxy Watch owners connect MySentry for voice panic, wellness analysis, family alerts, live context, 24/7 monitoring, and emergency escalation.",
+    "See how MySentry works with Samsung Galaxy Watch for additional ways to ask for help, informational wellness context, family alerts, permitted live context, and professional review.",
   label: "Samsung Galaxy Watch plus MySentry",
-  heroQuestion: "Your Galaxy Watch can send an SOS. Who keeps the whole safety plan connected?",
+  heroQuestion: "Your Galaxy Watch has SOS. Who keeps the whole safety plan connected?",
   heroAnswer:
-    "Keep Samsung's native safety features on. Connect MySentry when you want supported watch events, hands-free panic options, family contacts, permitted phone context, and 24/7 professional monitoring to work as one safety plan.",
+    "Keep Samsung's native safety features on. MySentry adds configured ways to ask for help, informational wellness context, family alerts, and permitted incident context around supported watch events.",
   nativeSummary:
-    "Samsung Galaxy Watch already provides useful safety tools. Samsung says supported models can offer hard-fall detection, SOS messages, assigned emergency contacts, location sharing, and configured emergency calls. Available settings vary by watch, phone, provider, software, and location.",
+    "Samsung Galaxy Watch already provides useful safety tools. Samsung documents hard-fall detection, SOS messages, assigned emergency contacts, location sharing, and configured emergency calls on supported models. Settings vary by watch, phone, provider, software, and location.",
   nativeFacts: [
-    "Samsung says supported Galaxy Watch models can notify assigned emergency contacts after a detected hard fall.",
-    "Samsung safety settings can include Emergency SOS, emergency calls, medical information, and location sharing.",
-    "Supported models can start an SOS request through configured watch controls.",
+    "Samsung documents notifications to assigned emergency contacts after a detected hard fall on supported Galaxy Watch models with fall detection and contacts configured.",
+    "Samsung documents Emergency SOS, emergency calls, medical information, and location sharing settings, with options depending on the watch, phone, provider, software, and location.",
+    "Start SOS through supported watch controls with Samsung's documented setup and connection in place. Enable hard-fall detection in Galaxy Wearable with the watch connected, and select contacts and calling options.",
   ],
   nativeLimits: [
-    "Samsung says high-impact activities can sometimes register as a fall.",
+    "Samsung says high-impact activities sometimes register as a fall.",
     "Fall detection must be enabled and requires a supported watch, current software, emergency contacts, and the documented connection or service setup.",
     "Samsung states that the device, Samsung Health, and related software are not intended to diagnose, cure, mitigate, treat, or prevent disease or other conditions.",
   ],
   mySentryDetail:
-    "On a supported Samsung Galaxy Watch and Android setup, MySentry uses supported Samsung Health APIs and wearable signals for its configured fall and wellness workflows. MySentry adds multiple panic options, family and responder coordination, permitted incident context, and eligible 24/7 professional monitoring.",
+    "On a supported Samsung Galaxy Watch and Android setup, MySentry uses supported Samsung Health APIs and wearable signals in configured fall and wellness workflows. It gives the wearer additional ways to ask for help, sends alerts to configured family members and responders, and shares permitted incident context during an active online Panic Alarm when enabled on the supported setup. The 24/7 team reviews permitted alert context under the applicable service setup.",
   mySentryFacts: [
-    "A configured voice command can trigger the MySentry Panic Alarm when the wearer cannot reach the phone or watch.",
-    "MySentry algorithms analyze supported wellness readings against a personalized baseline and can start a Panic Alarm for a verified critical reading.",
-    "An active online Panic Alarm can share live location, phone battery level, and permitted phone audio or video when enabled.",
-    "Configured family members and responders can receive alerts through MySentry on iOS or Android.",
-    "The 24/7 monitoring team can review an eligible event and, after verification, contact emergency services, including 911, when appropriate.",
+    "A configured voice command triggers the MySentry Panic Alarm on supported devices when assistant settings, permissions, device state, and connectivity support voice activation, even when the wearer cannot reach the phone or watch.",
+    "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met.",
+    "During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.",
+    "Configured family members and responders receive MySentry alerts on supported iOS or Android phones with the required permissions and connectivity.",
+    "When professional monitoring is active, the 24/7 team reviews permitted alert context. Any escalation to emergency services, including 911, follows verification and the applicable response process.",
   ],
-  flowStart: "A supported Samsung fall event or wellness event qualifies, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.",
+  flowStart: "A supported Samsung fall event meets configured post-impact checks, a wellness event meets confirmation conditions, or the user starts MySentry by watch, phone, shake, supported button action, or configured voice command.",
   nativeSourceLabel: "Samsung Support: Use the Detect fall feature on your Samsung smart watch",
   nativeSourceHref: "https://www.samsung.com/us/support/answer/ANS10003423/",
   setupSourceLabel: "Samsung Support: Use your Samsung smart watch in an emergency situation",
@@ -180,69 +180,69 @@ const samsungConfig: ComparisonConfig = {
     {
       topic: "Fall signal",
       watch: "Samsung provides native hard-fall settings on supported watch models.",
-      mysentry: "On supported Samsung configurations, MySentry uses watch motion signals and post-impact checks to connect a qualifying event to its Panic Alarm workflow.",
+      mysentry: "On supported Samsung configurations, MySentry uses watch motion signals and connects an event to its configured Panic Alarm workflow when post-impact checks are met.",
     },
     {
       topic: "Ways to ask for help",
-      watch: "The wearer can start Samsung's configured SOS request from supported watch controls.",
-      mysentry: "The wearer can trigger MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command.",
+      watch: "The wearer starts Samsung's configured SOS request from supported watch controls with the documented connection in place.",
+      mysentry: "The wearer starts MySentry through supported watch and phone controls, phone shake, supported button actions, or a configured voice command, with the required device settings, permissions, and connectivity.",
     },
     {
       topic: "Wellness signals",
       watch: "Samsung Health and supported watch sensors collect available wellness readings.",
-      mysentry: "MySentry analyzes supported wellness readings against a personal baseline, checks rest state, and uses multiple readings before a critical panic workflow. This is wellness analysis, not a medical diagnosis.",
+      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met. This is informational wellness context, not diagnosis.",
     },
     {
       topic: "Family network",
-      watch: "Samsung can notify assigned emergency contacts through configured native SOS and fall settings.",
-      mysentry: "A MySentry family can include iOS and Android members, with configured responders receiving alerts and authorized context through one safety workflow.",
+      watch: "Samsung notifies assigned emergency contacts through configured native SOS and fall settings on supported watch and phone setups.",
+      mysentry: "Add iOS and Android family members on supported phones to one MySentry safety workflow. Configured responders receive alerts and authorized context when permissions and connectivity support it.",
     },
     {
       topic: "Incident context",
-      watch: "Samsung can send location and configured SOS information to assigned contacts on supported setups.",
-      mysentry: "MySentry can share live location, phone battery level, and permitted phone audio or video during an eligible online Panic Alarm when enabled.",
+      watch: "Samsung sends location and configured SOS information to assigned contacts on supported setups with the documented connection in place.",
+      mysentry: "During an active online Panic Alarm, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled on the supported setup.",
     },
     {
       topic: "Professional response",
-      watch: "Samsung's native settings can place a configured emergency call or contact assigned people, depending on the model and setup.",
-      mysentry: "Eligible alerts reach MySentry's 24/7 professional monitoring team. After verification, monitoring can contact emergency services, including 911, when appropriate.",
+      watch: "Samsung's native settings place a configured emergency call or contact assigned people under the model's documented setup and connection requirements.",
+      mysentry: "The 24/7 team reviews permitted context from online Panic Alarms under the applicable service setup. Any emergency-service escalation follows verification and the applicable response process. Delivery and response are not guaranteed.",
     },
   ],
   faqs: [
     {
       question: "Why add MySentry if Galaxy Watch already has fall detection and SOS?",
       answer:
-        "Galaxy Watch provides native fall and SOS tools. MySentry adds a connected workflow around supported events: hands-free panic options, supported wellness analysis, mixed-device family alerts, live location and permitted phone context, plus eligible 24/7 professional monitoring and verified escalation.",
+        "Galaxy Watch provides native fall and SOS tools. MySentry adds configured voice panic, supported wellness analysis, mixed-device family alerts, and permitted live context to the same safety workflow. The 24/7 team reviews permitted alert context under the applicable service setup; any emergency-service escalation follows verification and the applicable response process.",
     },
     {
-      question: "Can I trigger MySentry if I cannot reach my phone or watch?",
+      question: "How do I trigger MySentry if I cannot reach my phone or watch?",
       answer:
-        "A configured voice command can trigger the MySentry Panic Alarm on a supported setup. This gives the wearer another way to ask for help when their hands are occupied or a device is out of reach. Voice behavior depends on the supported assistant, device state, permissions, connectivity, and setup.",
+        "Use a configured voice command to trigger the MySentry Panic Alarm on a supported setup when your hands are occupied or a device is out of reach. Voice activation depends on the supported assistant, device state, permissions, connectivity, and setup.",
     },
     {
-      question: "Can family members use iPhone if the wearer uses Android and Galaxy Watch?",
+      question: "Does MySentry support iPhone family members when the wearer uses Android and Galaxy Watch?",
       answer:
-        "Yes. A MySentry family can include members and responders using iOS or Android. The wearer can use a supported Samsung Galaxy Watch and Android phone while configured family members receive MySentry alerts and authorized context on their supported phones.",
+        "Yes. Add family members and responders using supported iOS or Android phones. With a supported Samsung Galaxy Watch and Android phone setup, the wearer's configured family members receive MySentry alerts and authorized context when permissions and connectivity support it.",
     },
     {
       question: "Does MySentry professional monitoring contact 911?",
       answer:
-        "An eligible Panic Alarm alerts MySentry's 24/7 professional monitoring team. After the event is verified, monitoring can contact emergency services, including 911, when appropriate. Actual contact and response depend on the event, available context, account setup, connectivity, region, and service availability.",
+        "Online Panic Alarms may be reviewed by MySentry's 24/7 team under the applicable service setup. Any escalation to emergency services, including 911, follows verification and the applicable response process. Contact and response depend on the event, context received, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
     },
     {
       question: "Does Samsung Galaxy Watch detect every fall?",
       answer:
-        "Samsung notes that high-impact activity can sometimes register as a fall. Keep Samsung's settings current and build a safety plan with more than one way to ask for help.",
+        "No system detects every fall. Samsung notes that high-impact activity sometimes triggers a false alert. Follow Samsung's model-specific cancellation instructions for native SOS. Check permissions, battery, and connections, and keep a backup way to call local emergency services. MySentry cancellation steps depend on the supported workflow.",
     },
   ],
 };
 
 const responseSteps = [
   { icon: BellRing, title: "A signal starts the workflow", detail: "" },
-  { icon: ShieldCheck, title: "MySentry opens the Panic Alarm workflow", detail: "The wearer can confirm safety, ask for help, or let the configured no-response workflow continue." },
-  { icon: MapPin, title: "The event carries useful context", detail: "MySentry can share live location, phone battery level, and permitted phone audio or video when enabled and available." },
-  { icon: Users, title: "Family and monitoring are alerted", detail: "Configured contacts and the eligible 24/7 professional monitoring team receive the event through the same MySentry workflow." },
-  { icon: Radio, title: "Verified escalation can reach emergency services", detail: "After verification, monitoring can contact emergency services, including 911, when appropriate." },
+  { icon: ShieldCheck, title: "MySentry opens the Panic Alarm workflow", detail: "Choose to confirm safety or ask for help through the supported controls, or let the configured no-response workflow continue." },
+  { icon: MapPin, title: "The event carries useful context", detail: "During an online Panic Alarm on a supported setup, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled." },
+  { icon: Users, title: "Who receives configured alerts", detail: "Configured contacts receive alerts with the required permissions and connectivity. The 24/7 team reviews permitted context received through the active professional monitoring workflow." },
+  { icon: Radio, title: "Emergency escalation follows verification", detail: "Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed." },
 ];
 
 function BulletList({ items }: { items: string[] }) {
@@ -292,8 +292,8 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
               </div>
               <aside className="rounded-3xl border border-[#007bc2]/20 bg-[#e8f5fb] p-6">
                 <ShieldCheck className="h-8 w-8 text-[#007bc2]" aria-hidden="true" />
-                <h2 className="mt-4 text-xl font-bold text-[#0b2f4f]">Keep the watch. Connect the response.</h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#334155]">{config.shortName} provides valuable wrist-based safety features. MySentry connects supported events to family, permitted incident context, and eligible 24/7 professional monitoring.</p>
+                <h2 className="mt-4 text-xl font-bold text-[#0b2f4f]">Keep the watch. Give your people a clearer next step.</h2>
+                <p className="mt-3 text-sm leading-relaxed text-[#334155]">{config.shortName} provides wrist-based safety features. MySentry adds configured ways to ask for help, connects your chosen responders, and shares permitted phone context during an active online Panic Alarm when the supported setup allows it.</p>
               </aside>
             </div>
           </div>
@@ -325,8 +325,8 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
 
         <section className="container mt-12 max-w-6xl">
           <div className="rounded-3xl bg-[#0b2f4f] p-7 text-white md:p-10">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#b7edff]">From signal to coordinated response</p>
-            <h2 className="mt-3 max-w-3xl text-3xl font-bold text-white">A watch event becomes one connected MySentry workflow</h2>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#b7edff]">What happens after a signal or request for help</p>
+            <h2 className="mt-3 max-w-3xl text-3xl font-bold text-white">Supported signals follow your configured workflow.</h2>
             <div className="mt-8 grid gap-4 lg:grid-cols-5">
               {responseSteps.map((step, index) => {
                 const Icon = step.icon;
@@ -350,7 +350,7 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
           <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm md:p-10">
             <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#007bc2]">Side-by-side guide</p>
             <h2 className="mt-3 text-3xl font-bold text-[#0b2f4f]">Why use MySentry with {config.shortName}?</h2>
-            <p className="mt-4 max-w-3xl leading-relaxed text-[#334155]">The watch remains an important safety tool. MySentry adds the people, context, wellness workflow, and professional monitoring that help the event move beyond one device.</p>
+            <p className="mt-4 max-w-3xl leading-relaxed text-[#334155]">MySentry brings supported watch events and wellness analysis, your chosen responders, and permitted phone context into one workflow. Prepare who should receive an alert and what information they may review during an active online Panic Alarm.</p>
             <div className="mt-7 overflow-x-auto rounded-2xl border border-slate-200">
               <table className="min-w-[760px] w-full border-collapse text-left">
                 <thead className="bg-[#0b2f4f] text-white">
@@ -379,18 +379,18 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
             <article className="rounded-3xl bg-[#0b6848] p-7 text-white md:p-8">
               <Smartphone className="h-8 w-8 text-[#d9f5e4]" aria-hidden="true" />
               <p className="mt-5 text-sm font-bold uppercase tracking-[0.14em] text-[#d9f5e4]">One family, different devices</p>
-              <h2 className="mt-3 text-3xl font-bold text-white">iOS and Android can stay in the same plan</h2>
-              <p className="mt-5 leading-relaxed text-white">The wearer can use a supported Apple Watch or Samsung Galaxy Watch. Family members and responders can use supported iOS or Android phones. MySentry connects configured alerts and authorized context across the household.</p>
+              <h2 className="mt-3 text-3xl font-bold text-white">Family members use supported iOS and Android phones</h2>
+              <p className="mt-5 leading-relaxed text-white">The wearer needs a supported Apple Watch and iPhone or Galaxy Watch and Android setup. Responders use supported iOS or Android phones. Confirm each person's device, permissions, and plan; mixed-device family use does not mean every watch-phone pairing works.</p>
             </article>
             <article className="rounded-3xl border border-slate-200 bg-white p-7 md:p-8">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#007bc2]">More than fall detection</p>
-              <h2 className="mt-3 text-3xl font-bold text-[#0b2f4f]">Help can start even when the watch does not detect a fall</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#007bc2]">Another way to ask for help</p>
+              <h2 className="mt-3 text-3xl font-bold text-[#0b2f4f]">Ask for help without waiting for a fall signal</h2>
               <div className="mt-6 grid gap-5 sm:grid-cols-2">
                 {[
                   { icon: Mic2, title: "Voice-enabled panic", text: "Use a configured voice command when the phone or watch is out of reach." },
-                  { icon: HeartPulse, title: "Wellness analysis", text: "MySentry algorithms compare supported readings with a personal baseline and verify critical patterns before a panic workflow." },
-                  { icon: Video, title: "Permitted live context", text: "Share live location and permitted phone audio or video during an eligible online Panic Alarm when enabled." },
-                  { icon: Activity, title: "Professional monitoring", text: "Eligible alerts reach a 24/7 team that can verify the event and contact emergency services when appropriate." },
+                  { icon: HeartPulse, title: "Wellness analysis", text: "Supported readings provide informational context. A concern may continue an alert workflow when confirmation conditions are met; this is not diagnosis." },
+                  { icon: Video, title: "Permitted live context", text: "Share live location and permitted phone audio or video during an active online Panic Alarm when enabled on the supported setup." },
+                  { icon: Activity, title: "Professional monitoring", text: "When an alert reaches professional monitoring, the 24/7 team reviews permitted context. Any emergency escalation follows verification and the applicable response process." },
                 ].map(({ icon: Icon, title, text }) => (
                   <div key={title} className="rounded-2xl bg-[#f1f7f4] p-5">
                     <Icon className="h-6 w-6 text-[#0b6848]" aria-hidden="true" />
@@ -406,15 +406,15 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
         <section className="container mt-12 max-w-6xl">
           <div className="rounded-3xl border border-[#d4e6dc] bg-white p-7 md:p-10">
             <div className="max-w-3xl">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#007bc2]">Set it up before you need it</p>
-              <h2 className="mt-3 text-3xl font-bold text-[#0b2f4f]">Four steps to connect the plan</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#007bc2]">Set up the people and permissions before you need them</p>
+              <h2 className="mt-3 text-3xl font-bold text-[#0b2f4f]">Four steps to make the setup usable</h2>
             </div>
             <ol className="mt-7 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
               {[
-                ["1", "Keep native safety features on", `Follow ${config.shortName}'s current instructions for fall detection, SOS, emergency contacts, and calling options.`],
-                ["2", "Connect MySentry", "Install MySentry on the supported phone and watch, then enable the features you want to use."],
-                ["3", "Add your people", "Choose family members and responders, confirm their roles, and agree on the information they may receive."],
-                ["4", "Test every trigger", "Practice the watch, phone, and voice panic options. Confirm permissions, connectivity, monitoring eligibility, and backup plans."],
+                ["1", "Turn on the watch's native safety features", `Follow ${config.shortName}'s current instructions for fall detection, SOS, emergency contacts, and calling options.`],
+                ["2", "Set up MySentry on the supported devices", "Install MySentry on the supported phone and watch, then enable the features you want to use."],
+                ["3", "Choose the people who should receive alerts", "Choose family members and responders, confirm their roles, and agree on the information they may receive."],
+                ["4", "Check permissions, connections, and the response setup", "Confirm permissions, battery, connections, and monitoring eligibility. Ask for an approved non-emergency test procedure before activating an alert."],
               ].map(([number, title, text]) => (
                 <li key={number} className="rounded-2xl border border-slate-200 bg-[#f8fbfa] p-5">
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0b6848] font-bold text-white">{number}</span>
@@ -423,7 +423,7 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
                 </li>
               ))}
             </ol>
-            <p className="mt-7 border-l-4 border-[#007bc2] pl-5 text-sm leading-relaxed text-[#475569]">Features depend on supported devices, app state, permissions, connectivity, plan, region, and service availability. If you can call 911 directly during an immediate emergency, do so.</p>
+            <p className="mt-7 border-l-4 border-[#007bc2] pl-5 text-sm leading-relaxed text-[#475569]">Features depend on supported devices, app state, permissions, battery, connections, plan, region, and service availability. Detection, delivery, and response are not guaranteed. Call 911 or local emergency services directly when safe and able.</p>
           </div>
         </section>
 
@@ -444,8 +444,8 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
 
         <section className="container mt-12 max-w-6xl">
           <div className="rounded-3xl border border-[#007bc2]/20 bg-[#e8f5fb] p-7 md:p-8">
-            <h2 className="text-xl font-bold text-[#0b2f4f]">Sources and current setup checks</h2>
-            <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[#334155]">Watch features and MySentry compatibility can change. Read the current manufacturer instructions and confirm your MySentry device, plan, region, and monitoring eligibility before enrolling.</p>
+            <h2 className="text-xl font-bold text-[#0b2f4f]">Sources and setup checks</h2>
+            <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[#334155]">Watch features and MySentry compatibility depend on current device and software support. Read the current manufacturer instructions and confirm your MySentry device, region, and service setup before enrolling.</p>
             <div className="mt-5 flex flex-col gap-3 text-sm sm:flex-row sm:flex-wrap sm:gap-x-6">
               <a href={config.nativeSourceHref} target="_blank" rel="noreferrer" className="font-bold text-[#005f91] underline decoration-2 underline-offset-4 hover:text-[#0b6848]">[1] {config.nativeSourceLabel}</a>
               <a href={config.setupSourceHref} target="_blank" rel="noreferrer" className="font-bold text-[#005f91] underline decoration-2 underline-offset-4 hover:text-[#0b6848]">[2] {config.setupSourceLabel}</a>

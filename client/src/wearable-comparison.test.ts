@@ -82,13 +82,14 @@ describe("wearable comparison and visibility release", () => {
     expect(wearablePage).toContain("https://www.samsung.com/us/support/answer/ANS10003423/");
     expect(wearablePage).toContain("https://www.samsung.com/us/support/answer/ANS10002904/");
     expect(wearablePage).toContain("cannot detect all falls");
-    expect(wearablePage).toContain("high-impact activities can sometimes register as a fall");
-    expect(wearablePage).toContain("A configured voice command can trigger the MySentry Panic Alarm");
-    expect(wearablePage).toContain("MySentry algorithms analyze supported wellness readings against a personalized baseline");
+    expect(wearablePage).toContain("high-impact activities sometimes register as a fall");
+    expect(wearablePage).toContain("configured voice command");
+    expect(wearablePage).toContain("MySentry analyzes supported wellness readings against a personal baseline.");
+    expect(wearablePage).toContain("when confirmation conditions are met");
     expect(wearablePage).toContain("live location, phone battery level, and permitted phone audio or video");
-    expect(wearablePage).toContain("family can include members and responders using iOS or Android");
+    expect(wearablePage).toContain("Responders use supported iOS or Android phones.");
     expect(wearablePage).toContain("24/7 professional monitoring team");
-    expect(wearablePage).toContain("contact emergency services, including 911, when appropriate");
+    expect(wearablePage).toContain("escalation to emergency services, including 911, follows verification");
     expect(wearablePage).not.toContain("MySentry is supplemental personal safety and wellness support");
     expect(wearablePage).not.toContain("Detection, delivery, contact, escalation, response, dispatch, prevention, and outcomes are not guaranteed.");
     expect(wearablePage).not.toMatch(/guaranteed (?:detection|delivery|contact|escalation|response|dispatch|prevention|outcome)/i);
@@ -99,14 +100,16 @@ describe("wearable comparison and visibility release", () => {
     for (const source of revisedSources) {
       expect(source).not.toContain("MySentry is supplemental personal safety and wellness support");
     }
-    expect(productAnswer).toContain("Configured family members and responders can use supported iOS or Android phones");
-    expect(audiencePage).toContain("configured voice and device triggers");
+    expect(productAnswer).toContain("Configured family members and trusted contacts use supported iOS or Android phones");
+    expect(productAnswer).toContain("When an alert reaches 24/7 professional monitoring, agents may review permitted context and contact emergency services after verification and through the applicable response process");
+    expect(audiencePage).toContain("a supported smartwatch, or a configured voice command");
+    expect(audiencePage).toContain("The exact options depend on the phone, watch, operating system, app state, permissions, and connectivity");
     expect(industryPage).toContain("24/7 professional monitoring");
     expect(compareHub).toContain("permitted incident context");
-    expect(appleIntegration).toContain("A configured voice command can trigger the MySentry Panic Alarm");
-    expect(samsungIntegration).toContain("A configured voice command can trigger the MySentry Panic Alarm");
-    expect(appleIntegration).toContain("After verification, monitoring can contact emergency services, including 911, when appropriate");
-    expect(samsungIntegration).toContain("After verification, monitoring can contact emergency services, including 911, when appropriate");
+    expect(appleIntegration).toContain("configured voice command");
+    expect(samsungIntegration).toContain("configured voice command");
+    expect(appleIntegration).toContain("Contacting emergency services, including 911, follows verification and the applicable response process");
+    expect(samsungIntegration).toContain("Escalation to emergency services, including 911, follows verification and the applicable response process");
   });
 
   it("protects the connected watch story across the homepage, FAQs, structured data, senior guidance, and public summary", () => {

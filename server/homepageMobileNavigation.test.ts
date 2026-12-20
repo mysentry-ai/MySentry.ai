@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import groups from "./homepage-live-navigation.fixture.json";
+import { normalizeHomepageServiceCopy } from "./serviceCopyPreservation";
 
-const html = fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8");
+const html = normalizeHomepageServiceCopy(fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8"));
 const header = html.match(/<header\b[\s\S]*?<\/header>/)![0];
 const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 

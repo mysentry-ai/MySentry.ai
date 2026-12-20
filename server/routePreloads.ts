@@ -7,7 +7,9 @@ export function injectRoutePreloads(html: string, pathname: string, routes: Rout
   const match=routes.find(route=>{const parts=route.pattern.split('/');return parts.length===segments.length&&parts.every((part,index)=>part.startsWith(':')?!!segments[index]:part===segments[index]);});
   if(!match)return html;
   const links=Array.from(new Set(match.files)).filter(file=>/^\/_app\/[A-Za-z0-9_.-]+\.(?:js|css)$/.test(file)&&!html.includes('href="'+file+'"'));
-  const markup=links.map(file=>file.endsWith('.js')?'<link rel="modulepreload" crossorigin href="'+file+'">':'<link rel="preload" as="style" href="'+file+'">').join('');
+  // This route's complete supplied HTML is server rendered, including without JavaScript.
+  const cssRelation = ['/how-it-works', '/nurses', '/seniors', '/families', '/use-cases/family-safety-app'].includes(pathname.replace(/\/$/,'')) ? 'rel="stylesheet"' : 'rel="preload" as="style"';
+  const markup=links.map(file=>file.endsWith('.js')?'<link rel="modulepreload" crossorigin href="'+file+'">':'<link '+cssRelation+' href="'+file+'">').join('');
   return html.replace('</head>',markup+'</head>');
 }
 export function createRoutePreloader(publicDir: string) {

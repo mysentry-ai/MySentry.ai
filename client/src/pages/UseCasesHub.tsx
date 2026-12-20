@@ -7,43 +7,43 @@ import GetStartedSection from "@/components/GetStartedSection";
 const useCases = [
   {
     title: "Safety App for Women",
-    description: "Prepare for dates, runs, commutes, and time alone with supported alerts, Safety Checks, and trusted contacts.",
+    description: "Plan supported alerts, Safety Checks, and trusted contacts for a date, run, commute, or time alone, with setup shaped by your permissions and available connection.",
     href: "/use-cases/safety-app-for-women",
     icon: Shield,
   },
   {
     title: "Family Safety App",
-    description: "Coordinate consent-based check-ins, trusted contacts, and supported alerts for the moments your family chooses.",
+    description: "Build consent-based check-ins and choose trusted contacts so family members have a shared way to coordinate support without assuming unrestricted location access.",
     href: "/use-cases/family-safety-app",
     icon: Users,
   },
   {
     title: "Medical Alert App for Seniors",
-    description: "Support independent routines with agreed contacts, Safety Checks, eligible fall checks, and current plan limitations.",
+    description: "Plan independent routines with agreed contacts and Safety Checks, then review supported fall checks and current service limits before choosing a setup.",
     href: "/use-cases/medical-alert-app-for-seniors",
     icon: Heart,
   },
   {
     title: "Lone Worker Safety App",
-    description: "Add supported check-ins and alerts within employer hazard controls, training, supervision, and emergency procedures.",
+    description: "Add supported check-ins and alerts to an employer safety plan, alongside hazard controls, training, supervision, and emergency procedures.",
     href: "/use-cases/lone-worker-safety-app",
     icon: Briefcase,
   },
   {
     title: "Home Healthcare Worker Safety",
-    description: "Plan for solo visits, changing homes, travel between appointments, employer procedures, and supported alerts.",
+    description: "Prepare for solo visits and travel between appointments with planned check-ins, employer procedures, and supported alerts.",
     href: "/use-cases/lone-worker-safety-app",
     icon: Stethoscope,
   },
   {
     title: "Safety for People Living Alone",
-    description: "Build an independent-living routine with scheduled check-ins, trusted contacts, supported alerts, and a disconnected backup.",
+    description: "Plan check-ins, trusted contacts, supported alerts, and backup steps for days when you are managing home and errands on your own.",
     href: "/safety-for/people-living-alone",
     icon: Shield,
   },
   {
     title: "Personal Safety for Renters",
-    description: "Add a portable personal-safety layer for apartments, shared spaces, transit, parking, and time away from home.",
+    description: "Use a portable safety plan for apartments, shared spaces, transit, parking, and time away from home, with supported alerts and trusted contacts.",
     href: "/use-cases/personal-safety-app-for-renters",
     icon: Home,
   },
@@ -62,7 +62,7 @@ export default function UseCasesHub() {
               Who Uses MySentry
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-8">
-              24/7 safety and health monitoring tailored to your life.
+              Choose a MySentry use case for the person, routine, or work setting you want to support with connected safety alerts, health context, check-ins, and trusted contacts.
             </p>
             <a href="/pricing">
               <button className="bg-primary text-white font-bold px-8 py-4 rounded-full hover:bg-primary/90 transition-all inline-flex items-center gap-2">

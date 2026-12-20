@@ -1,0 +1,177 @@
+/* Homepage-only adapter for the approved production shell exception. */
+:root{--v14-header-height:93px}
+.topbar{margin-top:var(--v14-header-height)}
+.public-shell .newsletter #newsletter-form{display:flex;gap:8px;flex-wrap:wrap}
+.public-shell .newsletter #email{min-width:130px;flex:1;border:1px solid #ceded6;border-radius:8px;padding:12px}
+.public-shell .newsletter .btn{border:0;background:#004f7b;color:#fff;border-radius:100px;min-height:42px;padding:12px 20px}
+.public-shell .newsletter #newsletter-status{font-size:12px;line-height:1.5;margin:12px 0 0;min-height:18px}
+@media(max-width:1279px){:root{--v14-header-height:78px}}
+@media(max-width:740px){:root{--v14-header-height:74px}}
+
+/* Restore the live footer logo presentation height suppressed by shell isolation. */
+.public-shell .footer-brand img{height:199px}
+/* Existing assistant stays reachable without covering the V14 mobile CTA. */
+@media(max-width:760px){body:has(.mobile-cta.visible) flowise-chatbot::part(button){margin-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important}}
+/* Preserve response motion while clearing the taller production mobile header. */
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){.response-sticky{top:max(72px,var(--v14-header-height))}}
+
+/* Phone layout only: the approved desktop composition remains authoritative. */
+@media(max-width:760px){
+  html{scroll-padding-top:90px}
+  main .wrap{width:calc(100% - 32px)}
+  main .section{padding:48px 0}
+  main h2{font-size:clamp(29px,8vw,38px);line-height:1.08;letter-spacing:-.04em}
+  main p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  main .eyebrow{font-size:10px;line-height:1.5;letter-spacing:.1em;margin-bottom:14px}
+  main .section-head{margin-bottom:28px}
+  main .section-head p{margin-top:14px}
+  main .split{gap:28px;grid-template-columns:minmax(0,1fr)}
+  main .split>div{min-width:0}
+  main .btn{min-height:48px;font-size:14px;line-height:1.35;padding:13px 18px;gap:10px;white-space:normal;text-align:center;max-width:100%;width:100%}
+  main .micro{font-size:12px;line-height:1.5}
+  #hero{padding:28px 0 24px}
+  #hero .hero-grid{gap:12px;min-height:0}
+  #hero h1{font-size:clamp(30px,10.5cqw,43px);line-height:1.06;letter-spacing:-.05em}
+  #hero .hero-copy{margin-top:16px}
+  #hero .hero-copy>p:first-child{font-size:16px;line-height:1.55;margin-bottom:20px}
+  #hero .hero-actions{display:block}
+  #hero .hero-copy>.micro{font-size:12px;margin-top:10px}
+  #hero .store-row{gap:10px;margin-top:14px;flex-wrap:nowrap;justify-content:space-between}
+  main .store-row a,main .store-links a{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  #hero .store-row a{flex:1;min-width:0}
+  #hero .store-row img{max-width:100%;height:auto;max-height:31px;width:auto}
+  #hero .hero-v2{width:100%;max-width:340px;min-height:0;max-height:330px;aspect-ratio:1.06;margin:4px auto 0}
+  #hero .hero-v2 .device{width:96%;height:auto;max-height:92%;object-fit:contain}
+  #hero .hero-label{font-size:11px;bottom:0}
+  .strip{padding:16px 0}
+  .strip .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;width:calc(100% - 32px)}
+  .strip span{font-size:11px;line-height:1.4;gap:6px}
+  .strip span:before,.strip span:not(:first-child):before{width:10px;height:10px;flex:none}
+  #problem .section-head h2{font-size:clamp(29px,8vw,38px)}
+  #problem .scenarios{gap:18px;margin-top:26px}
+  #problem .scenario-caption{padding:18px}
+  #problem .scenario h3{font-size:23px;line-height:1.15;margin:10px 0 8px}
+  #problem .scenario p{font-size:15px;line-height:1.5;margin-bottom:0}
+  #problem .problem-end{margin-top:26px;gap:20px}
+  #problem .problem-end h3{font-size:23px;line-height:1.2}
+  #overview .video-panel{order:2}
+  #overview .video-panel+div{order:1}
+  #overview .video-badge{font-size:9px;letter-spacing:.06em}
+  #how{margin-inline:10px;border-radius:26px;overflow:clip}
+  #how .wrap{width:calc(100% - 28px)}
+  #how .response-story{gap:12px}
+  #how .response-sticky{padding:6px 0;top:var(--v14-header-height);border-radius:16px}
+  #how .response-art{height:clamp(216px,29svh,255px);min-height:0;--mockup-bottom:50px}
+  #how .response-device{top:8px;height:calc(100% - var(--mockup-bottom) - 8px);width:88%}
+  #how .response-status{font-size:11px;padding:7px 10px;bottom:20px}
+  #how .response-progress{bottom:7px}
+  #how .response-step{min-height:210px;padding:24px 2px;opacity:.88}
+  #how .response-step.active{opacity:1}
+  #how .response-step h3{font-size:clamp(25px,7vw,31px);line-height:1.12;margin:12px 0}
+  #how .response-step p{font-size:16px;line-height:1.55;margin-bottom:0}
+  #how .response-step small{font-size:10px;letter-spacing:.1em}
+  #how .response-copy>.btn{margin-top:24px}
+  #features .peace-card{border-radius:20px;padding:9px 9px 16px;gap:8px}
+  #features .peace-card .peace-card-copy{padding:12px 10px 6px}
+  #features .peace-card-top{gap:8px;margin-bottom:12px}
+  #features .peace-kicker{font-size:9px;line-height:1.35;letter-spacing:.06em;padding:6px 8px;text-align:right}
+  #features .peace-card h3{font-size:clamp(23px,6.3vw,28px);line-height:1.13;letter-spacing:-.035em}
+  #features .peace-card .peace-empathy,#features .peace-answer p{font-size:14px;line-height:1.45}
+  #features .peace-card .peace-result{font-size:13px;line-height:1.45}
+  #features .peace-card-art{height:190px;min-height:0;padding:8px}
+  #features .peace-card-art img{height:174px;width:100%;object-fit:contain}
+  #features .peace-stack-end{gap:18px;padding-top:18px}
+  #family .split{gap:28px}
+  #family .ticks{gap:12px;margin:20px 0}
+  #family .ticks li{font-size:15px;line-height:1.5;gap:10px}
+  #family .map{height:290px;border-radius:24px}
+  #family .map-caption{font-size:9px;letter-spacing:.04em;left:14px;right:14px;line-height:1.4}
+  #family .mapnote{left:12px;right:12px;bottom:14px;padding:13px 12px;gap:10px;border-radius:14px}
+  #family .mapnote strong{font-size:14px}
+  #family .mapnote small{font-size:11px;line-height:1.4;display:block}
+  #ring{margin-inline:10px;border-radius:26px}
+  #ring .wrap{width:calc(100% - 28px)}
+  #ring .ring-price{font-size:13px;line-height:1.5}
+  #ring .visual{min-height:310px;height:310px}
+  #ring .visual img{max-height:290px;height:auto;width:85%;object-fit:contain}
+  #who .audience-heading{gap:18px;margin-bottom:24px}
+  #who .aud-controls{gap:10px}
+  #who .aud-coverflow{--card-width:min(86%,340px);--side-shift:calc(var(--card-width) * .7);height:474px;margin-inline:0;margin-bottom:12px}
+  #who .aud-card{height:446px}
+  #who .aud-photo{height:170px}
+  #who .aud-copy{padding:16px;gap:9px}
+  #who .aud-copy h3{font-size:23px;line-height:1.12}
+  #who .aud-copy p{font-size:14px;line-height:1.5}
+  #who .aud-copy a{min-height:44px;font-size:14px}
+  #who .aud-footer{gap:10px;flex-wrap:nowrap}
+  #who .aud-dots{gap:0}
+  #who .aud-dots button,#who .aud-dots button.active{position:relative;width:44px;height:44px;background:transparent;border-radius:50%;padding:0;flex:none}
+  #who .aud-dots button::after{content:'';position:absolute;width:10px;height:10px;border-radius:12px;background:#ceded6;left:50%;top:50%;transform:translate(-50%,-50%);transition:width .3s,background .3s}
+  #who .aud-dots button.active::after{width:28px;background:var(--blue)}
+  #who #audcount{white-space:nowrap;font-size:11px;margin:0}
+  #promise{padding:48px 0}
+  #promise h2{font-size:clamp(21px,5.8vw,30px);line-height:1.18;letter-spacing:-.025em;margin-bottom:28px}
+  #promise .store-row{gap:12px;flex-wrap:wrap;margin-top:16px}
+  #pricing .switch{display:flex;width:100%;max-width:330px;margin:18px auto 0}
+  #pricing .switch button{flex:1;min-height:44px;font-size:13px;padding:10px 12px;white-space:nowrap}
+  #pricing .plans{gap:18px}
+  #pricing .plan{padding:24px 20px;min-height:0;border-radius:23px}
+  #pricing .plan h3{font-size:29px}
+  #pricing .plan-tag{margin-bottom:14px}
+  #pricing .price strong{font-size:48px}
+  #pricing .ticks{gap:12px;margin:20px 0 24px}
+  #pricing .ticks li{font-size:14px;line-height:1.5}
+  #faq .faq-grid{gap:26px}
+  #faq summary{font-size:16px;line-height:1.45;min-height:44px;align-items:center;gap:12px}
+  #faq details{padding:14px 0}
+  #faq details p{font-size:15px;line-height:1.6}
+  #download{margin:0 10px 18px;padding:48px 18px;border-radius:26px}
+  #download h2{font-size:clamp(42px,12vw,54px);line-height:1.04}
+  #download p{font-size:16px;line-height:1.55;margin:20px auto}
+  #download .store-links{gap:10px;margin-top:18px}
+  #download .store-links a{max-width:30%}
+  #download .store-links img{height:auto;max-height:31px;width:100%;object-fit:contain}
+  .mobile-cta{gap:10px;padding:10px 12px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  .mobile-cta>div{min-width:0}
+  .mobile-cta strong{font-size:12px;line-height:1.3}
+  .mobile-cta small{font-size:10px;line-height:1.4}
+  .mobile-cta .btn{min-height:44px;min-width:112px;font-size:13px;padding:11px 15px;white-space:normal;text-align:center}
+  #trialdialog{width:calc(100% - 28px);max-height:calc(100svh - 32px);padding:26px 20px;overflow-y:auto}
+  #trialdialog h3{font-size:27px;line-height:1.1;padding-right:24px}
+  #trialdialog .close{min-width:44px;min-height:44px}
+  #trialdialog .dialogstores a{min-height:56px}
+}
+@media(max-width:360px){
+  #hero .hero-message .eyebrow{font-size:9px;letter-spacing:.06em}
+  #who .aud-card{height:470px}
+  #who .aud-coverflow{height:498px}
+  #who .aud-photo{height:155px}
+  #who .aud-copy{padding:14px}
+  #who .aud-copy h3{font-size:22px}
+}
+@media(max-width:760px) and (max-height:650px){
+  #how .response-sticky{position:relative;top:auto}
+  #how .response-art{height:230px}
+}
+@media(max-width:760px) and (prefers-reduced-motion:reduce){
+  #how .response-sticky{position:relative;top:auto}
+  #how .response-step{opacity:1}
+}
+
+/* Landscape phones use touch capability as well as size, never desktop width alone. */
+@media(min-width:761px) and (max-width:980px) and (max-height:500px) and (hover:none) and (pointer:coarse){
+  html{scroll-padding-top:90px}
+  #hero{padding:28px 0}
+  #hero .hero-grid{min-height:0}
+  #hero .hero-v2{min-height:280px;max-height:300px}
+  #hero .hero-v2 .device{max-height:280px}
+  #hero .hero-copy>p:first-child{font-size:16px;line-height:1.5}
+  main .section{padding:44px 0}
+  #how .response-story{gap:28px}
+  #how .response-sticky{top:90px}
+  #how .response-art{height:250px;min-height:0;--mockup-bottom:60px}
+  #how .response-step{min-height:230px;padding:22px 0;opacity:.88}
+  #how .response-step.active{opacity:1}
+  #how .response-step h3{font-size:27px;line-height:1.12}
+  #how .response-step p{font-size:16px;line-height:1.5}
+}

@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 
 export const RING_ANNOUNCEMENT =
-  "Ring users: Your cameras help you check on your home. But a personal emergency also needs a way to alert people. MySentry connects safety alerts to trusted contacts and eligible professional monitoring.";
+  "Ring users: Your cameras help you check on your home. But a personal emergency also needs a way to alert people. MySentry connects safety alerts to trusted contacts and professional monitoring.";
 
 export default function HomepageRingBanner() {
   return (

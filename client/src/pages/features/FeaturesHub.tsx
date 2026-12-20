@@ -23,7 +23,7 @@ import {
 const features = [
   {
     title: "Panic Button App",
-    description: "Start a user-activated alert from supported app, watch, or configured voice controls. Routing and shared context depend on plan, permissions, connectivity, and region.",
+    description: "Start a user-activated alert from the supported app, watch, or configured voice controls. Shared context and routing follow your permissions, connectivity, region, and service conditions.",
     href: "/features/panic-button-app",
     icon: ShieldCheck,
     color: "bg-blue-100",
@@ -39,7 +39,7 @@ const features = [
   },
   {
     title: "Crash Detection",
-    description: "Supported phone sensors may identify a crash-like event and begin an alert workflow that can share permitted location context for review.",
+    description: "Supported phone sensors may identify a crash-like event and begin an alert workflow that may share permitted location context for review.",
     href: "/features/crash-detection",
     icon: Car,
     color: "bg-red-100",
@@ -47,7 +47,7 @@ const features = [
   },
   {
     title: "24/7 Professional Monitoring",
-    description: "Eligible alerts can be reviewed by a professional monitoring team at any time. Contact and escalation timing varies with alert and service conditions.",
+    description: "A professional monitoring team may review supported alerts through the active workflow. Contact and escalation timing varies with the alert and service conditions.",
     href: "/features/24-7-professional-monitoring",
     icon: Phone,
     color: "bg-purple-100",
@@ -55,7 +55,7 @@ const features = [
   },
   {
     title: "Emergency Contacts",
-    description: "Add up to 5 trusted contacts who can receive permitted alert context, such as available location or status, when a safety workflow starts.",
+    description: "Add up to 5 trusted contacts who may receive permitted alert context, such as available location or status, when a safety workflow starts.",
     href: "/features/emergency-contacts",
     icon: Users,
     color: "bg-teal-100",
@@ -63,7 +63,7 @@ const features = [
   },
   {
     title: "Live Video Response",
-    description: "When enabled and available, live video can give the monitoring team additional context during an eligible alert. Sharing follows user permissions.",
+    description: "When enabled and available, live video may give the monitoring team additional context during a supported alert. Sharing follows user permissions.",
     href: "/features/live-video-response",
     icon: Video,
     color: "bg-indigo-100",
@@ -79,7 +79,7 @@ const features = [
   },
   {
     title: "MeetSafe Check-Ins",
-    description: "Schedule a check-in for a meeting or activity. If you do not confirm your status, the app can continue the alert flow configured in your settings.",
+    description: "Schedule a check-in for a meeting or activity. If you do not confirm your status, the configured alert flow follows your settings.",
     href: "/features/safety-check-in-app",
     icon: Activity,
     color: "bg-amber-100",
@@ -110,8 +110,8 @@ export default function FeaturesHub() {
 
       {/* Hero Section */}
       <HeroSection
-        label="Personal Safety and Health Monitoring"
-        title={<>Your Safety Tools,<br/><span className="text-primary">Connected.</span></>}
+        label="Personal safety, health awareness, and family connection"
+        title={<>Your Safety Service,<br/><span className="text-primary">Connected.</span></>}
         imageSrc="/images/features-hero-800w.jpg"
         imageAlt="MySentry safety features overview"
       />
@@ -121,13 +121,13 @@ export default function FeaturesHub() {
         <div className="container max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">
-              Everything You Need
+              Tools for the way your family stays connected
             </span>
             <h2 className="text-4xl md:text-5xl font-heading font-bold uppercase tracking-tight mb-6 text-[#1a1a1a]">
-              Safety & Health Features
+              Safety, Health & Family
             </h2>
             <p className="text-xl text-gray-600 leading-relaxed">
-              Choose current safety tools that fit your routine, supported devices, permissions, and plan. Each feature has its own eligibility and limitations.
+              Choose MySentry alerts, check-ins, wellness context, and family updates. Each needs supported devices, permissions, connectivity, and service.
             </p>
           </div>
 
@@ -175,13 +175,13 @@ export default function FeaturesHub() {
         <div className="container max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">
-              Seamless Integration
+              From alert to informed next steps
             </span>
             <h2 className="text-4xl md:text-5xl font-heading font-bold uppercase tracking-tight mb-6 text-[#1a1a1a]">
-              How They Work Together
+              One workflow for getting the right context to the right people
             </h2>
             <p className="text-xl text-gray-600 leading-relaxed">
-              MySentry brings activation, available context, trusted contacts, and eligible monitoring into one configurable workflow.
+              When a supported alert starts, MySentry organizes the context you permit, trusted-contact notifications, and professional review in one workflow. Each step depends on your settings, permissions, device, connection, and service conditions.
             </p>
           </div>
 
@@ -196,9 +196,9 @@ export default function FeaturesHub() {
               <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
                 <ShieldCheck className="h-8 w-8 text-blue-600" />
               </div>
-              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Detect</h3>
+              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Start</h3>
               <p className="text-gray-600 leading-relaxed">
-                A user can start a Panic Alarm. Supported devices may also identify fall-like or crash-like events and begin a check-in.
+                A user starts a Panic Alarm, while supported devices may identify fall-like or crash-like events and begin a check-in.
               </p>
             </motion.div>
 
@@ -212,7 +212,7 @@ export default function FeaturesHub() {
               <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
                 <Video className="h-8 w-8 text-green-600" />
               </div>
-              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Verify</h3>
+              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Review</h3>
               <p className="text-gray-600 leading-relaxed">
                 The monitoring team may review the context you permit, including available location, audio, or video, when the feature and connection support it.
               </p>
@@ -228,7 +228,7 @@ export default function FeaturesHub() {
               <div className="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
                 <Phone className="h-8 w-8 text-purple-600" />
               </div>
-              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Respond</h3>
+              <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4">Coordinate</h3>
               <p className="text-gray-600 leading-relaxed">
                 Agents may attempt contact, notify trusted contacts, or coordinate with emergency services when appropriate. Response and arrival are not guaranteed.
               </p>

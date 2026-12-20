@@ -24,21 +24,21 @@ const PRICING = {
 };
 
 const FEATURES_B2C = [
+  "Critical Health Readings on Supported Devices",
   "Panic Alarm (Voice, Button, Watch)",
   "Supported-Device Fall Detection",
   "Supported-Device Crash Detection",
-  "Supported Wellness Signals",
-  "Eligible 24/7 Professional Monitoring",
+  "24/7 Professional Monitoring Included in All Paid Plans",
   "Permitted Live Video During Alerts",
   "Permitted Location Sharing During Alerts",
-  "5 Emergency Contacts",
+  "5 Emergency Contacts for Alerts",
   "MeetSafe (Optional)",
   "Automated Call (Optional)",
   "Alert-Based Family Connectivity",
 ];
 
 const FEATURES_B2B = [
-  "Eligible Essential Safety Features",
+  "Essential Safety for Supported, Configured Devices",
   "Permitted Incident Context",
   "Dedicated Account Manager",
   "Configurable Rollout Support",
@@ -226,7 +226,7 @@ function CustomQuoteModal({ isOpen, onClose, defaultEmployees }: { isOpen: boole
                   className="mt-0.5 data-[state=checked]:bg-[#22C55E] data-[state=checked]:border-[#22C55E]"
                 />
                 <label htmlFor="quote-demo" className="text-sm text-[#334155] leading-snug cursor-pointer">
-                  I would like to schedule a live product demo with an expert.
+                  I would like to schedule a live service demo with an expert.
                 </label>
               </div>
 
@@ -366,11 +366,13 @@ export default function Pricing() {
       {/* Hero  -  title + subtitle + toggle */}
       <section className="text-center pt-28 md:pt-32 pb-10 px-5">
         <h1 className="text-3xl md:text-[55px] font-extrabold text-[#0F172A] uppercase tracking-tight mb-3 leading-tight">
-          Simple, Transparent Pricing.
+          Health first. One safety plan for your people.
         </h1>
         <p className="text-lg md:text-xl text-[#475569] font-medium max-w-[600px] mx-auto mb-8">
-          Protection that fits your life and budget.
+          Individual $15/month or $144/year. Family $30/month or $288/year. 24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.
         </p>
+        <a href="/download" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#004F7B] text-white font-bold px-6 py-3 mb-7">Start 7-Day Free Trial</a>
+        <img src="/homepage-v14.20261203/family-relaxing-together-at-home.webp" alt="Family spending time together at home" width="720" height="358" decoding="async" className="w-full max-w-[720px] mx-auto rounded-3xl mb-8 object-cover" />
 
         {/* B2C / B2B Toggle - white background */}
         <div className="inline-flex bg-white p-1.5 rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.08)] border border-[#E2E8F0]">
@@ -428,7 +430,7 @@ export default function Pricing() {
                   onClick={() => setCoverage("family")}
                   icon={<Users className="w-6 h-6 text-[#2E7D6F]" />}
                   title={mode === "b2b" ? "Employees + Families" : "My Family"}
-                  description={mode === "b2b" ? "Covers employees and their family members" : "Coverage for up to 5 family members."}
+                  description={mode === "b2b" ? "Each employee plus up to 5 loved ones, 6 people total per Family plan" : "You plus up to 5 loved ones, 6 people total."}
                 />
               </div>
             </StepBlock>
@@ -440,7 +442,7 @@ export default function Pricing() {
                   active
                   icon={<Shield className="w-6 h-6 text-[#2E7D6F]" />}
                   title={mode === "b2b" ? "Essential Safety for Employers" : "Essential Safety"}
-                  description="Connected safety tools, supported wellness signals, trusted contacts, and eligible monitoring in one current plan."
+                  description="Critical health readings first, then panic, supported-device fall and crash alerts, and Family GPS on the Family plan. Supported devices, setup, permissions, connectivity and region determine feature availability."
                   badge={<span className="absolute -top-2.5 right-4 bg-[#2E7D6F] text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Most Popular</span>}
                 />
               </div>
@@ -552,7 +554,7 @@ export default function Pricing() {
                 onClick={handleCheckout}
                 className="w-full py-4.5 bg-[#004F7B] text-white border-none rounded-xl text-base font-bold cursor-pointer transition-all shadow-[0_4px_15px_rgba(0,79,123,0.24)] hover:translate-y-[-2px] hover:bg-[#003A5B] hover:shadow-[0_8px_20px_rgba(0,79,123,0.3)] flex justify-center items-center gap-2.5"
               >
-                {mode === "b2c" ? "Review Plans and Eligibility" : "Proceed with Payment"}
+                {mode === "b2c" ? "Choose this plan" : "Proceed with Payment"}
               </button>
 
               {mode === "b2b" && (
@@ -564,10 +566,17 @@ export default function Pricing() {
                 </button>
               )}
               <p className="mt-5 text-xs leading-relaxed text-[#64748B]">
-                Feature availability depends on plan, supported device, permissions, connectivity, region, and third-party services. MySentry is not a substitute for calling 911 or local emergency services and is not a medical device.
+                24/7 professional monitoring is included in all paid plans. Features depend on supported devices, setup, permissions, connectivity, region, and third-party services. Escalation to 911 follows verification and the applicable response process. Delivery, escalation, dispatch, and arrival are not guaranteed. MySentry does not replace emergency services or medical advice. In an emergency, call 911 or local emergency services directly.
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-[1200px] mx-auto px-6 pb-16" aria-label="Separate Ring offer">
+        <div className="rounded-3xl bg-[#F4FBF7] border border-[#c4dfd0] p-7 md:p-10 grid md:grid-cols-[1fr_auto] items-center gap-6">
+          <div><p className="text-sm font-bold text-[#004F7B]">SEPARATE RING OFFER</p><h2 className="text-2xl font-bold text-[#0F172A] mt-2">Ring: $4.99/month per device</h2><p className="text-[#334155] mt-3">Ring enrollment and billing are separate from Individual and Family app plans.</p></div>
+          <a className="rounded-xl bg-[#004F7B] text-white px-6 py-4 font-bold text-center" href="https://ring.com/appstore/mysentry?q=mysen">Explore Ring offer</a>
         </div>
       </section>
 

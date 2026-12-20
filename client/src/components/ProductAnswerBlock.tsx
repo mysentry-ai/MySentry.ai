@@ -5,17 +5,17 @@ const answers = [
   {
     icon: ShieldCheck,
     title: "What is MySentry?",
-    text: "MySentry is a personal safety and wellness service for individuals, families, and teams. It brings user-activated alerts, supported-device detection, trusted contacts, wellness signals, and eligible professional monitoring into one app.",
+    text: "MySentry is a personal safety and health-awareness service for individuals, families, and teams. It helps people prepare supported alerts, choose trusted contacts, and bring permitted incident context and wellness signals into one safety workflow.",
   },
   {
     icon: Settings2,
     title: "How does it work?",
-    text: "You configure supported devices, contacts, permissions, and alert preferences. When an eligible alert starts, permitted context may be shared for review and appropriate next steps.",
+    text: "You configure supported devices, contacts, permissions, and alert preferences. When a supported alert starts, permitted context may be shared for review and appropriate next steps.",
   },
   {
     icon: Users,
-    title: "Who can stay connected?",
-    text: "Configured family members and responders can use supported iOS or Android phones. Eligible alerts can also reach 24/7 professional monitoring, which can verify the event and contact emergency services when appropriate.",
+    title: "Who has the option to stay connected?",
+    text: "Configured family members and trusted contacts use supported iOS or Android phones. When an alert reaches 24/7 professional monitoring, agents may review permitted context and contact emergency services after verification and through the applicable response process.",
   },
 ];
 

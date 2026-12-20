@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "Who receives my alerts?",
     answer:
-      "The trusted contacts you configure and, when enabled and supported, eligible professional monitoring. Shared information depends on your permissions and settings.",
+      "The trusted contacts you configure and, when enabled and supported, professional monitoring. Shared information depends on your permissions and settings.",
   },
   {
     question: "Can I use MySentry with Ring?",
@@ -221,7 +221,7 @@ export default function HomepageExperience() {
                   <span className="hp-stage-number">3</span>
                   <h3>Help can be coordinated</h3>
                   <p>
-                    Eligible professional monitoring can review the alert and
+                    Professional monitoring can review the alert and
                     determine next steps.
                   </p>
                 </article>
@@ -428,7 +428,7 @@ export default function HomepageExperience() {
               </div>
               <div
                 className="hp-monitoring-graph"
-                aria-label="MySentry connects configured alerts with trusted contacts and eligible professional monitoring"
+                aria-label="MySentry connects configured alerts with trusted contacts and professional monitoring"
               >
                 <div className="hp-monitor-node">
                   <Smartphone size={31} aria-hidden="true" />
@@ -443,7 +443,7 @@ export default function HomepageExperience() {
                 <div className="hp-monitor-node">
                   <Headset size={31} aria-hidden="true" />
                   <strong>Rapid Response Monitoring</strong>
-                  <span>Eligible monitoring</span>
+                  <span>Professional monitoring</span>
                 </div>
               </div>
             </div>

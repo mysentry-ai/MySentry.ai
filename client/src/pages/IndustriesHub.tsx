@@ -7,43 +7,43 @@ import GetStartedSection from "@/components/GetStartedSection";
 const industries = [
   {
     title: "Home Healthcare",
-    description: "Protect lone workers visiting patients at home with panic alerts, GPS tracking, and 24/7 professional monitoring.",
+    description: "For in-home visits, review workflows that pair panic alerts, permitted location context, and response planning for care teams working alone.",
     href: "/industries/home-healthcare",
     icon: Stethoscope,
   },
   {
     title: "Construction",
-    description: "Ensure safety for workers on hazardous job sites with fall detection, crash alerts, and prompt emergency response.",
+    description: "For changing or hazardous job sites, review supported fall and crash signals alongside configured alerts and response planning.",
     href: "/industries/construction",
     icon: HardHat,
   },
   {
     title: "Retail",
-    description: "Support staff safety during late hours and in large stores with discreet panic buttons and live video verification.",
+    description: "For late shifts, closing tasks, and large stores, review discreet panic alerts with permitted video context for incident review.",
     href: "/industries/retail",
     icon: ShoppingCart,
   },
   {
     title: "Hospitality",
-    description: "Provide peace of mind for hotel and event staff working alone in rooms, hallways, and remote areas.",
+    description: "For hotel and event staff working alone in rooms, hallways, or remote areas, review alerts, check-ins, and response planning.",
     href: "/industries/hospitality",
     icon: Hotel,
   },
   {
     title: "Real Estate",
-    description: "Keep agents safe during property viewings and open houses with silent panic alerts and location sharing.",
+    description: "For property viewings and open houses, review silent panic alerts, permitted location context, and a response plan for agents working alone.",
     href: "/industries/real-estate",
     icon: Home,
   },
   {
     title: "Education",
-    description: "Enhance safety for teachers and staff on campus with emergency alerts, check-ins, and professional monitoring.",
+    description: "For teachers and staff moving across campus or working after hours, review emergency alerts, scheduled check-ins, and response planning.",
     href: "/industries/education",
     icon: GraduationCap,
   },
   {
     title: "Security Guarding",
-    description: "Equip security personnel with a reliable alert system for patrols, lone shifts, and high-risk assignments.",
+    description: "For patrols, lone shifts, and high-risk assignments, review configured alerts, check-ins, and response planning for security teams.",
     href: "/industries/security-guarding",
     icon: ShieldCheck,
   },
@@ -62,7 +62,7 @@ export default function IndustriesHub() {
               Industry Safety Solutions
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-8">
-              Protect your lone workers and staff with 24/7 monitoring.
+              Review supplemental safety workflows for lone and mobile teams, with configured alerts, check-ins, permitted context, and response planning.
             </p>
             <a href="/pricing">
               <button className="bg-primary text-white font-bold px-8 py-4 rounded-full hover:bg-primary/90 transition-all inline-flex items-center gap-2">

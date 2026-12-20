@@ -296,7 +296,7 @@ export default function Pricing() {
           {/* Family Plan Note */}
           {isFamily && (
             <div className="text-center" style={{ marginTop: '-3px', marginBottom: '60px' }}>
-              <p className="text-gray-600 italic text-sm">Invite up to 6 family members to join your plan (1 admin account holder and 5 family members).</p>
+              <p className="text-gray-600 italic text-sm">You plus up to 5 loved ones, 6 people total.</p>
             </div>
           )}
 

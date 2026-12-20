@@ -8,7 +8,7 @@ const EmployerOnePager = () => {
     <>
       <SEO
         title="Employer Safety One-Pager | MySentry"
-        description="A concise employer overview of MySentry Panic Alarm, Safety Checks, eligible incident detection, professional monitoring, privacy, and limitations."
+        description="A concise employer overview of MySentry lone-worker alerts, Safety Checks, supported device events, professional monitoring, privacy, and rollout limits."
         canonical="https://mysentry.ai/resources/employer-one-pager"
       />
       <Navbar />
@@ -36,7 +36,7 @@ const EmployerOnePager = () => {
                 MySentry.ai
               </p>
               <p className="text-lg text-gray-600">
-                Peace of Mind for Your Workforce
+                A clearer safety process for lone workers
               </p>
             </header>
 
@@ -48,16 +48,14 @@ const EmployerOnePager = () => {
                   Add a Personal Safety Workflow for Lone Workers
                 </h1>
                 <p className="mt-4 text-xl text-gray-600">
-                  MySentry adds user-activated alerts, scheduled check-ins,
-                  eligible incident detection, and professional monitoring to a
-                  broader workplace safety program.
+                  MySentry gives lone workers a configured way to raise an alert or complete a Safety Check, while your team plans contacts, procedures, permissions, and disconnected-area backups.
                 </p>
               </section>
 
               {/* Key Benefits Section */}
               <section className="mb-12">
                 <h3 className="text-3xl font-bold text-center text-gray-800 font-heading mb-8">
-                  Key Benefits
+                  Support for Lone-Worker Procedures
                 </h3>
                 <div className="grid md:grid-cols-3 gap-8">
                   <div className="bg-[#f0f9f4] p-6 rounded-lg text-center">
@@ -65,19 +63,15 @@ const EmployerOnePager = () => {
                       Permitted Alert Context
                     </h4>
                     <p className="text-gray-600">
-                      Eligible alerts may include supported location, audio,
-                      video, or account context when the required permissions
-                      and connection are available.
+                      When the required permissions and connection are available, an alert may include supported location, audio, video, or account context for the configured review process.
                     </p>
                   </div>
                   <div className="bg-[#f0f9f4] p-6 rounded-lg text-center">
                     <h4 className="text-2xl font-bold text-gray-800 font-heading mb-2">
-                      Safety Checks and Detection
+                      Safety Checks and Supported Device Events
                     </h4>
                     <p className="text-gray-600">
-                      Workers can schedule a Safety Check, and a supported
-                      device may identify an eligible fall or crash-like event
-                      and begin a check-in.
+                      Workers schedule a Safety Check, and a supported device may identify a fall or crash-like event and begin a check-in.
                     </p>
                   </div>
                   <div className="bg-[#f0f9f4] p-6 rounded-lg text-center">
@@ -85,7 +79,7 @@ const EmployerOnePager = () => {
                       Professional Monitoring
                     </h4>
                     <p className="text-gray-600">
-                      An eligible monitoring agent may review an alert, attempt
+                      A professional monitoring agent may review an alert, attempt
                       contact, and coordinate with designated contacts or
                       emergency services when appropriate.
                     </p>
@@ -104,8 +98,7 @@ const EmployerOnePager = () => {
                       1
                     </div>
                     <p className="text-lg text-gray-600">
-                      A worker starts a Panic Alarm or Safety Check, or an
-                      eligible device event begins a check-in.
+                      A worker starts a Panic Alarm or Safety Check, or a supported device event begins a check-in.
                     </p>
                   </div>
                   <div className="flex flex-col items-center mb-6 md:mb-0">
@@ -122,8 +115,7 @@ const EmployerOnePager = () => {
                       3
                     </div>
                     <p className="text-lg text-gray-600">
-                      An eligible agent may review the alert and coordinate the
-                      next configured step.
+                      A professional monitoring agent may review the alert and coordinate the next configured step.
                     </p>
                   </div>
                 </div>
@@ -136,7 +128,7 @@ const EmployerOnePager = () => {
                 </h3>
                 <ul className="mx-auto grid max-w-2xl gap-3 text-left text-lg text-gray-700">
                   <li>
-                    Identify eligible workers, work areas, and connectivity
+                    Identify qualifying workers, work areas, and connectivity
                     gaps.
                   </li>
                   <li>
@@ -157,7 +149,7 @@ const EmployerOnePager = () => {
               {/* CTA Section */}
               <section className="text-center">
                 <h3 className="text-3xl font-bold text-gray-800 font-heading mb-4">
-                  Ready to Protect Your Team?
+                  Ready to review a safety plan for your team?
                 </h3>
                 <p className="text-xl text-gray-600 mb-8">
                   Request a demo to review current capabilities, eligibility,

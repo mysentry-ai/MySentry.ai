@@ -25,7 +25,7 @@ const leadership = [
   {
     name: "Andrew Caldwell",
     role: "Chief Revenue Officer (CRO)",
-    bio: "CRO at Shmoop, with previous leadership roles as CEO of Invigulus, CRO at Proctorio, CEO of ProctorFree, and VP of Business Development at ProctorU. A seasoned executive with a track record of driving growth and innovation in the tech and education sectors.",
+    bio: "CRO at Shmoop, with previous leadership roles as CEO of Invigulus, CRO at Proctorio, CEO of ProctorFree, and VP of Business Development at ProctorU. Brings leadership experience from technology and education companies to MySentry's work.",
     image: "/images/team-andrew.png",
     linkedin: "https://www.linkedin.com/in/andrew-caldwell-39429b1/"
   }
@@ -35,7 +35,7 @@ const advisors = [
   {
     name: "Peter Michel",
     role: "Business Advisor",
-    bio: "Experienced senior executive and CEO with a track record in leading companies like ISECURETRAC, Brink's Home Security, and NEP Broadcasting. Board member, strategic advisor, and investing partner at NextGen Venture Partners. Former federal service in the White House and US Dept of HUD. Specializes in turnaround leadership and marketing.",
+    bio: "Senior executive and CEO who has led companies including ISECURETRAC, Brink's Home Security, and NEP Broadcasting. Board member, strategic advisor, and investing partner at NextGen Venture Partners. Former federal service in the White House and US Dept of HUD. Advises on leadership and marketing.",
     image: "/images/team-peter.png",
     linkedin: "https://www.linkedin.com/in/peter-michel-7048133/"
   }
@@ -45,7 +45,7 @@ const productTeam = [
   {
     name: "Muhammad Fayyaz",
     role: "Product Lead",
-    bio: "Experienced in Agile methodologies and product development, specializing in bridging the gap between business objectives and technical execution. Skilled in leading cross-functional teams to build and enhance digital products that align with user needs and business goals.",
+    bio: "Leads product development with Agile methods, connecting business priorities with technical execution. Helps cross-functional teams build and improve digital products around user needs and business goals.",
     image: "/images/team-fayyaz.png",
     linkedin: "https://www.linkedin.com/in/muhammad-fayyaz-35b307228/"
   },
@@ -115,7 +115,7 @@ export const Team = () => {
       
       <HeroSection
         label="Our Team"
-        title={<>The Right Team<br/><span className="text-gray-600">For A Safer Tomorrow.</span></>}
+        title={<>The People Behind<br/><span className="text-gray-600">A More Connected Safety Service.</span></>}
         imageSrc="/images/cdn/WMyuwyfaQGypncrA.jpg"
         imageAlt="MySentry Team"
       />

@@ -38,7 +38,7 @@ export const About = () => {
               Our Vision
             </h1>
             <p className="text-xl md:text-2xl text-gray-700 mb-10 leading-relaxed max-w-2xl font-medium">
-              A world where safety is proactive, health is understood, and no one ever has to face an emergency alone.
+              MySentry brings configured safety alerts, family check-ins, and health-awareness signals into one service to help individuals and the people they trust plan what happens when a safety concern interrupts an ordinary day.
             </p>
           </motion.div>
         </div>
@@ -50,12 +50,12 @@ export const About = () => {
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-black mb-8 font-barlow uppercase text-[#386758]">Our Mission</h2>
             <p className="text-2xl leading-relaxed text-gray-700 mb-16 font-light">
-              To help individuals, families, and workforces prepare for safety concerns with supported alerts, Safety Checks, optional wellness signals, and professional monitoring availability.
+              To help individuals, families, and workforces prepare for safety concerns with configured alerts, Safety Checks, and health-awareness signals that fit their device, permissions, contacts, and connectivity.
             </p>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="p-10 bg-[#e8f5e9] rounded-3xl hover:shadow-lg transition-shadow duration-300">
                 <h3 className="text-2xl font-bold mb-4 text-[#386758] font-barlow uppercase">Protect</h3>
-                <p className="text-gray-600 text-lg">Advanced detection for falls, crashes, and health anomalies.</p>
+                <p className="text-gray-600 text-lg">Supported fall, crash, and wellness signals may add context to an alert, subject to device and setup limits.</p>
               </div>
               <div className="p-10 bg-[#e8f5e9] rounded-3xl hover:shadow-lg transition-shadow duration-300">
                 <h3 className="text-2xl font-bold mb-4 text-[#386758] font-barlow uppercase">Connect</h3>
@@ -63,7 +63,7 @@ export const About = () => {
               </div>
               <div className="p-10 bg-[#e8f5e9] rounded-3xl hover:shadow-lg transition-shadow duration-300">
                 <h3 className="text-2xl font-bold mb-4 text-[#386758] font-barlow uppercase">Plan</h3>
-                <p className="text-gray-600 text-lg">Practical information that helps people choose a safety routine that fits their circumstances.</p>
+                <p className="text-gray-600 text-lg">Review the devices, permissions, contacts, and connectivity your safety routine will depend on before a concern arises.</p>
               </div>
             </div>
           </div>
@@ -79,11 +79,11 @@ export const About = () => {
               <div className="space-y-10">
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">Support depends on your setup.</h3>
-                  <p className="text-lg opacity-90 leading-relaxed">Professional monitoring is available for eligible plans and alerts, subject to device, settings, permissions, connectivity, region, and service availability.</p>
+                  <p className="text-lg opacity-90 leading-relaxed">Response options depend on your device, settings, permissions, connectivity, region, and service availability. Review the current service details to understand what applies to your setup.</p>
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">Privacy is part of setup.</h3>
-                  <p className="text-lg opacity-90 leading-relaxed">Users control eligible permissions and configured contacts. Review the Privacy Policy for how the App may collect, use, and share information.</p>
+                  <p className="text-lg opacity-90 leading-relaxed">Users control supported permissions and configured contacts. Review the Privacy Policy for how the App may collect, use, and share information.</p>
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">We document what is available.</h3>

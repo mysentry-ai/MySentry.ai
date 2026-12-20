@@ -24,30 +24,30 @@ export default function IndustrySafetyPage({
       canonical={canonical}
       label="Industry"
       h1={`Add a Personal Safety Layer for ${industry} Teams`}
-      h1Sub="User-activated alerts, scheduled check-ins, eligible incident detection, and professional monitoring."
-      heroDescription={`MySentry gives eligible ${industry.toLowerCase()} workers a configurable safety workflow that connects available panic triggers, permitted incident context, designated contacts, and 24/7 professional monitoring on supported devices.`}
+      h1Sub="Alerts, Safety Checks, supported-device signals, and 24/7 professional review for teams working apart."
+      heroDescription={`MySentry gives ${industry.toLowerCase()} teams a configured way to start alerts, share permitted context, and involve agreed contacts when a worker is alone or out of sight. Professional monitoring adds 24/7 alert review when enabled and available.`}
       heroImage={heroImage}
       problem={`${risks} When a worker is alone or out of sight, it may be harder to recognize a developing problem and coordinate the next step.`}
-      empathy="Employers need a practical way for eligible workers to signal that they want support and for designated contacts and professional monitoring to understand what happens next."
+      empathy="Workers need a clear way to request help. Connect those alerts to agreed contacts and professional review alongside your workplace training, supervision, and emergency procedures. Those workplace procedures remain primary."
       steps={[
         { title: "Review the Work Environment", description: "Identify roles, locations, connectivity gaps, escalation contacts, and existing procedures before choosing a MySentry configuration." },
-        { title: "Configure Eligible Users", description: "Confirm supported devices, plans, regional availability, permissions, contacts, and the alert workflows each role may use." },
+        { title: "Set Up Workers and Contacts", description: "Confirm supported devices, plans, regional availability, permissions, contacts, and the alert workflows each role may use." },
         { title: "Train and Test", description: "Explain when to use a Panic Alarm or Safety Check, test approved scenarios, and maintain a separate process for disconnected or urgent situations." },
       ]}
       primaryCta={{ text: "Book a Demo", href: "/contact" }}
       secondaryCta={{ text: "Review How MySentry Works", href: "/how-it-works" }}
-      directAnswer={`MySentry connects eligible ${industry.toLowerCase()} workers to user-activated Panic Alarms, scheduled Safety Checks, supported-device incident detection, permission-based alert context, designated contacts, and 24/7 professional monitoring. After verification, monitoring can contact emergency services when appropriate.`}
+      directAnswer={`MySentry gives ${industry.toLowerCase()} teams one configured workflow for worker alerts and Safety Checks, supported-device signals, permitted context, and agreed contacts. Agents review permitted alert context through 24/7 professional monitoring when enabled and available. Emergency escalation follows verification and the applicable response process; dispatch and arrival are not guaranteed.`}
       howItWorks={[
-        "An eligible worker installs MySentry on a currently supported device and completes the required setup.",
+        "Each worker installs MySentry on a currently supported device and completes the required setup.",
         "The organization documents the intended alert, contact, and escalation workflow for each covered role.",
-        "A worker can start a supported Panic Alarm or Safety Check. An eligible device-detected event may also begin a check-in.",
-        "Eligible 24/7 professional monitoring can review the available permitted context, attempt contact, and coordinate with designated contacts or emergency services when appropriate.",
+        "Start a Panic Alarm or Safety Check with supported controls and completed setup. A supported-device signal starts a check-in when the configured event conditions are met.",
+        "When an alert reaches professional monitoring, agents review permitted context and attempt contact. Emergency escalation follows verification and the applicable response process.",
       ]}
       afterAlert={[
         "The worker may cancel or close the alert if safe and able to respond.",
-        "Eligible monitoring may review the context available for that alert.",
+        "Agents review the permitted context received through the active professional monitoring workflow.",
         "Designated organizational contacts may be notified according to the configured workflow.",
-        "After verification, monitoring can contact emergency services, including 911, when appropriate.",
+        "Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed.",
       ]}
       bestFor={audienceExamples}
       notIdealFor={[
@@ -61,22 +61,22 @@ export default function IndustrySafetyPage({
         "Connect MySentry alerts to the organization's documented contacts, escalation steps, training, and emergency procedures.",
       ]}
       faqs={[
-        { question: `How can MySentry support ${industry.toLowerCase()} workers?`, answer: "Eligible workers can use supported Panic Alarm and Safety Check controls. Compatible devices may also offer eligible fall or crash detection. An alert may include permitted location, audio, video, or account context when available." },
+        { question: `How does MySentry support ${industry.toLowerCase()} workers?`, answer: "On a supported, configured setup, workers use Panic Alarm and Safety Checks to start an alert plan. Supported fall or crash signals follow configured event checks. Location, audio, video or account context depends on device support, permissions and connectivity." },
         { question: "Does MySentry guarantee regulatory compliance?", answer: "No. MySentry does not certify OSHA, HIPAA, labor, privacy, school, hospitality, or other regulatory compliance. Review applicable requirements with qualified counsel and safety professionals." },
-        { question: "Can an employer track workers continuously?", answer: "MySentry should not be described or deployed as covert tracking. Workforce use requires clear policy, appropriate consent, defined permissions, and review of applicable laws and agreements." },
+        { question: "What privacy boundaries apply to workforce use?", answer: "MySentry should not be described or deployed as covert tracking. Workforce use requires clear policy, appropriate consent, defined permissions, and review of applicable laws and agreements." },
         { question: "What happens when connectivity is unavailable?", answer: "Alert delivery and shared context require an available supported connection. Organizations should confirm coverage and maintain a separate procedure for disconnected areas." },
-        { question: "When should a worker call emergency services directly?", answer: "If a worker can safely call 911 or local emergency services during an immediate emergency, they should follow the organization's approved procedure. MySentry adds configured alerts, context, contacts, and monitoring on supported setups." },
+        { question: "When should a worker call emergency services directly?", answer: "During an immediate emergency, call 911 or local emergency services directly when safe and able, following the organization's approved procedure. MySentry supports that plan through configured alerts, permitted context, contacts and monitoring options." },
       ]}
       setupRequirements={{
-        devices: "Currently supported phones and, for optional wearable features, an eligible watch configuration. Confirm exact compatibility before rollout.",
+        devices: "Currently supported phones and, for optional wearable features, a supported watch-phone configuration. Confirm exact compatibility before rollout.",
         permissions: "Notification, location, motion, background, microphone, camera, and contact permissions depend on the approved workflow and device support.",
         connectivity: "Alert delivery and shared context require an available supported network connection. Confirm coverage across intended work areas.",
         limitations: "Feature operation depends on supported devices, app state, permissions, connectivity, plan, region, and service availability. Employers remain responsible for applicable safety, privacy, labor, and emergency procedures.",
       }}
       proofBlocks={[
-        { claim: "User-activated safety controls", detail: "Eligible workers may use available phone, watch, or configured voice controls to start a Panic Alarm." },
+        { claim: "User-activated safety controls", detail: "Start a Panic Alarm through supported phone, watch or configured voice controls, with the required device setup, permissions and connectivity." },
         { claim: "Permission-based alert context", detail: "Available location, audio, video, contact, or account context depends on feature support and enabled permissions." },
-        { claim: "Configurable organizational workflow", detail: "Teams can define designated contacts and internal procedures around eligible alerts without treating the service as a compliance guarantee." },
+        { claim: "Configurable organizational workflow", detail: "Agree designated contacts and internal response procedures around configured MySentry alerts. The service does not guarantee compliance." },
       ]}
       relatedLinks={[
         { text: "Lone Worker Safety App", href: "/use-cases/lone-worker-safety-app" },

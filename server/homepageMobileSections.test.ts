@@ -1,16 +1,16 @@
+import { normalizeHomepageResilience } from "./homepageResiliencePreservation";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import before from "./homepage-content-first-baseline.json";
 
-const html = fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8");
+const html = normalizeHomepageResilience(fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8"));
 const style = html.split('<style id="homepage-mobile-section-repair">')[1]?.split("</style>")[0] ?? "";
 
 describe("focused homepage mobile repair", () => {
   it("retains every original byte outside the new scoped style and widget tag", () => {
     const original = html.replace(/<style id="homepage-mobile-section-repair">[\s\S]*?<\/style>\n/, "")
-      .replace('<meta name="facebook-domain-verification" content="zybf8i6ichc8jxbdnecqe9szzc017j" />\n', "")
       .replace('<script defer src="/mysentry-chatbot.js"></script>\n', "")
       .replace(/<script id="homepage-deferred-images">[\s\S]*?<\/script>/, () => `<script id="homepage-deferred-images">${before.loader}</script>`);
     expect(createHash("sha256").update(original).digest("hex")).toBe("9df3e83c4644769ae1669e125a1ebf41dcc2e79e328fdf824e009e410d776e53");

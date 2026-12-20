@@ -8,30 +8,9 @@ import viteConfig from "../../vite.config";
 import { registerExactHomepageAssetAliases } from "./exactHomepageAssetAliases";
 import { renderSeoHtml } from "../seo/render-seo-html";
 import { resolveMeta } from "../seo/resolve-meta";
+import { v14MockupDefaults, renderV14EditorPreview } from "../v14HomepageEditorPreview";
 
 export async function setupVite(app: Express, server: Server) {
-  // Keep development preview parity with the owner-supplied v17 homepage
-  // document used at production root. Vite continues to serve every asset and
-  // all non-root SPA routes normally.
-  app.get("/", (req, res, next) => {
-    const accept = req.headers.accept ?? "";
-    const acceptsHtml =
-      accept === "" || accept.includes("text/html") || accept.includes("*/*");
-    const exactHomepagePath = path.resolve(
-      process.cwd(),
-      "client",
-      "public",
-      "mysentry-homepage-v17.html"
-    );
-
-    if (!acceptsHtml || !fs.existsSync(exactHomepagePath)) return next();
-
-    res
-      .status(200)
-      .set({ "Cache-Control": "no-cache", "Content-Type": "text/html" })
-      .sendFile(exactHomepagePath);
-  });
-
   registerExactHomepageAssetAliases(app);
 
   const serverOptions = {
@@ -45,6 +24,23 @@ export async function setupVite(app: Express, server: Server) {
     configFile: false,
     server: serverOptions,
     appType: "custom",
+  });
+
+  // Staging only: native mockups receive genuine JSX edit locations and the
+  // same runtime as other pages. Original markup, CSS and scripts stay in place.
+  app.get("/", async (req, res, next) => {
+    const accept = req.headers.accept ?? "";
+    if (!(accept === "" || accept.includes("text/html") || accept.includes("*/*"))) return next();
+    try {
+      const original = await fs.promises.readFile(path.resolve(process.cwd(), "client/public/mysentry-homepage-v14.html"), "utf8");
+      const module = await vite.ssrLoadModule("/src/preview/V14HomepageMockups.tsx");
+      const document = renderV14EditorPreview(original, module.getV14MockupElements(v14MockupDefaults(original)));
+      const preview = await vite.transformIndexHtml(req.originalUrl, document);
+      res.status(200).set({ "Cache-Control": "no-cache", "Content-Type": "text/html" }).end(preview);
+    } catch (error) {
+      vite.ssrFixStacktrace(error as Error);
+      next(error);
+    }
   });
 
   const renderPage: express.RequestHandler = async (req, res, next) => {
@@ -69,6 +65,22 @@ export async function setupVite(app: Express, server: Server) {
       // in preview. Preserve all existing Vite pages and exact homepage delivery.
       if (new URL(url, "https://mysentry.ai").pathname.replace(/\/+$/, "") === "/download") {
         page = renderSeoHtml(page, await resolveMeta("/download", "https://mysentry.ai"));
+        res.set("X-Robots-Tag", "noindex, follow");
+      }
+      if (new URL(url, "https://mysentry.ai").pathname.replace(/\/+$/, "") === "/nurses") {
+        page = renderSeoHtml(page, await resolveMeta("/nurses", "https://mysentry.ai"));
+        page = page.replace("</head>", '<link rel="stylesheet" href="/src/pages/nurses-v15.css"></head>');
+        res.set("X-Robots-Tag", "noindex, follow");
+      }
+      if (new URL(url, "https://mysentry.ai").pathname.replace(/\/+$/, "") === "/seniors") {
+        page = renderSeoHtml(page, await resolveMeta("/seniors", "https://mysentry.ai"));
+        page = page.replace("</head>", '<link rel="stylesheet" href="/src/pages/seniors-v6.css"></head>');
+        res.set("X-Robots-Tag", "noindex, follow");
+      }
+      const familyPath = new URL(url, "https://mysentry.ai").pathname.replace(/\/+$/, "");
+      if (["/families", "/use-cases/family-safety-app"].includes(familyPath)) {
+        page = renderSeoHtml(page, await resolveMeta(familyPath, "https://mysentry.ai"));
+        page = page.replace("</head>", '<link rel="stylesheet" href="/src/pages/family-v4.css"></head>');
         res.set("X-Robots-Tag", "noindex, follow");
       }
       res.status(200).set({ "Content-Type": "text/html" }).end(page);

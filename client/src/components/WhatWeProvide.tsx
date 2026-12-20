@@ -10,7 +10,7 @@ export default function WhatWeProvide() {
             Personal Safety and Health Monitoring
           </h2>
           <p className="text-xl text-gray-600">
-            MySentry brings user-activated safety tools, supported-device detection, wellness signals, trusted contacts, and eligible professional monitoring into one connected experience.
+            MySentry brings user-activated safety tools, supported-device detection, wellness signals, trusted contacts, and professional monitoring into one connected experience.
           </p>
         </div>
 
