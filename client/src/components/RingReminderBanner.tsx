@@ -48,7 +48,7 @@ export default function RingReminderBanner() {
               </h3>
 
               <p className="text-gray-600 leading-relaxed mb-4">
-                Your Ring cameras support home security. MySentry adds user-activated personal safety tools, trusted contacts, and eligible professional monitoring that can go with you. Ring users can review current eligibility, pricing, and availability through the Ring App Store.
+                Your Ring cameras support home security. MySentry adds user-activated personal safety tools, trusted contacts, and professional monitoring that can go with you. Ring users can review current eligibility, pricing, and availability through the Ring App Store.
               </p>
 
               <p className="text-sm font-semibold text-[#255044] mb-8">

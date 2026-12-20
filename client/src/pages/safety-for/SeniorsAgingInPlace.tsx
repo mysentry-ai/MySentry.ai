@@ -14,11 +14,11 @@ const faqs = [
   },
   {
     question: "What happens if my parent falls and cannot reach their phone?",
-    answer: "A supported Apple or Samsung watch event can start the configured MySentry Panic Alarm workflow. Family and eligible 24/7 professional monitoring can receive the event with permitted context. After verification, monitoring can contact emergency services, including 911, when appropriate. No watch detects every fall."
+    answer: "A supported Apple or Samsung watch event can start the configured MySentry Panic Alarm workflow. Family and 24/7 professional monitoring can receive the event with permitted context. After verification, monitoring can contact emergency services, including 911, when appropriate. No watch detects every fall."
   },
   {
     question: "How is MySentry different from a medical alert pendant?",
-    answer: "MySentry combines supported watch events with configured voice and device panic triggers, AI-supported wellness analysis, trusted contacts, live location, permitted phone audio or video, and eligible 24/7 professional monitoring. Confirm device, plan, permission, connectivity, and regional eligibility before setup."
+    answer: "MySentry combines supported watch events with configured voice and device panic triggers, AI-supported wellness analysis, trusted contacts, live location, permitted phone audio or video, and 24/7 professional monitoring. Confirm device, plan, permission, connectivity, and regional eligibility before setup."
   },
   {
     question: "Can I monitor my parent's safety from my own phone?",

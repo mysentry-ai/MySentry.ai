@@ -26,9 +26,9 @@ export const industries: IndustryContent[] = [
         "Medical emergencies happening to staff in remote locations."
       ],
       empathy: "We know the anxiety of sending your staff into unpredictable environments where help feels miles away.",
-      answer: "MySentry provides a discreet panic button on their watch and automatic check-ins for high-risk visits.",
-      change: "Your caregivers go from feeling vulnerable and isolated to being constantly connected to professional protection.",
-      endResult: "A confident care team that focuses on patients, not their own safety."
+      answer: "During home visits, MySentry links supported Panic Alarm and Safety Checks with chosen contacts in one connected service. When the service is available and activated for the configured setup, 24/7 professional monitoring agents review permitted alert context and coordinate next steps.",
+      change: "Confirm device setup, permissions, and connectivity, then agree who reviews visit alerts, confirms details, and handles follow-up, including direct local emergency calls.",
+      endResult: "A care team with a shared alert plan, not a guarantee of protection."
     },
     image: "/images/industries/home-healthcare.jpg"
   },
@@ -43,9 +43,9 @@ export const industries: IndustryContent[] = [
         "High-stress environments leading to unmonitored health incidents."
       ],
       empathy: "It's unacceptable that those who care for others often fear for their own physical safety at work.",
-      answer: "MySentry delivers prompt duress alarms that alert security teams with precise indoor location data.",
-      change: "Staff move from looking over their shoulders to focusing entirely on saving lives.",
-      endResult: "A secure healing environment where safety incidents are de-escalated in seconds."
+      answer: "Supported staff alerts share permitted location details with chosen contacts, subject to device setup and connectivity. After service activation, professional monitoring agents review alert context when the service is available.",
+      change: "Agree the staff alert pathway alongside hospital security and existing emergency procedures.",
+      endResult: "Clear review and escalation roles; response timing is not guaranteed."
     },
     image: "/images/industries/healthcare-pharma.jpg"
   },
@@ -60,9 +60,9 @@ export const industries: IndustryContent[] = [
         "Health emergencies (heart attack, stroke) going unnoticed."
       ],
       empathy: "You worry that if an employee falls or has a medical emergency, no one will know until it's too late.",
-      answer: "MySentry detects falls and health anomalies automatically, dispatching help even if they can't speak.",
-      change: "Shift from reactive tragedy management to proactive, real-time workforce protection.",
-      endResult: "Zero unassisted incidents and a workforce that knows you have their back 24/7."
+      answer: "For lone workers, MySentry supports alerts from supported fall signals and Panic Alarm, subject to device setup and connectivity; detection and dispatch are not guaranteed.",
+      change: "Plan alert review, permissions, and weak-signal backups before staff use the service.",
+      endResult: "An agreed workforce alert plan that supports, not replaces, site safety procedures."
     },
     image: "/images/industries/business-ops.jpg"
   },
@@ -77,9 +77,9 @@ export const industries: IndustryContent[] = [
         "Cash handling staff targeted for theft or coercion."
       ],
       empathy: "Managing large crowds shouldn't mean accepting abuse or physical threats as 'part of the job'.",
-      answer: "MySentry empowers staff to silently summon security backup without escalating the situation.",
-      change: "Transform a chaotic, high-risk floor into a controlled environment with rapid response capabilities.",
-      endResult: "Staff who feel empowered to enforce rules, knowing backup is just a tap away."
+      answer: "When staff need help, Panic Alarm on a supported, configured device alerts chosen contacts, subject to connectivity. Professional monitoring is available for an activated configured service, where provided.",
+      change: "Confirm alert review, permitted context, and venue escalation roles before rollout.",
+      endResult: "Staff know the alert process and local backup options; response is not guaranteed."
     },
     image: "/images/industries/gaming.jpg"
   },
@@ -94,9 +94,9 @@ export const industries: IndustryContent[] = [
         "Driving fatigue leading to vehicle accidents."
       ],
       empathy: "The isolation of field work creates a dangerous gap between an accident and medical attention.",
-      answer: "MySentry monitors vitals and location, bridging the gap between remote sites and emergency responders.",
-      change: "Technicians stop being 'out of reach' and start being 'always connected' to safety.",
-      endResult: "Remote operations that are as safe and monitored as your headquarters."
+      answer: "During supported field-work alerts, MySentry shares permitted location and wellness context, subject to device setup and connectivity; wellness signals are reviewed without diagnosis.",
+      change: "Agree remote-site contacts, alert review, and backups for weak or missing connectivity.",
+      endResult: "A planned alert pathway for field work; continuous connection and safety are not guaranteed."
     },
     image: "/images/industries/telecom.jpg"
   },
@@ -111,9 +111,9 @@ export const industries: IndustryContent[] = [
         "Theft interventions turning violent unexpectedly."
       ],
       empathy: "Your team shouldn't have to choose between providing great service and protecting themselves.",
-      answer: "MySentry puts a security guard on their wrist, ready to intervene the moment a situation turns sour.",
-      change: "Employees go from feeling exposed at the counter to feeling secure and supported.",
-      endResult: "A welcoming customer experience built on the foundation of staff safety."
+      answer: "Panic Alarm on a supported, configured device shares permitted alert details with chosen contacts, subject to connectivity. Professional monitoring is available for an activated configured service, where provided.",
+      change: "Set opening, closing, and escalation procedures before staff rely on an alert.",
+      endResult: "A practical alert pathway alongside store safety procedures and local emergency options."
     },
     image: "/images/industries/retail.jpg"
   },
@@ -128,9 +128,9 @@ export const industries: IndustryContent[] = [
         "Predictable patterns making agents easy targets."
       ],
       empathy: "The 'open house' shouldn't be a gamble with your personal safety.",
-      answer: "MySentry's MeetSafe feature sets automatic timers for showings -if you don't check in, we send help.",
-      change: "Agents stop fearing the 'what if' and start showing properties with total confidence.",
-      endResult: "More showings, more sales, and zero safety compromises."
+      answer: "For property showings, MySentry supports Safety Checks on supported, configured devices, subject to connectivity; alert delivery and response are not guaranteed.",
+      change: "Choose contacts, review permissions and signal coverage, and agree showing check-ins.",
+      endResult: "A clearer showing plan without a promise of safety or emergency arrival."
     },
     image: "/images/industries/real-estate.jpg"
   },
@@ -145,9 +145,9 @@ export const industries: IndustryContent[] = [
         "Irregular hours in unfamiliar locations."
       ],
       empathy: "Chasing the story shouldn't mean becoming the story due to a safety incident.",
-      answer: "MySentry tracks location and health status, ensuring crews are safe even in volatile environments.",
-      change: "From high-risk exposure to calculated, monitored safety during every assignment.",
-      endResult: "Bold storytelling supported by an invisible, unbreakable safety net."
+      answer: "During assignments, supported alerts share permitted context with chosen contacts, subject to device setup and connectivity. Professional monitoring is available for an activated configured service, where provided.",
+      change: "Plan assignment contacts, check-ins, and disconnected-area backups before travel.",
+      endResult: "A shared alert plan that supplements assignment safety and local emergency options."
     },
     image: "/images/industries/media.jpg"
   },
@@ -162,9 +162,9 @@ export const industries: IndustryContent[] = [
         "Staff facing aggression from students or parents."
       ],
       empathy: "Educators are there to teach, not to be first responders without support.",
-      answer: "MySentry connects every classroom directly to campus security and local police promptly.",
-      change: "Schools transform from soft targets into interconnected, responsive safety networks.",
-      endResult: "A campus where safety is handled by the system, letting teachers focus on students."
+      answer: "Staff alerts on supported, configured devices notify chosen contacts, subject to connectivity. Professional monitoring is available for an activated configured service, where provided; direct police routing is not promised.",
+      change: "Confirm approved users, consent, alert reviewers, and campus emergency responsibilities.",
+      endResult: "Clear staff alert roles alongside campus emergency procedures, not a safety guarantee."
     },
     image: "/images/industries/education.jpg"
   },
@@ -179,9 +179,9 @@ export const industries: IndustryContent[] = [
         "Privacy concerns limiting safety tool options."
       ],
       empathy: "Serving the public shouldn't come at the cost of personal security.",
-      answer: "MySentry provides discreet, reliable duress alarms that comply with strict privacy and security standards.",
-      change: "Civil servants move from vulnerability to protected, monitored engagements.",
-      endResult: "Uninterrupted public service delivered by a safe and confident workforce."
+      answer: "For field and counter staff, Panic Alarm on supported, configured devices shares permitted alert details, subject to connectivity. Confirm privacy and security needs before rollout.",
+      change: "Agree consent, data access, alert reviewers, and escalation responsibilities.",
+      endResult: "A reviewed staff alert pathway; compliance and personal safety are not guaranteed."
     },
     image: "/images/industries/government.jpg"
   },
@@ -196,9 +196,9 @@ export const industries: IndustryContent[] = [
         "Opening/closing procedures with high vulnerability."
       ],
       empathy: "The responsibility of handling assets brings a constant, underlying threat of violence.",
-      answer: "MySentry links silent alarms directly to law enforcement, bypassing delays.",
-      change: "Staff shift from hyper-vigilance to trusting the system to handle the threat.",
-      endResult: "Secure financial institutions where staff safety is as fortified as the vault."
+      answer: "For branch staff, Panic Alarm on supported, configured devices alerts chosen contacts, subject to connectivity. When the service is available and activated for the configured setup, professional monitoring agents review permitted alert context.",
+      change: "Agree alert review and direct local emergency backup alongside branch security procedures; escalation to 911 follows verification and the applicable response process, without guaranteed dispatch or arrival.",
+      endResult: "A staff alert plan that does not replace security controls or local emergency calls."
     },
     image: "/images/industries/banking.jpg"
   }

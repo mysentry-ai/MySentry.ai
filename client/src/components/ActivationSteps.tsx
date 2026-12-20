@@ -20,7 +20,7 @@ export default function ActivationSteps() {
       {
         step: "01",
         title: "Pick Your Plan",
-        description: "Individual or Family. Monthly or Yearly. Takes 60 seconds.",
+        description: "Choose Individual or Family, with monthly or annual billing.",
         icon: CreditCard,
         details: [
           "Go to Pricing and choose Individual or Family",
@@ -38,19 +38,19 @@ export default function ActivationSteps() {
           "Download MySentry from the App Store or Google Play",
           "Log in with your new account",
           "Grant location, camera, and notification permissions",
-          "Connect your smartwatch for full protection"
+          "Connect a supported smartwatch and review its permissions"
         ]
       },
       {
         step: "03",
         title: "Add Your Safety Circle",
-        description: "Add up to 3 emergency contacts. They get alerts when it matters.",
+        description: "Add up to 3 emergency contacts and review alert settings.",
         icon: ShieldCheck,
         details: [
-          "Add up to 3 trusted emergency contacts",
-          "Contacts receive alerts with your location and live video",
+          "Add up to 3 trusted emergency contacts and review how alerts are shared",
+          "Contacts receive only permitted context during supported alerts",
           "Test your PANIC button in Test Mode first",
-          "You are now protected 24/7"
+          "Confirm your alert setup and monitoring availability"
         ]
       }
     ],
@@ -70,7 +70,7 @@ export default function ActivationSteps() {
       {
         step: "02",
         title: "Set Up in Minutes",
-        description: "Works on the phone you already have. No new hardware required.",
+        description: "Start with a supported phone. Some features also need a supported watch.",
         icon: Smartphone,
         details: [
           "Download MySentry from the App Store or Google Play",
@@ -82,13 +82,13 @@ export default function ActivationSteps() {
       {
         step: "03",
         title: "Live Confidently",
-        description: "Fall detection, health monitoring, and a PANIC button always on your wrist.",
+        description: "Review fall detection, health awareness, and PANIC settings for your setup.",
         icon: ShieldCheck,
         details: [
           "Add a family member or caregiver as emergency contact",
-          "Fall detection activates automatically, no setup needed",
+          "Review fall detection settings before relying on alerts",
           "Test your PANIC button in Test Mode",
-          "24/7 professional monitoring is active from day one"
+          "Review 24/7 professional monitoring requirements before relying on the service"
         ]
       }
     ],
@@ -119,14 +119,14 @@ export default function ActivationSteps() {
       },
       {
         step: "03",
-        title: "Go Anywhere Safely",
-        description: "MeetSafe, voice-activated panic, and live video. You are never alone.",
+        title: "Plan Your Next Outing",
+        description: "Review MeetSafe, configured voice panic, and permitted video.",
         icon: ShieldCheck,
         details: [
-          "Add up to 3 trusted emergency contacts",
+          "Add up to 3 trusted emergency contacts and review how alerts are shared",
           "Use MeetSafe to share a live check-in with friends",
           "Test your PANIC button in Test Mode",
-          "Voice-activate panic with 'Hey Siri, I need help'"
+          "Review voice commands for your supported phone and settings"
         ]
       }
     ],
@@ -146,7 +146,7 @@ export default function ActivationSteps() {
       {
         step: "02",
         title: "Set Up Your Account",
-        description: "Admin dashboard ready in minutes.",
+        description: "Set up your account and invite employees.",
         icon: Mail,
         details: [
           "Enter company and billing details",
@@ -157,14 +157,14 @@ export default function ActivationSteps() {
       },
       {
         step: "03",
-        title: "Monitor Your Team",
-        description: "See who is protected and who needs attention.",
+        title: "Help Employees Get Set Up",
+        description: "Review employee setup and support responsibilities.",
         icon: Users,
         details: [
           "Employees download MySentry and activate",
-          "Monitor adoption and safety status from your dashboard",
-          "Receive alerts when any employee triggers a panic or fall",
-          "Generate duty-of-care reports for compliance"
+          "Share setup instructions with employees",
+          "Employees use configured safety features according to their setup",
+          "Review workplace safety procedures alongside account setup"
         ]
       }
     ]
@@ -181,7 +181,7 @@ export default function ActivationSteps() {
             HOW IT WORKS
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Activation is simple. Choose your path below to see how easy it is to get protected.
+            Choose your path to review devices, contacts, permissions, and your MySentry setup.
           </p>
         </div>
 

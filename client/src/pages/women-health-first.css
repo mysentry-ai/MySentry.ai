@@ -1,0 +1,532 @@
+.women-health-first {
+  --women-ink: #1a1a1a;
+  --women-green: #255044;
+  --women-navy: #003d60;
+  color: var(--women-ink);
+}
+
+.women-health-first .women-hero {
+  min-height: 760px;
+  padding-top: 10rem;
+  padding-bottom: 5rem;
+}
+
+.women-health-first .women-hero > .absolute {
+  inset: 6rem 0 0 51%;
+}
+
+.women-health-first .women-hero > .absolute img {
+  opacity: 1;
+  object-position: 54% center;
+}
+
+.women-health-first .women-hero > .absolute > div {
+  background: linear-gradient(90deg, #e8f5e9 0%, rgb(232 245 233 / 15%) 25%, transparent 45%);
+}
+
+.women-health-first .women-hero .container > div > div {
+  max-width: 52%;
+}
+
+.women-health-first .women-hero h1 {
+  font-size: clamp(2.4rem, 4.1vw, 4.3rem);
+  line-height: 1.08;
+  text-transform: none;
+}
+
+.women-health-first .women-hero a {
+  width: fit-content;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.women-health-first .women-section {
+  padding: clamp(4rem, 7vw, 7rem) 0;
+}
+
+.women-health-first .women-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.women-health-first h2 {
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  line-height: 1.15;
+  text-transform: none;
+  margin-bottom: 1.25rem;
+}
+
+.women-health-first .women-eyebrow {
+  color: var(--women-green);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+}
+
+.women-health-first .women-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: #e8f5e9;
+  min-height: 400px;
+  isolation: isolate;
+}
+
+.women-health-first .women-photo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  object-fit: cover;
+}
+
+.women-health-first .women-photo-caption {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: fit-content;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgb(255 255 255 / 65%);
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 95%);
+  color: var(--women-green);
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 8%);
+}
+
+.women-health-first .women-photo-caption svg {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.women-health-first .women-limit {
+  margin-top: 1.25rem;
+  color: #52605a;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.women-health-first .women-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+  color: var(--women-green);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.women-health-first .women-text-link svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.women-health-first .women-text-link:hover svg {
+  transform: translateX(4px);
+}
+
+.women-health-first a:focus-visible {
+  outline: 3px solid #255044;
+  outline-offset: 5px;
+}
+
+.women-health-first .women-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+
+.women-health-first .women-feature-card {
+  overflow: hidden;
+  border: 1px solid #e1e9e5;
+  border-radius: 1.75rem;
+  background: white;
+  box-shadow: 0 12px 32px rgb(0 61 96 / 5%);
+}
+
+.women-health-first .women-feature-image {
+  position: relative;
+  height: 245px;
+  overflow: hidden;
+}
+
+.women-health-first .women-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  transition: transform 400ms ease;
+}
+
+.women-health-first .women-feature-card:hover .women-feature-image img {
+  transform: scale(1.035);
+}
+
+.women-health-first .women-feature-number {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 99px;
+  background: white;
+  color: var(--women-green);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.women-health-first .women-feature-number svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.women-health-first .women-feature-copy {
+  padding: 1.75rem;
+}
+
+.women-health-first .women-feature-copy h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.women-health-first .women-feature-copy p,
+.women-health-first .women-response-intro,
+.women-health-first .women-response-steps p,
+.women-health-first .women-setup-steps p {
+  color: #52605a;
+  line-height: 1.7;
+}
+
+.women-health-first .women-scenarios {
+  background: #f8fafc;
+}
+
+.women-health-first .women-section-heading {
+  max-width: 720px;
+  margin-bottom: 2.5rem;
+}
+
+.women-health-first .women-response {
+  background: #e8f5e9;
+}
+
+.women-health-first .women-response-photo {
+  min-height: 450px;
+}
+
+.women-health-first .women-response-steps,
+.women-health-first .women-setup-steps {
+  list-style: none;
+  padding: 0;
+  margin: 1.75rem 0;
+}
+
+.women-health-first .women-response-steps li,
+.women-health-first .women-setup-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.women-health-first .women-step-number {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: white;
+  background: var(--women-green);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.women-health-first .women-response-steps h3,
+.women-health-first .women-setup-steps h3 {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.women-health-first .women-response-steps p,
+.women-health-first .women-setup-steps p {
+  font-size: 0.95rem;
+}
+
+.women-health-first .women-setup-steps > li > svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+  color: var(--women-green);
+  margin-top: 0.15rem;
+}
+
+.women-health-first .women-plans {
+  padding-top: 0;
+}
+
+.women-health-first .women-plan-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  border-radius: 2rem;
+  overflow: hidden;
+  background: var(--women-navy);
+  color: white;
+}
+
+.women-health-first .women-plan-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 570px;
+  object-fit: cover;
+  object-position: 65% center;
+}
+
+.women-health-first .women-plan-content {
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.women-health-first .women-plan-content .women-eyebrow {
+  color: #a9e9be;
+}
+
+.women-health-first .women-plan-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 0.25rem 0 1.75rem;
+  border-bottom: 1px solid rgb(255 255 255 / 25%);
+}
+
+.women-health-first .women-plan-options h3 {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.women-health-first .women-plan-options p {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.women-health-first .women-plan-options .women-price {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0.8rem;
+}
+
+.women-health-first .women-price span {
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.women-health-first .women-plan-included {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.women-health-first .women-plan-included svg {
+  color: #a9e9be;
+  flex: 0 0 1.2rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+}
+
+.women-health-first .women-trial-note {
+  margin: 1.1rem 0;
+  color: #dce9ec;
+}
+
+.women-health-first .women-trial-link {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.women-health-first .women-trial-button {
+  min-height: 3.5rem;
+  height: auto;
+  padding: 1rem 1.5rem;
+  border-radius: 99px;
+  background: #255044;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: normal;
+  text-transform: none;
+}
+
+.women-health-first .women-trial-button:hover {
+  background: #386758;
+}
+
+.women-health-first .women-plan-details {
+  display: block;
+  width: fit-content;
+  margin-top: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 0.9rem;
+}
+
+.women-health-first .women-plan-content .women-limit {
+  color: #d1e1e7;
+  font-size: 0.8rem;
+}
+
+.women-health-first .women-plan-content a:focus-visible {
+  outline-color: #a9e9be;
+}
+
+@media (max-width: 900px) {
+  .women-health-first .women-hero {
+    min-height: 680px;
+  }
+
+  .women-health-first .women-split {
+    gap: 2rem;
+  }
+
+  .women-health-first .women-feature-grid {
+    gap: 1rem;
+  }
+
+  .women-health-first .women-feature-copy {
+    padding: 1.25rem;
+  }
+
+  .women-health-first .women-feature-image {
+    height: 200px;
+  }
+
+  .women-health-first .women-plan-panel {
+    grid-template-columns: minmax(0, 0.65fr) minmax(0, 1.35fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .women-health-first .women-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+    padding-top: 7.5rem;
+    padding-bottom: 2rem;
+    gap: 2rem;
+  }
+
+  .women-health-first .women-hero .container {
+    order: 0;
+    margin-top: 0;
+  }
+
+  .women-health-first .women-hero .container > div > div {
+    max-width: 100%;
+  }
+
+  .women-health-first .women-hero > .absolute {
+    position: relative;
+    inset: auto;
+    order: 1;
+    width: calc(100% - 2rem);
+    height: 300px;
+    border-radius: 1.5rem;
+    overflow: hidden;
+  }
+
+  .women-health-first .women-hero > .absolute > div {
+    display: none;
+  }
+
+  .women-health-first .women-hero > .absolute img {
+    object-position: center 38%;
+  }
+
+  .women-health-first .women-hero h1 {
+    font-size: clamp(2.4rem, 8vw, 3.6rem);
+  }
+
+  .women-health-first .women-hero a {
+    max-width: 100%;
+    min-height: 3.5rem;
+    height: auto;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .women-health-first .women-split,
+  .women-health-first .women-feature-grid,
+  .women-health-first .women-plan-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .women-health-first .women-photo,
+  .women-health-first .women-response-photo {
+    min-height: 320px;
+  }
+
+  .women-health-first .women-health-photo {
+    order: 1;
+  }
+
+  .women-health-first .women-feature-grid {
+    margin-top: 2rem;
+    gap: 1.5rem;
+  }
+
+  .women-health-first .women-feature-image {
+    height: 240px;
+  }
+
+  .women-health-first .women-feature-copy {
+    padding: 1.5rem;
+  }
+
+  .women-health-first .women-response-photo {
+    order: 1;
+  }
+
+  .women-health-first .women-plan-photo {
+    height: 270px;
+  }
+
+  .women-health-first .women-plan-photo img {
+    min-height: 0;
+    object-position: center 40%;
+  }
+
+  .women-health-first .women-plan-options {
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .women-health-first *,
+  .women-health-first *::before,
+  .women-health-first *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

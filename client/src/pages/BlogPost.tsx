@@ -361,6 +361,15 @@ const BlogPost = () => {
             }}
           />
 
+          {isExactRingPressRelease && (
+            <aside aria-label="Current service terms" className="mt-8 rounded-2xl border border-[#004F7B] bg-[#F3F8FA] p-6 text-[#004F7B]">
+              <h2 className="text-xl font-bold mb-2">Current service terms</h2>
+              <p>The announcement above is preserved as originally published. 24/7 professional monitoring is included in all paid MySentry plans. Individual: $15/month or $144/year. Family: $30/month or $288/year for you plus up to 5 loved ones, 6 people total. 7-day free trial, cancel anytime.</p>
+              <p className="mt-2">The Ring offer is separate: $4.99/month per device. Features depend on supported devices, permissions and connection. MySentry does not replace emergency services or medical advice.</p>
+              <a href="/pricing" className="inline-block mt-3 underline font-bold">Review current pricing</a>
+            </aside>
+          )}
+
           {/* Tags */}
           {!isExactRingPressRelease && Array.isArray(post.tags) && post.tags.length > 0 && (
             <div className="mt-12 pt-8 border-t border-gray-200">

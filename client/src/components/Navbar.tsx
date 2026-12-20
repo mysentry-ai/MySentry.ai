@@ -18,7 +18,7 @@ export default function Navbar() {
     if (!shell) return;
     const dispose = initializePublicNavigation(shell);
     const header = shell.querySelector<HTMLElement>(".site-header")!;
-    const banner = shell.querySelector<HTMLElement>(".ring-marquee-banner")!;
+    const banner = shell.querySelector<HTMLElement>(".topbar")!;
     const measure = () => {
       shell.style.setProperty(
         "--public-header-height",

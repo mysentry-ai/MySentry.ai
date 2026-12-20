@@ -93,7 +93,7 @@ export default function HowItWorksDemo() {
           },
           {
             title: "Step 2: Alert Routed",
-            description: "An eligible alert is routed to the monitoring workflow when plan, connectivity, and regional availability allow.",
+            description: "An eligible alert is routed to the monitoring workflow when device setup, connectivity, and regional availability allow.",
             icon: Phone,
             color: "text-blue-500",
             bgColor: "bg-blue-100"

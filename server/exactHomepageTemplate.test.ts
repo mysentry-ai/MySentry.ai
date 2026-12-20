@@ -71,9 +71,9 @@ describe("owner-supplied v17 homepage", () => {
     expect(template).toContain('<header class="site-header" id="siteHeader" data-menu-open="false">');
     expect(template).toContain('<section class="hero" id="home">');
     expect(template).toContain('id="mysentry-health-v13-scroll-script"');
-    expect(template).toContain('https://www.youtube-nocookie.com/embed/7eT5sQQgsm8?rel=0&autoplay=1');
+    expect(template).toContain('https://www.youtube-nocookie.com/embed/7eT5sQQgsm8?rel=0&playsinline=1');
     expect(template).toContain(
-      "assistance is coordinated when needed, and family stays informed."
+      "With 24/7 professional monitoring active, agents review permitted alert details and coordinate next steps through the applicable response process."
     );
     expect(body).not.toContain("—");
 

@@ -61,7 +61,7 @@ const explorationAreas = [
     icon: ShieldCheck,
     title: "A personal-safety layer",
     description:
-      "Study how a future connection could complement MySentry's current user-activated alerts, supported-device events, trusted contacts, and eligible monitoring services.",
+      "Study how a future connection could complement MySentry's current user-activated alerts, supported-device events, trusted contacts, and professional monitoring services.",
   },
   {
     icon: Users,
@@ -371,7 +371,7 @@ export default function OuraRingIntegration() {
                 <p className="mt-6 text-sm font-bold uppercase tracking-[0.14em] text-[#255044]">Today with MySentry</p>
                 <h3 className="mt-3 text-2xl font-bold text-[#0F172A]">Use current MySentry safety features.</h3>
                 <p className="mt-4 leading-relaxed text-[#334155]">
-                  Review user-activated alerts, supported-device events, Safety Checks, trusted contacts, wellness context, and eligible monitoring based on current device, permission, plan, region, and connectivity requirements.
+                  Review user-activated alerts, supported-device events, Safety Checks, trusted contacts, wellness context, and professional monitoring based on current device, permission, plan, region, and connectivity requirements.
                 </p>
               </div>
 

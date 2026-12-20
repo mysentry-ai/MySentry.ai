@@ -8,7 +8,7 @@ const repoRoot = path.resolve(
 );
 const sourcePath = path.join(
   repoRoot,
-  "client/public/mysentry-homepage-v17.html"
+  "client/public/mysentry-homepage-v14.html"
 );
 const outputPath = path.join(
   repoRoot,
@@ -20,7 +20,7 @@ const fragments = [
   ["PUBLIC_HEADER_HTML", /<header class="site-header"[\s\S]*?<\/header>/g],
   [
     "PUBLIC_BANNER_HTML",
-    /<section aria-label="MySentry and Ring announcement"[\s\S]*?<\/section>/g,
+    /<div class="topbar"[\s\S]*?<\/div>/g,
   ],
   ["PUBLIC_FOOTER_HTML", /<footer class="site-footer"[\s\S]*?<\/footer>/g],
 ];
@@ -44,7 +44,7 @@ export function extractPublicShell(document) {
 export function renderPublicShell(document) {
   const values = extractPublicShell(document);
   return [
-    "// Generated from client/public/mysentry-homepage-v17.html. Do not edit by hand.",
+    "// Generated from client/public/mysentry-homepage-v14.html. Do not edit by hand.",
     "// Regenerate before builds: node scripts/generate-public-shell.mjs",
     "// First-party approved fragments only; no document CSS, hero, or scripts.",
     "",

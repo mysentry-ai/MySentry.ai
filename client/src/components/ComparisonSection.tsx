@@ -68,7 +68,7 @@ const watchPaths = [
   {
     name: "Apple Watch",
     native: "Keep Apple Fall Detection, Emergency SOS, and Medical ID emergency contacts enabled under Apple's documented setup conditions.",
-    connected: "MySentry can connect an eligible Apple fall outcome or user-triggered alert to family, permitted phone context, and eligible 24/7 professional monitoring.",
+    connected: "MySentry can connect an eligible Apple fall outcome or user-triggered alert to family, permitted phone context, and 24/7 professional monitoring.",
     href: "/compare/apple-watch-fall-detection-vs-mysentry",
   },
   {
@@ -89,7 +89,7 @@ export default function ComparisonSection() {
             Keep the watch. Add the response network.
           </h2>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-700">
-            Apple Watch and Samsung Galaxy Watch provide valuable wrist-based safety features. MySentry connects supported watch events with voice panic, wellness analysis, mixed-device family alerts, live phone context, and eligible 24/7 professional monitoring.
+            Apple Watch and Samsung Galaxy Watch provide valuable wrist-based safety features. MySentry connects supported watch events with voice panic, wellness analysis, mixed-device family alerts, live phone context, and 24/7 professional monitoring.
           </p>
         </div>
 

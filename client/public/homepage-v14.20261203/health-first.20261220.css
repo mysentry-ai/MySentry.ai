@@ -1,0 +1,18 @@
+/* December 20: health-first copy and existing people photography. */
+#hero .hero-people-photo{width:100%;max-width:560px;height:auto;aspect-ratio:1.45;object-fit:cover;border-radius:36px;box-shadow:0 24px 60px #004f7b20;position:relative;z-index:2;transform:none}
+#hero .hero-art{display:flex;align-items:center;justify-content:center;min-height:420px}
+#hero .hero-label{max-width:90%;text-align:center;white-space:normal}
+#hero .hero-copy>p:first-child{max-width:570px;font-size:clamp(17px,1.4vw,21px);line-height:1.55}
+#hero .hero-health-note{font-size:12px;line-height:1.5;color:#48636d;margin-top:14px;max-width:520px}
+.story-audience-router{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 32px}
+.story-audience-router a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;background:#004f7b;color:#fff;border-radius:999px;text-decoration:none;font-size:16px;font-weight:700;line-height:1.3;text-align:center}
+.story-audience-router a:hover{background:#003a5b}.story-audience-router a:focus-visible{outline:3px solid #004f7b;outline-offset:4px}
+#who .aud-copy h3{font-size:clamp(22px,2.2vw,30px);line-height:1.15}
+#who .aud-copy p{font-size:15px;line-height:1.5}
+#who{scroll-margin-top:100px}
+#pricing .micro{line-height:1.6}
+@media(max-width:760px){#hero .hero-art{min-height:260px;width:100%;margin-top:18px}#hero .hero-people-photo{max-width:420px;border-radius:24px;aspect-ratio:1.35}#hero .hero-copy>p:first-child{font-size:17px;line-height:1.5}#hero .hero-health-note{font-size:12px}#who{padding-top:40px}.story-audience-router{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 0 28px}.story-audience-router a{padding:12px 10px;font-size:14px}.story-audience-router a:last-child{grid-column:1/-1}#who .aud-copy h3{font-size:23px}#hero .hero-label{bottom:0;font-size:12px}#hero .orb-layer{opacity:.4}}
+@media(prefers-reduced-motion:reduce){#hero .hero-people-photo{animation:none}}
+/* Keep offscreen carousel cards within the page and give tablet pricing room. */
+#who{overflow-x:clip}
+@media(min-width:761px) and (max-width:980px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}#pricing .plan:last-child{grid-column:1/-1}#pricing .plan{min-width:0}}

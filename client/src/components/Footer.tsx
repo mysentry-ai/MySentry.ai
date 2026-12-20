@@ -17,10 +17,10 @@ export default function Footer() {
     if (!shell) return;
     const year = shell.querySelector<HTMLElement>("#year");
     if (year) year.textContent = String(new Date().getFullYear());
-    const form = shell.querySelector<HTMLFormElement>("#newsletterForm")!;
-    const email = shell.querySelector<HTMLInputElement>("#newsEmail")!;
+    const form = shell.querySelector<HTMLFormElement>("#newsletter-form")!;
+    const email = shell.querySelector<HTMLInputElement>("#email")!;
     const button = form.querySelector<HTMLButtonElement>("button")!;
-    const status = shell.querySelector<HTMLElement>("#newsletterStatus")!;
+    const status = shell.querySelector<HTMLElement>("#newsletter-status")!;
     let active = true;
     let pending = false;
     const handler = async (event: SubmitEvent) => {

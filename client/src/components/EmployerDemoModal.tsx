@@ -13,9 +13,13 @@ interface EmployerDemoModalProps {
   isOpen: boolean;
   onClose: () => void;
   planName?: string;
+  incidentAlertCopy?: boolean;
 }
 
-export default function EmployerDemoModal({ isOpen, onClose, planName = "Employer Plan" }: EmployerDemoModalProps) {
+export default function EmployerDemoModal({ isOpen, onClose, planName = "Employer Plan", incidentAlertCopy = false }: EmployerDemoModalProps) {
+  const initialMessage = incidentAlertCopy
+    ? "1. Solo-worker alert setup\n2. Named follow-up owner and backup\n3. Worker consent and workplace procedures"
+    : "1. Employee Safety Monitoring\n2. Health & Wellness Tracking\n3. Emergency Response Coordination";
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [formData, setFormData] = useState({
@@ -24,7 +28,7 @@ export default function EmployerDemoModal({ isOpen, onClose, planName = "Employe
     company: "",
     employees: "",
     phone: "",
-    message: "1. Employee Safety Monitoring\n2. Health & Wellness Tracking\n3. Emergency Response Coordination"
+    message: initialMessage
   });
 
   // tRPC mutation for demo request
@@ -39,7 +43,7 @@ export default function EmployerDemoModal({ isOpen, onClose, planName = "Employe
         company: "",
         employees: "",
         phone: "",
-        message: "1. Employee Safety Monitoring\n2. Health & Wellness Tracking\n3. Emergency Response Coordination"
+        message: initialMessage
       });
     },
     onError: (error) => {
@@ -98,10 +102,10 @@ export default function EmployerDemoModal({ isOpen, onClose, planName = "Employe
           <>
             <div className="bg-primary p-8 text-center border-b border-primary/10">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 uppercase tracking-tight leading-tight">
-                24/7 monitored safety and health for your workforce.
+                {incidentAlertCopy ? "Agree who follows up when a worker raises an alert." : "24/7 monitored safety and health for your workforce."}
               </h2>
               <p className="text-white/90 text-lg font-medium max-w-xl mx-auto">
-                Detect near-falls, falls, crashes, and abnormal Health Vitals, then escalate fast with live location and incident data.
+                {incidentAlertCopy ? "Review incident-based alerts, chosen contacts and professional monitoring alongside your workplace procedures. Worker consent, supported setup and connectivity apply. Employer safety duties remain." : "Connect worker alerts, chosen contacts and monitoring in one service. Plan, device, permission and connection requirements apply."}
               </p>
             </div>
             

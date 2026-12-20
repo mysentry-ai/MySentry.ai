@@ -62,7 +62,7 @@ export default function PricingSection() {
       description: "Complete Protection\nSafety + Health + Monitoring",
       features: [
         "Everything in Individual",
-        "Up to 6 Accounts",
+        "You plus up to 5 loved ones, 6 people total",
         "Family Dashboard",
         "Location Sharing",
         "Check-in Alerts"
@@ -70,7 +70,7 @@ export default function PricingSection() {
       cta: "Review Plans and Eligibility",
       popular: true,
       highlightColor: "#66d48f",
-      familyNote: "Invite up to 6 family members to join your plan (1 admin account holder and 5 family members).",
+      familyNote: "You plus up to 5 loved ones, 6 people total.",
       signupUrl: familySignupUrl,
       isEmployer: false
     },

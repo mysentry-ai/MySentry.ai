@@ -13,7 +13,7 @@ import {
 
 const root = path.resolve(import.meta.dirname, "../..");
 const read = (file: string) => fs.readFileSync(path.join(root, file), "utf8");
-const document = read("client/public/mysentry-homepage-v17.html");
+const document = read("client/public/mysentry-homepage-v14.html");
 const css = read("client/src/components/public-shell/publicShell.css");
 
 describe("approved homepage shared public shell", () => {
@@ -26,23 +26,25 @@ describe("approved homepage shared public shell", () => {
     expect(footer.indexOf("const footerMarkup")).toBeLessThan(footer.indexOf("export default function"));
   });
 
-  it("renders the exact source header, Ring announcement and footer with root-relative assets", () => {
+  it("renders the exact final V14 header, Ring topbar and footer without a newsletter adapter", () => {
     for (const [markup, pattern] of [
       [PUBLIC_HEADER_HTML, /<header class="site-header"[\s\S]*?<\/header>/],
       [
         PUBLIC_BANNER_HTML,
-        /<section aria-label="MySentry and Ring announcement"[\s\S]*?<\/section>/,
+        /<div class="topbar"[\s\S]*?<\/div>/,
       ],
       [PUBLIC_FOOTER_HTML, /<footer class="site-footer"[\s\S]*?<\/footer>/],
     ] as const) {
-      expect(markup).toBe(
-        document.match(pattern)![0].replace(/src="assets\//g, 'src="/assets/')
-      );
+      const original = document.match(pattern)![0].replace(/src="assets\//g, 'src="/assets/');
+      expect(markup).toBe(original);
       expect(markup).not.toContain("\u2014");
       expect(markup).not.toMatch(/<script\b/i);
     }
     expect(read("client/src/components/Navbar.tsx")).toContain(
       "PUBLIC_HEADER_HTML + PUBLIC_BANNER_HTML"
+    );
+    expect(read("client/src/components/Navbar.tsx")).toContain(
+      'shell.querySelector<HTMLElement>(".topbar")'
     );
     expect(read("client/src/components/Footer.tsx")).toContain(
       "__html: PUBLIC_FOOTER_HTML"
@@ -68,16 +70,30 @@ describe("approved homepage shared public shell", () => {
       "/features",
       "/integrations/ring",
       "/pricing",
+      "/pricing#pricing-plans",
       "/blogs",
       "/use-cases/teen-driver-safety",
       "/nurses/travel-nurses",
-      "/use-cases/medical-alert-app-for-seniors",
+      "/seniors",
     ]) {
       expect(PUBLIC_HEADER_HTML).toContain(`href="${destination}"`);
     }
     expect(PUBLIC_HEADER_HTML).toContain(
       "https://dashboard.mysentry.ai/website-auth?redirect_url=login"
     );
+  });
+
+  it("keeps the Ring App Store topbar CTA on the verified listing destination", () => {
+    expect(PUBLIC_BANNER_HTML).toContain(
+      'href="https://ring.com/appstore/mysentry?q=mysen"'
+    );
+  });
+
+  it("links Older Adults under Who We Protect to the approved seniors campaign in both shells", () => {
+    for (const source of [PUBLIC_HEADER_HTML, document.match(/<header class="site-header"[\s\S]*?<\/header>/)![0]]) {
+      const panel = source.match(/<div\b[^>]*\bid="navProtectPanel"[^>]*>[\s\S]*?<a class="nav-panel-footer"/)![0];
+      expect(panel).toContain('<a class="nav-submenu-link" href="/seniors"><span class="nav-label">Older Adults</span>');
+    }
   });
 
   it("preserves catalog guides, legal links and the actionable newsletter form", () => {
@@ -95,10 +111,13 @@ describe("approved homepage shared public shell", () => {
     ]) {
       expect(PUBLIC_FOOTER_HTML).toContain(`href="${route}"`);
     }
-    for (const id of ["newsletterForm", "newsEmail", "newsletterStatus"]) {
+    for (const id of ["newsletter-form", "email", "newsletter-status"]) {
       expect(PUBLIC_FOOTER_HTML).toContain(`id="${id}"`);
     }
     const footer = read("client/src/components/Footer.tsx");
+    expect(footer).toContain('shell.querySelector<HTMLFormElement>("#newsletter-form")');
+    expect(footer).toContain('shell.querySelector<HTMLInputElement>("#email")');
+    expect(footer).toContain('shell.querySelector<HTMLElement>("#newsletter-status")');
     expect(footer).toContain("trpc.newsletter.subscribe.useMutation()");
     expect(footer).toContain("form.reportValidity()");
     expect(footer).toContain('form.removeEventListener("submit", handler)');

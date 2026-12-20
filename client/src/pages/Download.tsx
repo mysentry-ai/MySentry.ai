@@ -54,9 +54,9 @@ export default function Download() {
       <style>{DOWNLOAD_PAGE_CSS}</style>
       <section className="smart-download" aria-labelledby="download-heading">
         <div className="smart-download-inner">
-          <p className="download-eyebrow">Live Safe. Stay Healthy.</p>
+          <p className="download-eyebrow">Personal safety for you and the people you care about.</p>
           <h1 id="download-heading">Download MySentry.</h1>
-          <p className="download-intro">Choose the store for your device. For Ring, open the MySentry listing in the Ring Appstore.</p>
+          <p className="download-intro">Set up MySentry for personal safety alerts and family connections on the device you use. Choose a store below, then configure the app for yourself or someone you care about.</p>
           {primary && (
             <div className="download-fallback" role="status">
               <p>If the store did not open, use the button below.</p>
@@ -86,7 +86,7 @@ export default function Download() {
               </div>
             ))}
           </div>
-          <p className="download-note">You can share this same download link with someone using a different device.</p>
+          <p className="download-note">Share this page with someone using a different device. Choose the store that matches the phone, or open the MySentry listing in Ring Appstore.</p>
         </div>
       </section>
     </Layout>

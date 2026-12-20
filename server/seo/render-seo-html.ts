@@ -3,6 +3,10 @@ import { canonicalizeBlogContentLinks } from "../../shared/seo/blog-assets";
 import type { ResolvedMeta } from "./resolve-meta";
 import { buildEarlyDownloadScript, DOWNLOAD_OPTIONS, DOWNLOAD_PAGE_CSS, SMART_DOWNLOAD_STORES } from "../../shared/smart-app-download";
 import { optimizePublicImageHtml } from "../../shared/performance-image-html";
+import { HOW_IT_WORKS_V14_HTML } from "../../shared/how-it-works-v14";
+import { NURSES_V15_HTML } from "../../shared/nurses-v15";
+import { SENIORS_V6_HTML } from "../../shared/seniors-v6";
+import { FAMILY_V4_HTML } from "../../shared/family-v4";
 
 const SITE_ORIGIN = "https://mysentry.ai";
 
@@ -164,6 +168,18 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
 }
 
 function buildFallback(meta: ResolvedMeta): string {
+  if (["/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) {
+    return `<main id="ssr-content" data-ssr-fallback="true" class="family-v4">${FAMILY_V4_HTML}</main>`;
+  }
+  if (meta.canonicalPath === "/seniors") {
+    return `<main id="ssr-content" data-ssr-fallback="true" class="seniors-v6">${SENIORS_V6_HTML}</main>`;
+  }
+  if (meta.canonicalPath === "/nurses") {
+    return `<main id="ssr-content" data-ssr-fallback="true" class="nurses-v15">${NURSES_V15_HTML}</main>`;
+  }
+  if (meta.canonicalPath === "/how-it-works") {
+    return `<main id="ssr-content" data-ssr-fallback="true" class="hiw-v14">${HOW_IT_WORKS_V14_HTML}</main>`;
+  }
   if (meta.canonicalPath === "/download") {
     const stores = DOWNLOAD_OPTIONS.map(option => `<div class="download-card"><h2>${escapeHtml(option.heading)}</h2><a class="download-store" data-download-store="${option.key}" href="${escapeHtml(SMART_DOWNLOAD_STORES[option.key])}"><img src="${option.image}" alt="" width="154" height="46"><span class="download-link">${escapeHtml(option.label)}<span aria-hidden="true">↗</span></span></a></div>`).join("");
     return `<main id="ssr-content" data-ssr-fallback="true" class="smart-download"><div class="smart-download-inner"><p class="download-eyebrow">Live Safe. Stay Healthy.</p><h1>Download MySentry.</h1><p class="download-intro">Choose the store for your device. For Ring, open the MySentry listing in the Ring Appstore.</p><div class="download-grid">${stores}</div><p class="download-note">You can share this same download link with someone using a different device.</p></div></main>`;
@@ -197,7 +213,8 @@ function buildFallback(meta: ResolvedMeta): string {
 
 export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   const canonicalUrl = `${SITE_ORIGIN}${meta.canonicalPath}`;
-  let html = replaceTitle(template, meta.title);
+  const pageTitle = ["/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath) ? meta.title.replace(/\s*\|\s*MySentry$/, "") : meta.title;
+  let html = replaceTitle(template, pageTitle);
   html = replaceMeta(html, "name", "description", meta.description);
   html = replaceMeta(html, "name", "robots", meta.robots);
   html = replaceMeta(html, "property", "og:type", meta.ogType);
@@ -209,6 +226,10 @@ export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   html = replaceMeta(html, "name", "twitter:description", meta.description);
   html = replaceMeta(html, "name", "twitter:image", meta.ogImage || DEFAULT_OG_IMAGE);
   html = replaceCanonical(html, canonicalUrl);
+  if (["/nurses", "/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) {
+    html = replaceMeta(html, "name", "viewport", "width=device-width,initial-scale=1,viewport-fit=cover");
+  }
+  if (["/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) html = replaceMeta(html, "name", "theme-color", "#004F7B");
 
   const schemaMarkup = buildSchemas(meta, canonicalUrl)
     .map((schema, index) => `<script data-rh="true" id="ssr-schema-${index}" type="application/ld+json">${escapeJson(schema)}</script>`)

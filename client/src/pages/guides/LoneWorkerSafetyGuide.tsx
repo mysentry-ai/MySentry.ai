@@ -10,7 +10,7 @@ export default function LoneWorkerSafetyGuide() {
       h1="How to Build a Lone Worker Safety Plan"
       h1Sub="Start with the work, the hazards, the people, and the response plan before choosing technology."
       problem="A lone worker may be out of sight, beyond normal supervision, in an unfamiliar location, or unable to reach a nearby colleague during a safety concern."
-      empathy="A useful program must fit the actual work environment, respect employee privacy, and assign clear responsibilities without assuming that an app can replace workplace controls or emergency procedures."
+      empathy="A useful program must fit the actual work environment, respect employee privacy, and assign clear responsibilities without treating an app as a replacement for workplace controls or emergency procedures."
       steps={[
         { title: "Identify Lone-Work Scenarios", description: "Document which roles work alone, where they work, when isolation occurs, and which hazards or public interactions may be relevant." },
         { title: "Define the Response Plan", description: "Assign check-in expectations, designated contacts, escalation steps, disconnected-area procedures, and responsibility for reviewing incidents." },
@@ -18,7 +18,7 @@ export default function LoneWorkerSafetyGuide() {
       ]}
       primaryCta={{ text: "Book a Demo", href: "/contact" }}
       secondaryCta={{ text: "Review Lone Worker Features", href: "/use-cases/lone-worker-safety-app" }}
-      directAnswer="A lone worker safety plan is a documented process for identifying isolated work, assessing hazards, setting check-in and alert procedures, assigning response responsibilities, training workers, and reviewing incidents. MySentry can supplement that plan with eligible Panic Alarm, Safety Check, device-detection, alert-context, and monitoring features. It does not certify compliance or replace workplace controls."
+      directAnswer="A lone worker safety plan is a documented process for identifying isolated work, assessing hazards, setting check-in and alert procedures, assigning response responsibilities, training workers, and reviewing incidents. MySentry is designed to supplement that plan with supported Panic Alarm, Safety Check, device-detection, alert-context, and monitoring features within the organization's approved workflow. It does not certify compliance or replace workplace controls."
       howItWorks={[
         "List the roles, tasks, work areas, schedules, and conditions that create lone-work exposure.",
         "Assess hazards and determine which risks require elimination, engineering controls, administrative controls, training, supervision, personal protective equipment, or another measure.",
@@ -47,7 +47,7 @@ export default function LoneWorkerSafetyGuide() {
         { question: "What if the work area has no connection?", answer: "Maintain a separate disconnected-area procedure. Alert delivery and shared context require an available supported network connection." },
       ]}
       setupRequirements={{
-        devices: "Currently supported phones and, for optional wearable features, an eligible watch configuration. Confirm compatibility before rollout.",
+        devices: "Currently supported phones and, for optional wearable features, a supported watch configuration. Confirm compatibility before rollout.",
         permissions: "Use only the location, notification, motion, background, microphone, camera, and contact permissions required by the approved workflow.",
         connectivity: "Confirm coverage across intended work areas and document a separate procedure for disconnected locations.",
         limitations: "MySentry does not certify compliance or guarantee detection, alert delivery, monitoring contact, escalation, emergency-service response, or arrival.",

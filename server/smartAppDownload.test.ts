@@ -55,13 +55,13 @@ describe("smart app download", () => {
     }
   });
 
-  it("uses the user's exact URLs, without changing existing homepage app links", () => {
+  it("uses the current direct official store destinations", () => {
     expect(SMART_DOWNLOAD_STORES).toEqual({
       ios: "https://apps.apple.com/us/app/mysentry-safety-health/id6740518837",
-      android: "https://play.google.com/store/search?q=MySentry&c=apps",
-      ring: "https://ring.com/appstore/mysentry",
+      android: "https://play.google.com/store/apps/details?id=com.eagleeye.mysentry",
+      ring: "https://ring.com/appstore/mysentry?q=mysen",
     });
-    expect(fs.readFileSync("client/public/mysentry-homepage-v17.html", "utf8")).toContain("https://play.google.com/store/apps/details?id=com.eagleeye.mysentry");
+    expect(fs.readFileSync("client/public/mysentry-homepage-v14.html", "utf8")).toContain("https://play.google.com/store/apps/details?id=com.eagleeye.mysentry");
   });
 
   it("handles a blocked redirect once and tolerates trailing slash and campaign parameters", () => {
@@ -85,8 +85,8 @@ describe("smart app download", () => {
     const html = renderSeoHtml(template, meta("/download"));
     expect(html.indexOf('id="mysentry-smart-download"')).toBeLessThan(html.indexOf('type="module"'));
     expect(html).toContain('href="https://apps.apple.com/us/app/mysentry-safety-health/id6740518837"');
-    expect(html).toContain('href="https://play.google.com/store/search?q=MySentry&amp;c=apps"');
-    expect(html).toContain('href="https://ring.com/appstore/mysentry"');
+    expect(html).toContain('href="https://play.google.com/store/apps/details?id=com.eagleeye.mysentry"');
+    expect(html).toContain('href="https://ring.com/appstore/mysentry?q=mysen"');
     expect(html).toContain('href="https://mysentry.ai/download"');
     expect(html).toContain('content="noindex,follow"');
     expect(html).not.toContain('http-equiv="refresh"');

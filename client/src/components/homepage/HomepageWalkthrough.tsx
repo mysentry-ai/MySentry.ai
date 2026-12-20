@@ -47,7 +47,7 @@ const scenarios: Record<
       },
       {
         title: "Your people get context.",
-        text: "Chosen contacts and eligible monitoring can receive permitted information.",
+        text: "Chosen contacts and professional monitoring can receive permitted information.",
         icon: UsersRound,
       },
     ],
@@ -75,7 +75,7 @@ const scenarios: Record<
       },
       {
         title: "People can respond.",
-        text: "Trusted contacts and eligible monitoring may receive permitted context.",
+        text: "Trusted contacts and professional monitoring may receive permitted context.",
         icon: UsersRound,
       },
     ],
@@ -103,7 +103,7 @@ const scenarios: Record<
       },
       {
         title: "Your safety network is connected.",
-        text: "Configured contacts and eligible monitoring can receive permitted context.",
+        text: "Configured contacts and professional monitoring can receive permitted context.",
         icon: UsersRound,
       },
     ],

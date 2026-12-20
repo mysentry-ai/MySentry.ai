@@ -25,8 +25,8 @@ describe("reader-first public content", () => {
 
     expect(homeHealthcare).toContain('import IndustrySafetyPage from "@/components/IndustrySafetyPage"');
     expect(realEstate).toContain('import IndustrySafetyPage from "@/components/IndustrySafetyPage"');
-    expect(homeHealthcare).toContain("supplemental personal-safety workflow");
-    expect(realEstate).toContain("supplemental personal-safety workflow");
+    expect(homeHealthcare).toContain("configuring Panic Alarms and Safety Checks for solo visits, sharing permitted alert context with agreed contacts");
+    expect(realEstate).toContain("A supplemental safety service for real-estate teams planning configured alerts and Safety Checks for agents at listings, vacant properties, and between showings.");
     expect(homeHealthcare).not.toContain("Stay Safe, Always.");
     expect(realEstate).not.toContain("Complete Peace of Mind at Every Showing.");
   });

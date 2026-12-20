@@ -1,232 +1,259 @@
-import SEO from "@/components/SEO";
-import Layout from "@/components/Layout";
-import GetStartedSection from "@/components/GetStartedSection";
-import { motion } from "framer-motion";
-import { Camera, Shield, Users, Video, AlertTriangle, CheckCircle, Info } from "lucide-react";
+import CampaignPage from "@/components/campaign/CampaignPage";
+import type { CampaignPageData, CampaignVisual } from "@/components/campaign/types";
+import basePage from "@/data/campaign/ring";
 
-const features = [
-  {
-    icon: Camera,
-    title: "Camera Visible in MySentry",
-    body: "Your Ring camera appears inside the MySentry app once you have an active entitlement and Ring has connected the device to your account.",
-  },
-  {
-    icon: Video,
-    title: "Camera Context During Eligible Alerts",
-    body: "When supported and permitted, selected Ring camera context may be available to the monitoring workflow during an active Panic Alarm.",
-  },
-  {
-    icon: Shield,
-    title: "Layered Home Security",
-    body: "Combine Ring home-camera context with MySentry's user-activated Panic Alarm, supported-device detection, wellness signals, trusted contacts, and eligible monitoring.",
-  },
-  {
-    icon: Users,
-    title: "Permission-Based Context",
-    body: "Trusted contacts receive only the alert context supported by the integration and allowed by your account, camera, and sharing settings.",
-  },
-];
+const trialAction = { label: "Start 7-Day Free Trial", href: "/download" };
+const ringAction = {
+  label: "Review the separate Ring offer",
+  href: "https://ring.com/appstore/mysentry?q=mysen",
+};
 
-const faqs = [
-  {
-    q: "How much does the Ring integration cost?",
-    a: "Review the current Ring App Store listing during enrollment. Pricing, billing, eligible plans, supported devices, and promotional terms are controlled by the active offer and can change.",
+const familyPhoto: CampaignVisual = {
+  src: "/images/family-phone-happy.jpg",
+  alt: "Parents and children smiling together while looking at a phone at home",
+  kind: "photo",
+  width: 612,
+  height: 408,
+};
+const wellbeingPhoto: CampaignVisual = {
+  src: "/images/happy-senior-watch.jpg",
+  alt: "An older man smiling as he checks his watch outdoors",
+  kind: "photo",
+  width: 1000,
+  height: 666,
+};
+const walkingPhoto: CampaignVisual = {
+  src: "/images/happy-senior-hiking-800w.jpg",
+  alt: "Friends enjoying a walk together on a woodland trail",
+  kind: "photo",
+  width: 800,
+  height: 450,
+};
+
+// Keep shared campaign identity, presentation, and controller hooks intact.
+const page: CampaignPageData = {
+  ...basePage,
+  hero: {
+    ...basePage.hero,
+    title: "Ring protects your home. Who protects your family?",
+    text: "Care for your wellbeing beyond the front door. MySentry brings supported critical health readings and wellness awareness, Panic Alarm, supported-device fall and crash detection, and Family GPS into your family's safety plan.",
+    note: "Health insights are informational, not diagnosis. Features depend on supported devices, region, settings, permissions and connectivity.",
+    image: familyPhoto,
+    primaryAction: trialAction,
+    secondaryAction: ringAction,
+    proof: [
+      "7-day free trial. Cancel anytime.",
+      "24/7 professional monitoring included in all paid plans",
+    ],
   },
-  {
-    q: "Do I need a MySentry subscription to use the Ring integration?",
-    a: "Eligibility depends on the current Ring listing and MySentry plan requirements shown during enrollment. Confirm both before purchasing or activating the integration.",
-  },
-  {
-    q: "How do I get started with the Ring integration?",
-    a: "Open the MySentry listing in the Ring App Store, review current eligibility and terms, and follow the account-linking instructions shown during enrollment.",
-  },
-  {
-    q: "Why can't I see my Ring camera in MySentry?",
-    a: "A supported camera may appear only after the required entitlement, account linking, permissions, and supported-device setup are active. Check the Ring listing and MySentry account settings or contact support if it does not appear.",
-  },
-  {
-    q: "Which Ring cameras are supported?",
-    a: "MySentry supports Ring cameras that are compatible with the Ring App Store integration. Check the Ring App Store listing for the current list of supported devices.",
-  },
-  {
-    q: "Can my emergency contacts always see my Ring camera?",
-    a: "No. Camera access is not described as continuous contact access. Any alert-time context depends on current integration support and the account, camera, and sharing permissions you enable.",
-  },
-];
+  keyFeatures: [
+    "Supported critical health readings and wellness awareness",
+    "Manual or voice Panic",
+    "Supported-device fall and crash detection",
+    "Family GPS",
+    "24/7 professional monitoring included in all paid plans",
+    "Optional permitted Ring context",
+  ],
+  sections: [
+    {
+      id: "beyond-the-doorbell",
+      problemId: "03-01",
+      kicker: "Your wellbeing comes first",
+      title: "Your wellbeing matters beyond the camera view.",
+      text: "You want to enjoy a walk or an afternoon at home without asking your family to watch every move. On a supported wearable setup, MySentry uses supported critical health readings for wellness awareness. A concern may continue a configured alert workflow when its confirmation conditions are met.",
+      note: "Available readings depend on the device and permissions. Wellness context is not diagnosis or medical advice, and it cannot identify every health concern. Keep your usual care and emergency plans.",
+      layout: "split",
+      tone: "light",
+      image: wellbeingPhoto,
+      action: {
+        label: "Review supported devices",
+        href: "/safety-for/phone-and-watch-owners",
+      },
+    },
+    {
+      id: "what-mysentry-adds",
+      kicker: "Your personal safety plan",
+      title: "Wellbeing first. Help when you need it.",
+      text: "Choose the supported features that fit your day, then agree who should follow up on an alert.",
+      layout: "features",
+      interaction: "features",
+      tone: "soft",
+      cards: [
+        {
+          title: "Health and wellness awareness",
+          text: "Review supported critical health readings for informational wellness context. Available signals vary by wearable and setup; this is not a diagnosis or a substitute for professional care.",
+          image: wellbeingPhoto,
+        },
+        {
+          title: "Panic Alarm",
+          text: "Ask for help through a configured manual or voice Panic control. Supported phone and watch controls need setup, permissions and a working connection.",
+          image: basePage.sections[3].cards?.[0].image,
+        },
+        {
+          title: "Supported fall and crash detection",
+          text: "A supported-device fall or crash event may start a Safety Check when you struggle to act. Detection depends on the device and configuration, and cannot detect every incident.",
+          image: walkingPhoto,
+        },
+        {
+          title: "Family GPS",
+          text: "See the last reported location and update time for a family member under the supported Family Plan permissions. A location update is not proof of safety and does not start an emergency response.",
+          note: "GPS does not trigger Panic, 911, professional monitoring or Ring. Review account permissions, settings and connectivity together.",
+          image: familyPhoto,
+          action: { label: "Review family safety features", href: "/use-cases/family-safety-app" },
+        },
+      ],
+      action: trialAction,
+      secondaryAction: {
+        label: "Compare app plans",
+        href: "#ring-app-plans",
+      },
+    },
+    {
+      id: "household-blind-spots",
+      kicker: "Beyond the camera view",
+      title: "Make a plan for time on your own.",
+      note: "Agree together what to share. These situations are illustrative, not customer stories. Review is incident-based, not continuous surveillance.",
+      layout: "stories",
+      interaction: "stories",
+      tone: "light",
+      cards: [
+        {
+          title: "A change in a supported reading",
+          text: "You notice a change in the wellness information from your supported wearable. Follow your care plan and seek medical advice when needed. MySentry provides supplemental context, not a medical assessment.",
+          image: wellbeingPhoto,
+        },
+        {
+          title: "You need help away from the doorbell",
+          text: "You are home alone and need to ask for help outside the camera view. A configured Panic control can start the supported alert workflow; it does not create footage where no camera exists.",
+          problemId: "03-03",
+          image: familyPhoto,
+        },
+        {
+          title: "A fall while out walking",
+          text: "You lose your footing away from home. On a supported setup, a qualifying fall event may begin a Safety Check. Keep a direct way to call emergency services because detection and delivery are not guaranteed.",
+          problemId: "03-02",
+          image: walkingPhoto,
+        },
+      ],
+      action: {
+        label: "Plan family safety without constant tracking",
+        href: "/guides/family-safety-without-constant-tracking",
+      },
+    },
+    {
+      id: "useful-context",
+      problemId: "03-09",
+      kicker: "When an alert needs attention",
+      title: "Know what happens after an alert.",
+      text: "An alert starts the supported workflow, followed by a Safety Check. If the alert continues, trusted contacts are notified. A monitoring professional can review permitted details and help coordinate emergency assistance when appropriate, following verification and the applicable response process.",
+      note: "24/7 professional monitoring is included in all paid plans. Device, region, connectivity and permission limits apply. MySentry does not replace emergency services or medical advice. Call emergency services first when safe and able.",
+      layout: "split",
+      demo: "response-flow",
+      tone: "soft",
+      cards: [
+        {
+          title: "Ring adds context, not detection",
+          text: "Compatible linked Ring cameras may add permitted context for authorized responders during a supported active Panic. No off-camera footage or camera-event escalation. Detection, contact and rescue are not guaranteed.",
+        },
+      ],
+      action: {
+        label: "See how the response works",
+        href: "/how-it-works",
+      },
+    },
+    {
+      id: "ring-linking",
+      kicker: "Before the next walk",
+      title: "Set it up together in four steps.",
+      text: "Choose the features you want and the people you trust before you need an alert.",
+      note: "Website explanation, not an app screen. Ring linking is optional and requires a compatible setup, permission and authorized responders.",
+      layout: "steps",
+      demo: "setup",
+      tone: "light",
+      cards: [
+        {
+          title: "Check your setup",
+          text: "Review supported phone and wearable features, regional availability and connectivity.",
+        },
+        {
+          title: "Choose your permissions",
+          text: "Enable the permissions for the wellness, Panic, detection and location features you choose.",
+        },
+        {
+          title: "Agree who follows up",
+          text: "Choose trusted contacts and discuss what each person should do after a Safety Check or alert.",
+        },
+        {
+          title: "Keep a direct emergency option",
+          text: "Know how to contact local emergency services. MySentry is supplemental, not a replacement for emergency services or medical advice.",
+        },
+      ],
+      action: trialAction,
+      secondaryAction: {
+        label: "Read the family safety guide",
+        href: "/guides/family-safety-without-constant-tracking",
+      },
+    },
+    {
+      id: "ring-app-plans",
+      kicker: "MySentry app plans",
+      title: "Choose a plan for you or your family.",
+      text: "Start with a 7-day free trial. Cancel anytime. All paid app plans include 24/7 professional monitoring.",
+      layout: "split",
+      tone: "soft",
+      image: familyPhoto,
+      cards: [
+        {
+          title: "Individual",
+          text: "$15/month or $144/year for you.",
+        },
+        {
+          title: "Family",
+          text: "$30/month or $288/year for you plus up to 5 loved ones, 6 people total.",
+        },
+        {
+          title: "The separate Ring offer",
+          text: "Ring's $4.99/month per device offer is separate from these MySentry app plans. Review the Ring listing for that offer's billing, eligibility and subscription terms. Cancelling one subscription does not cancel the other.",
+          action: ringAction,
+        },
+      ],
+      note: "Features and response remain subject to supported devices, region, settings, permissions and connectivity. Opening the download page does not activate a trial.",
+      action: trialAction,
+      secondaryAction: {
+        label: "Review app plan details",
+        href: "/pricing#pricing-plans",
+      },
+    },
+    {
+      ...basePage.sections[5],
+      title: "Keep your routines. Prepare your backup.",
+      text: "Start with your wellbeing, choose trusted contacts and make a practical plan for time at home or out walking.",
+      image: walkingPhoto,
+      faqs: [
+        {
+          question: "What does health and wellness awareness mean?",
+          answer: "MySentry uses supported critical health readings for informational wellness context on compatible setups. A concern may continue a configured alert workflow when confirmation conditions are met. Readings and availability depend on the device, settings and permissions. This is not diagnosis, medical advice or a guarantee that a health concern will be detected.",
+        },
+        ...basePage.sections[5].faqs!.slice(0, 3),
+        {
+          question: "What setup does my household need?",
+          answer: "Check supported devices, regional availability, permissions, connectivity and settings before use. Agree trusted-contact roles and keep a direct emergency option. MySentry is supplemental; Ikarya Watch is Coming Soon.",
+        },
+        {
+          question: "How much are the MySentry app plans?",
+          answer: "Individual is $15/month or $144/year. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
+        },
+        {
+          question: "Is the Ring offer the same as a MySentry app plan?",
+          answer: "No. Ring's $4.99/month per device offer is separate from the Individual and Family app plans. Review its current terms in the Ring listing. Ring and MySentry subscriptions are independent; cancelling one does not cancel the other.",
+        },
+      ],
+      action: trialAction,
+      secondaryAction: ringAction,
+    },
+  ],
+};
 
 export default function RingIntegration() {
-  return (
-    <Layout>
-      <SEO
-        title="Ring Camera Integration | MySentry"
-        description="Review current eligibility, setup, permission, camera-context, monitoring, and billing requirements for the MySentry listing in the Ring App Store."
-        canonical="https://mysentry.ai/integrations/ring"
-      />
-
-      {/* Hero */}
-      <section className="relative bg-[#f5faf7] pt-32 pb-20 overflow-hidden">
-        <div className="container max-w-5xl mx-auto px-4 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
-            <span className="inline-block text-[#2E7D6F] font-bold tracking-widest uppercase text-sm mb-4">
-              Integration
-            </span>
-            <h1 className="text-4xl md:text-5xl font-heading font-bold uppercase tracking-tight text-[#1a1a1a] mb-6 leading-tight">
-              Ring + MySentry.<br />
-              <span className="text-[#2E7D6F]">Your Home. Your Safety.</span>
-            </h1>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-4 leading-relaxed">
-              Connect eligible Ring camera context to a MySentry Panic Alarm workflow. When supported and permitted, selected camera context may help the monitoring team understand an active alert.
-            </p>
-            <p className="text-base text-gray-500 max-w-xl mx-auto mb-8">
-              Current pricing, eligible plans, supported devices, and promotional terms are confirmed in the Ring App Store during enrollment.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="https://ring.com/appstore/mysentry?q=mysen"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-[#2E7D6F] text-white font-bold px-8 py-4 rounded-xl hover:bg-[#245f54] transition-colors"
-              >
-                <Camera className="w-5 h-5" />
-                Get Started via Ring App Store
-              </a>
-              <a
-                href="/pricing"
-                className="inline-flex items-center justify-center gap-2 bg-white text-[#1a1a1a] font-bold px-8 py-4 rounded-xl border border-gray-200 hover:border-[#2E7D6F] transition-colors"
-              >
-                View MySentry Plans
-              </a>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Important Note */}
-      <section className="py-8 bg-amber-50 border-y border-amber-200">
-        <div className="container max-w-4xl mx-auto px-4">
-          <div className="flex items-start gap-3">
-            <Info className="w-5 h-5 text-amber-600 mt-0.5 shrink-0" />
-            <p className="text-sm text-amber-800 font-medium">
-              <strong>Offer note:</strong> Review the active Ring App Store listing before enrollment. Pricing, billing, plan eligibility, device support, account linking, and promotional terms can change.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* How It Works */}
-      <section className="py-20 bg-white">
-        <div className="container max-w-5xl mx-auto px-4">
-          <div className="text-center mb-14">
-            <span className="text-[#2E7D6F] font-bold tracking-widest uppercase text-sm mb-3 block">How It Works</span>
-            <h2 className="text-3xl md:text-4xl font-heading font-bold uppercase tracking-tight text-[#1a1a1a]">
-              Home Camera + Personal Safety
-            </h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { step: "1", title: "Review the Ring Listing", desc: "Open the MySentry listing in the Ring App Store and confirm current pricing, eligibility, supported devices, billing, and terms." },
-              { step: "2", title: "Link Eligible Accounts and Devices", desc: "Follow the current Ring and MySentry instructions to activate the entitlement, connect your account, and configure supported cameras." },
-              { step: "3", title: "Choose Alert-Time Permissions", desc: "Enable only the camera and context permissions you want available during a supported MySentry alert workflow." },
-            ].map((item) => (
-              <motion.div
-                key={item.step}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                className="bg-[#f5faf7] rounded-2xl p-7"
-              >
-                <div className="w-10 h-10 bg-[#2E7D6F] text-white rounded-full flex items-center justify-center font-bold text-lg mb-4">
-                  {item.step}
-                </div>
-                <h3 className="text-lg font-bold text-[#1a1a1a] mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Features */}
-      <section className="py-20 bg-[#f5faf7]">
-        <div className="container max-w-5xl mx-auto px-4">
-          <div className="text-center mb-14">
-            <span className="text-[#2E7D6F] font-bold tracking-widest uppercase text-sm mb-3 block">What You Get</span>
-            <h2 className="text-3xl md:text-4xl font-heading font-bold uppercase tracking-tight text-[#1a1a1a]">
-              Ring + MySentry Features
-            </h2>
-          </div>
-          <div className="grid sm:grid-cols-2 gap-6">
-            {features.map((feat, i) => (
-              <motion.div
-                key={feat.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-white rounded-2xl p-7 border border-gray-100 shadow-sm"
-              >
-                <div className="w-12 h-12 bg-[#e8f5e9] rounded-xl flex items-center justify-center mb-4">
-                  <feat.icon className="w-6 h-6 text-[#2E7D6F]" />
-                </div>
-                <h3 className="text-lg font-bold text-[#1a1a1a] mb-2">{feat.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{feat.body}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Requirements */}
-      <section className="py-20 bg-white">
-        <div className="container max-w-4xl mx-auto px-4">
-          <div className="text-center mb-10">
-            <span className="text-[#2E7D6F] font-bold tracking-widest uppercase text-sm mb-3 block">Requirements</span>
-            <h2 className="text-3xl font-heading font-bold uppercase tracking-tight text-[#1a1a1a]">
-              What You Need
-            </h2>
-          </div>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {[
-              "A MySentry plan eligible under the current Ring listing",
-              "A Ring camera compatible with the Ring App Store",
-              "An active Ring integration entitlement under the current offer terms",
-              "Ring account connected to MySentry via the Ring App Store",
-              "The MySentry app on a currently supported smartphone and software version",
-            ].map((req) => (
-              <div key={req} className="flex items-start gap-3 bg-[#f5faf7] rounded-xl p-4">
-                <CheckCircle className="w-5 h-5 text-[#2E7D6F] mt-0.5 shrink-0" />
-                <span className="text-sm font-medium text-[#334155]">{req}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* FAQs */}
-      <section className="py-20 bg-[#f5faf7]">
-        <div className="container max-w-3xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="text-[#2E7D6F] font-bold tracking-widest uppercase text-sm mb-3 block">FAQ</span>
-            <h2 className="text-3xl font-heading font-bold uppercase tracking-tight text-[#1a1a1a]">
-              Common Questions
-            </h2>
-          </div>
-          <div className="space-y-4">
-            {faqs.map((faq) => (
-              <div key={faq.q} className="bg-white rounded-2xl p-7 border border-gray-100">
-                <h3 className="font-bold text-[#1a1a1a] mb-2">{faq.q}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <GetStartedSection ctaText="Review Plans and Eligibility" />
-    </Layout>
-  );
+  return <CampaignPage page={page} />;
 }

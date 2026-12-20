@@ -1,0 +1,147 @@
+/* Phone-only card browsing. Desktop keeps the supplied V14 composition. */
+@media (max-width:760px), (min-width:761px) and (max-width:980px) and (max-height:500px) and (hover:none) and (pointer:coarse) {
+  #problem .scenarios,
+  #pricing .plans,
+  #features .peace-stack .peace-coverflow-stage {
+    display:flex;
+    gap:14px;
+    align-items:stretch;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    scroll-padding-inline:0;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+    padding:8px 0 18px;
+    position:relative;
+    height:auto;
+    isolation:auto;
+    border-radius:0;
+    -webkit-overflow-scrolling:touch;
+  }
+  #problem .scenarios > .scenario,
+  #pricing .plans > .plan,
+  #features .peace-stack .peace-coverflow-stage > .peace-step {
+    flex:0 0 calc(100% - 28px);
+    min-width:0;
+    max-width:none;
+    scroll-snap-align:start;
+    scroll-snap-stop:always;
+    position:relative;
+    inset:auto;
+    margin:0;
+    padding:0;
+    opacity:1;
+    visibility:visible;
+    transform:none;
+    translate:none;
+    transition:none;
+    pointer-events:auto;
+  }
+  #problem .scenarios > .scenario { box-shadow:0 5px 12px #123c4712; }
+  #pricing .plans > .plan { padding:24px 20px; display:flex; flex-direction:column; }
+  #pricing .plans > .plan .ticks { flex:1; }
+  #pricing .plans > .plan > .btn { margin-top:auto; }
+  #features .peace-stack,
+  #features .peace-stack.coverflow-ready { height:auto; padding:0; --overlap:0px; }
+  #features .peace-stack .peace-coverflow-stage > .peace-step { display:flex; z-index:auto; }
+  #features .peace-stack .peace-step .peace-card {
+    position:relative;
+    inset:auto;
+    width:100%;
+    min-height:0;
+    height:auto;
+    margin:0;
+    padding:9px 9px 16px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    transform:none;
+    translate:none;
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+    will-change:auto;
+    cursor:auto;
+    box-shadow:0 5px 12px #143c3512;
+    scroll-margin-top:100px;
+  }
+  #features .peace-stack .peace-card::before,
+  #features .peace-stack .peace-card::after { content:none; }
+  #features .peace-stack .peace-card .peace-card-copy { padding:12px 10px 6px; flex:1; }
+  #features .peace-stack .peace-card-art { flex:none; height:190px; min-height:0; padding:8px; }
+  #features .peace-stack .peace-card-art img { height:174px; width:100%; object-fit:contain; }
+  #features .peace-stack .peace-card h3 { font-size:clamp(23px,6.3vw,28px); line-height:1.13; }
+  #features .peace-stack .peace-kicker { white-space:normal; }
+  #problem .scenarios::-webkit-scrollbar,
+  #pricing .plans::-webkit-scrollbar,
+  #features .peace-stack .peace-coverflow-stage::-webkit-scrollbar { display:none; }
+  .mobile-card-controls {
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:0 12px;
+    align-items:center;
+    margin:8px 0 0;
+    padding:10px 14px;
+    border:1px solid #c4d9ce;
+    border-radius:18px;
+    background:#f2f9f5;
+    color:#004f7b;
+  }
+  .mobile-card-scroller {
+    grid-column:1 / -1;
+    appearance:none;
+    -webkit-appearance:none;
+    width:100%;
+    min-width:0;
+    height:48px;
+    margin:0;
+    padding:0;
+    border:0;
+    border-radius:8px;
+    background:transparent;
+    cursor:pointer;
+    accent-color:#004f7b;
+  }
+  .mobile-card-scroller::-webkit-slider-runnable-track {
+    height:10px;
+    border:1px solid #8cb9a2;
+    border-radius:20px;
+    background:linear-gradient(to right,#004f7b 0 var(--position,0%),#c5ddd0 var(--position,0%) 100%);
+  }
+  .mobile-card-scroller::-webkit-slider-thumb {
+    appearance:none;
+    -webkit-appearance:none;
+    width:26px;
+    height:26px;
+    margin-top:-9px;
+    border:3px solid #fff;
+    border-radius:50%;
+    background:#004f7b;
+    box-shadow:0 0 0 2px #004f7b;
+  }
+  .mobile-card-scroller::-moz-range-track { height:10px; border:1px solid #8cb9a2; border-radius:20px; background:#c5ddd0; }
+  .mobile-card-scroller::-moz-range-progress { height:10px; border-radius:20px; background:#004f7b; }
+  .mobile-card-scroller::-moz-range-thumb { width:22px; height:22px; border:3px solid #fff; border-radius:50%; background:#004f7b; box-shadow:0 0 0 2px #004f7b; }
+  .mobile-card-rotation {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:88px;
+    min-height:44px;
+    padding:8px 16px;
+    border:1px solid #004f7b;
+    border-radius:24px;
+    background:#004f7b;
+    color:#fff;
+    font:inherit;
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .mobile-card-rotation:disabled { opacity:.65; cursor:default; }
+  .mobile-card-scroller:focus-visible,
+  .mobile-card-rotation:focus-visible,
+  .mobile-card-rail:focus-visible { outline:3px solid #004f7b; outline-offset:4px; }
+  .mobile-card-count { font-size:14px; line-height:1.5; margin:0; font-weight:700; font-variant-numeric:tabular-nums; }
+}

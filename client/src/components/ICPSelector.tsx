@@ -16,13 +16,13 @@ const options: { id: ICPOption; label: string; icon: typeof User; description: s
     id: "myself",
     label: "Myself",
     icon: User,
-    description: "User-activated alerts, supported-device detection, wellness signals, trusted contacts, and eligible 24/7 monitoring for everyday situations"
+    description: "User-activated alerts, supported-device detection, wellness signals, trusted contacts, and 24/7 professional monitoring for everyday situations"
   },
   {
     id: "family",
     label: "My Family",
     icon: Users,
-        description: "Build a connected safety plan with user-activated alerts, supported-device detection, trusted contacts, and eligible monitoring workflows"
+        description: "Build a connected safety plan with user-activated alerts, supported-device detection, trusted contacts, and professional monitoring workflows"
   },
   {
     id: "team",

@@ -1,11 +1,11 @@
 import { buildDownloadActivityBrowserFunctions } from "./download-activity-browser";
 
-// This utility deliberately uses the exact destinations requested for /download.
+// Current direct store destinations for the shareable /download route.
 // Existing download buttons and enrollment links elsewhere remain unchanged.
 export const SMART_DOWNLOAD_STORES = {
   ios: "https://apps.apple.com/us/app/mysentry-safety-health/id6740518837",
-  android: "https://play.google.com/store/search?q=MySentry&c=apps",
-  ring: "https://ring.com/appstore/mysentry",
+  android: "https://play.google.com/store/apps/details?id=com.eagleeye.mysentry",
+  ring: "https://ring.com/appstore/mysentry?q=mysen",
 } as const;
 
 export type DownloadPlatform = "ios" | "android" | "other";

@@ -26,16 +26,16 @@ import {
 const heroImage = "/images/cdn/hero-medical-alert-seniors-brbwAEw3QrMxYqBqfMTxKC.webp";
 
 const faqs = [
-  { question: "How does MySentry support an older adult's wider care plan?", answer: "MySentry adds configured alerts, supported wellness context, family contacts, and eligible professional monitoring. Wellness information does not diagnose a medical condition, and clinical care keeps its own role." },
-  { question: "Does MySentry detect every fall?", answer: "No. Supported-device detection may miss an event or activate when no emergency exists. It depends on eligible hardware, how it is carried or worn, app state, settings, permissions, connectivity, and event conditions." },
+  { question: "How does MySentry support an older adult's wider care plan?", answer: "MySentry adds configured alerts, supported wellness context, family contacts, and professional monitoring when available. Wellness information does not diagnose a medical condition, and clinical care keeps its own role." },
+  { question: "Does MySentry detect every fall?", answer: "No. Supported-device detection may miss an event or activate when no emergency exists. It depends on supported hardware, how it is carried or worn, app state, settings, permissions, connectivity, and event conditions." },
   { question: "Does the family see an older adult's location all the time?", answer: "MySentry does not describe unrestricted continuous family tracking. Supported location or alert context follows the selected feature, permissions, settings, and active workflow." },
-  { question: "Can family members see continuous wellness data?", answer: "MySentry does not describe continuous family access to private wellness information. Supported signals remain informational and sharing follows the user's permissions and configured alert workflow." },
-  { question: "Is a smartwatch required?", answer: "No wearable is required for every feature. Supported-device detection, watch controls, and wellness context require an eligible wearable configuration and current compatibility." },
-  { question: "What is the difference between a trusted contact and professional monitoring?", answer: "A trusted contact is a person the user selects. Eligible professional monitoring is a plan-based service that may review permitted alert context, attempt contact, and coordinate next steps. Roles, availability, and outcomes are not guaranteed." },
+  { question: "Do family members see continuous wellness data?", answer: "MySentry does not describe continuous family access to private wellness information. Supported signals remain informational and sharing follows the user's permissions and configured alert workflow." },
+  { question: "Is a smartwatch required?", answer: "No wearable is required for every feature. Supported-device detection, watch controls, and wellness context require a supported wearable configuration and current compatibility." },
+  { question: "What is the difference between a trusted contact and professional monitoring?", answer: "A trusted contact is a person the user selects. Professional monitoring, when available, may review permitted alert context, attempt contact, and coordinate next steps. Roles, availability, and outcomes are not guaranteed." },
   { question: "What happens if there is no network connection?", answer: "Alert delivery and shared context require an available supported connection. Maintain a separate plan for disconnected areas, including direct emergency calls and nearby support when available." },
   { question: "What if an alert is accidental?", answer: "The user may be able to cancel or close a supported alert when safe and able. Exact behavior depends on the feature, device, settings, app state, plan, and connection, so practice the current workflow after setup." },
   { question: "Does MySentry replace 911 or in-home care?", answer: "No. Call 911 or local emergency services directly whenever it is safe and possible. MySentry does not replace supervision, professional care, prescribed devices, home modifications, transportation, or community support." },
-  { question: "Should we choose an individual or family plan?", answer: "Choose based on who needs a separate license, who will act as a trusted contact, which devices are eligible, and how the household wants to coordinate. Review current license totals, billing options, terms, and eligibility on the pricing page." },
+  { question: "Should we choose an individual or family plan?", answer: "Choose based on who needs a separate license, who will act as a trusted contact, which devices are supported, and how the household wants to coordinate. Review current license totals, billing options, terms, and eligibility on the pricing page." },
 ];
 
 export default function MedicalAlertForSeniors() {
@@ -53,7 +53,7 @@ export default function MedicalAlertForSeniors() {
     <Layout>
       <SEO
         title="Medical Alert App for Seniors and Family Caregivers"
-        description="Compare individual and family paths for supported-device alerts, Safety Checks, trusted contacts, eligible monitoring, privacy, setup, and limitations."
+        description="Compare individual and family paths for supported-device alerts, Safety Checks, trusted contacts, supported monitoring, privacy, setup, and limitations."
         canonical="https://mysentry.ai/use-cases/medical-alert-app-for-seniors"
         image={heroImage}
         schema={faqSchema}
@@ -82,7 +82,7 @@ export default function MedicalAlertForSeniors() {
                 </Link>
               </div>
               <p className="mt-7 max-w-2xl border-l-4 border-[#007bc2] pl-5 text-sm leading-relaxed text-slate-600">
-                MySentry connects supported alerts, trusted contacts, permitted incident context, and eligible professional monitoring around the older adult's choices.
+                MySentry connects supported alerts, trusted contacts, permitted incident context, and professional monitoring around the older adult's choices, subject to supported setup and service availability.
               </p>
             </div>
 
@@ -106,7 +106,7 @@ export default function MedicalAlertForSeniors() {
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#007bc2]">Direct answer</p>
             <h2 className="mt-4 text-3xl font-bold text-[#0b2f4f]">How MySentry connects the safety plan</h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-700">
-              Eligible users can use MySentry for a Panic Alarm, Safety Checks, supported-device events, trusted contacts, permitted alert context, and professional monitoring. The service fits alongside clinical care, prescribed devices, home modifications, in-home support, transportation, emergency procedures, and local community resources.
+              With a supported setup, MySentry brings together a Panic Alarm, Safety Checks, supported-device events, trusted contacts, permitted alert context, and professional monitoring when available. The service fits alongside clinical care, prescribed devices, home modifications, in-home support, transportation, emergency procedures, and local community resources.
             </p>
           </div>
         </section>
@@ -117,7 +117,7 @@ export default function MedicalAlertForSeniors() {
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#0b6848]">Choose the right conversation</p>
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#0b2f4f] sm:text-4xl lg:text-5xl">Two paths, one shared goal: safer independence.</h2>
               <p className="mt-5 text-lg leading-relaxed text-slate-700">
-                The older adult should remain part of every decision. A trusted person can help compare options without assuming control over the person's location, wellness information, or daily routine.
+                The older adult should remain part of every decision. A trusted person may help compare options without assuming control over the person's location, wellness information, or daily routine.
               </p>
             </div>
 
@@ -126,9 +126,9 @@ export default function MedicalAlertForSeniors() {
                 <Smartphone className="h-10 w-10 text-[#0b6848]" aria-hidden="true" />
                 <p className="mt-6 text-sm font-bold uppercase tracking-[0.16em] text-[#0b6848]">Individual path</p>
                 <h3 className="mt-3 text-3xl font-bold text-[#0b2f4f]">I am choosing for myself.</h3>
-                <p className="mt-4 leading-relaxed text-slate-700">This path fits an older adult who uses an eligible phone, wants direct control, and will choose the features, permissions, and contacts personally.</p>
+                <p className="mt-4 leading-relaxed text-slate-700">This path fits an older adult who uses a supported phone, wants direct control, and will choose the features, permissions, and contacts personally.</p>
                 <div className="mt-6 space-y-4">
-                  {["Confirm the phone and optional wearable are eligible.", "Choose the supported alerts and permissions you understand.", "Select trusted contacts and explain the role you want each person to have.", "Practice the alert and Safety Check workflow before relying on it.", "Keep direct emergency calls and local support options available."].map((item) => (
+                  {["Confirm the phone and optional wearable are supported.", "Choose the supported alerts and permissions you understand.", "Select trusted contacts and explain the role you want each person to have.", "Practice the alert and Safety Check workflow before relying on it.", "Keep direct emergency calls and local support options available."].map((item) => (
                     <div key={item} className="flex gap-3">
                       <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0b6848]" aria-hidden="true" />
                       <p className="leading-relaxed text-slate-700">{item}</p>
@@ -147,7 +147,7 @@ export default function MedicalAlertForSeniors() {
                 <h3 className="mt-3 text-3xl font-bold">We are choosing together.</h3>
                 <p className="mt-4 leading-relaxed text-[#d9f2fc]">This path fits a household comparing separate licenses, trusted-contact roles, and consent-based alert coordination across more than one person.</p>
                 <div className="mt-6 space-y-4">
-                  {["Ask what support the older adult wants and what privacy boundaries matter.", "Decide who needs a license and who only needs to be a trusted contact.", "Confirm each person's eligible device, permissions, and connectivity.", "Agree on who responds to which supported notification.", "Review current family terms, license totals, and billing options on the pricing page."].map((item) => (
+                  {["Ask what support the older adult wants and what privacy boundaries matter.", "Decide who needs a license and who only needs to be a trusted contact.", "Confirm each person's supported device, permissions, and connectivity.", "Agree on who responds to which supported notification.", "Review current family terms, license totals, and billing options on the pricing page."].map((item) => (
                     <div key={item} className="flex gap-3">
                       <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#d9f2fc]" aria-hidden="true" />
                       <p className="leading-relaxed text-[#d9f2fc]">{item}</p>
@@ -198,7 +198,7 @@ export default function MedicalAlertForSeniors() {
                 <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#b7edff]">Privacy and consent</p>
                 <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">Support should not feel like surveillance.</h2>
               </div>
-              <p className="text-lg leading-relaxed text-[#d8e9e3] lg:justify-self-end">Adult daughters and sons, spouses, relatives, friends, neighbors, and other trusted people can be part of the plan when the older adult wants them involved.</p>
+              <p className="text-lg leading-relaxed text-[#d8e9e3] lg:justify-self-end">Adult daughters and sons, spouses, relatives, friends, neighbors, and other trusted people may be part of the plan when the older adult wants them involved.</p>
             </div>
             <div className="mt-12 grid gap-5 md:grid-cols-2">
               {[
@@ -226,14 +226,14 @@ export default function MedicalAlertForSeniors() {
         <section className="bg-white py-20 lg:py-28">
           <div className="container max-w-6xl">
             <div className="mx-auto max-w-3xl text-center">
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#007bc2]">What may happen after an eligible alert</p>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#007bc2]">What may happen after a supported alert</p>
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#0b2f4f] sm:text-4xl lg:text-5xl">Understand the workflow without assuming an outcome.</h2>
             </div>
             <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
               {[
-                ["01", "An eligible alert begins", "A user action, missed Safety Check, or supported-device event may begin the configured workflow."],
+                ["01", "A supported alert begins", "A supported user action, missed Safety Check, or supported-device event may begin the configured workflow."],
                 ["02", "Available context is prepared", "Supported information depends on the feature, permissions, settings, app state, plan, device, and connection."],
-                ["03", "Contact may be attempted", "An eligible monitoring service or trusted contact may attempt to reach the user according to the active workflow."],
+                ["03", "Contact may be attempted", "An available monitoring service or a trusted contact may attempt to reach the user according to the active workflow."],
                 ["04", "Next steps depend on the situation", "Contacts or monitoring may coordinate with emergency services when appropriate, but delivery, response, and arrival are not guaranteed."],
               ].map(([number, title, description]) => (
                 <article key={number} className="rounded-3xl border border-slate-200 bg-[#f8fbf9] p-6">
@@ -267,7 +267,7 @@ export default function MedicalAlertForSeniors() {
               <div className="mt-6 space-y-5">
                 {[
                   [Smartphone, "Phone", "A currently supported smartphone, software version, app state, and plan."],
-                  [Watch, "Optional wearable", "An eligible supported wearable for watch controls, supported-device detection, or wellness context."],
+                  [Watch, "Optional wearable", "A supported wearable for watch controls, supported-device detection, or wellness context."],
                   [LockKeyhole, "Permissions", "The notifications, location, motion, background, camera, microphone, contact, and wearable permissions needed by selected features."],
                   [Radio, "Connection and availability", "A supported network connection plus current regional and professional-monitoring availability."],
                 ].map(([Icon, title, description]) => {
@@ -326,7 +326,7 @@ export default function MedicalAlertForSeniors() {
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-[#0b2f4f]">Independent research and support</h2>
-                <p className="mt-4 leading-relaxed text-slate-700">Aging in place and caregiving decisions extend beyond any app. These public resources can support a broader conversation.</p>
+                <p className="mt-4 leading-relaxed text-slate-700">Aging in place and caregiving decisions extend beyond any app. These public resources may support a broader conversation.</p>
                 <div className="mt-5 space-y-3">
                   {[
                     ["AARP Home and Community Preferences Survey", "https://www.aarp.org/home-living/home-community-preferences-survey-2024/"],

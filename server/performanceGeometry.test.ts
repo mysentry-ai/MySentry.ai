@@ -1,3 +1,4 @@
+import { normalizeHomepageResilience } from "./homepageResiliencePreservation";
 import { normalizeHomepageImages } from "./homepageImagePreservation";
 import originalLoader from "./homepage-loader-baseline.json";
 import crypto from "node:crypto";
@@ -6,7 +7,7 @@ import path from "node:path";
 import vm from "node:vm";
 import { describe, expect, it } from "vitest";
 
-const html = fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8");
+const html = normalizeHomepageResilience(fs.readFileSync(path.join(process.cwd(), "client/public/mysentry-homepage-v17.html"), "utf8"));
 const block = (id: string) => html.split(`<script id="${id}">`)[1]?.split("</script>")[0] ?? "";
 const geometry = block("homepage-geometry-initializer");
 const hash = (s: string) => crypto.createHash("sha256").update(s).digest("hex");

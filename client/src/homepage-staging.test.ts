@@ -164,7 +164,7 @@ describe("staged homepage implementation", () => {
       'title: "Personal Safety App for Families & Seniors"'
     );
     expect(routeMeta).toContain(
-      '"Never face an emergency alone. MySentry connects safety alerts to trusted family members and eligible 24/7 professional monitoring. Explore plans and get the app."'
+      '"MySentry connects personal safety alerts, your chosen people and professional 24/7 monitoring in one service. Review current setup and service requirements."'
     );
     const emDash = String.fromCharCode(0x2014);
     expect(`${homepage}\n${walkthrough}\n${assets}\n${styles}`).not.toContain(

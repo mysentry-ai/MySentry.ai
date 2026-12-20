@@ -4,30 +4,30 @@ export default function FallDetectionApp() {
   return (
     <SEOPageTemplate
       seoTitle="Fall Detection App for Supported Smartwatches | MySentry"
-      seoDescription="Learn how supported-device fall detection can begin a MySentry safety check, including watch, phone, permission, and connectivity requirements."
+      seoDescription="Learn how supported-device fall detection may begin a MySentry safety check, including watch, phone, permission, and connectivity requirements."
       canonical="https://mysentry.ai/features/fall-detection-app"
       label="Feature"
       h1="A Fall Check-In When You May Need It"
-      h1Sub="Supported watch sensors may identify a fall-like event and begin a safety check."
-      heroDescription="MySentry fall detection requires a currently supported watch and phone configuration. If the device identifies a fall-like event, the app may begin a check-in and eligible alert workflow. No system detects every fall."
-      problem="A fall can make it difficult to reach a phone, explain what happened, or contact someone you trust."
-      empathy="You should be able to prepare for a possible fall without giving up independence or relying on unsupported promises."
+      h1Sub="A supported watch may identify a fall-like event and start a check-in, giving the wearer a chance to respond before an alert workflow continues."
+      heroDescription="For an older adult living alone, a person working out solo, or a family preparing a safety plan, MySentry connects a supported watch and phone to a fall check-in. If a fall-like event is identified, the wearer may respond when able; permitted context may then follow configured contact and response steps. Setup, connectivity, and detection limits still apply."
+      problem="A fall may make it difficult to reach a phone, explain what happened, or contact someone you trust."
+      empathy="Prepare for a fall check-in that supports independence while giving family members a defined next step when the wearer does not confirm their status."
       steps={[
-        { title: "Confirm Compatibility", description: "Verify the current supported watch, phone, software, plan, region, permissions, and connectivity requirements." },
+        { title: "Confirm Compatibility", description: "Verify the current supported watch, phone, software, region, permissions, and connectivity requirements." },
         { title: "Keep the Required Setup Active", description: "Wear the supported watch and maintain the app state, sensor permissions, notifications, and connection needed for the feature." },
-        { title: "Respond to the Safety Check", description: "If a fall-like event is identified, confirm your status when you can. An eligible alert may continue if your safety cannot be confirmed." },
+        { title: "Respond to the Safety Check", description: "If a fall-like event is identified, confirm your status when able. The alert may continue when your status is not confirmed, following the configured workflow." },
       ]}
-      primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
+      primaryCta={{ text: "Review Plans and Setup", href: "/pricing" }}
       secondaryCta={{ text: "Review Supported Devices", href: "/integrations/apple-watch" }}
-      directAnswer="MySentry fall detection is a supported-device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and an eligible monitoring workflow. Detection, monitoring, contact, escalation, and outcomes are not guaranteed."
+      directAnswer="MySentry fall detection is a supported-device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and a professional response workflow, depending on settings, connection, and region. Detection, contact, escalation, and outcomes are not guaranteed."
       howItWorks={[
         "A supported watch evaluates available motion data while the required settings and app state are active.",
-        "A possible fall can begin a Safety Check Alert on the connected devices.",
-        "You can confirm that you are safe and close the alert when able.",
-        "If the alert continues, permitted context may be routed according to your plan, settings, connection, and region.",
+        "A possible fall may begin a Safety Check Alert on the connected devices.",
+        "You may confirm that you are safe and close the alert when able.",
+        "If the alert continues, permitted context may be routed according to your settings, connection, and region.",
       ]}
       afterAlert={[
-        "A monitoring agent may review available context for an eligible alert.",
+        "A professional review agent may review available context for an alert.",
         "The agent may attempt contact through supported account or device channels.",
         "Trusted contacts or emergency services may be notified when appropriate.",
         "Timing, response, escalation, and arrival are not guaranteed.",
@@ -42,18 +42,18 @@ export default function FallDetectionApp() {
       faqs={[
         { question: "Does fall detection require a smartwatch?", answer: "Yes. MySentry fall detection requires a currently supported watch and phone configuration. Confirm exact models and software before enrollment." },
         { question: "Does MySentry detect every fall?", answer: "No. Detection depends on the device, how it is worn, sensor data, app state, settings, permissions, connectivity, and the circumstances of the event." },
-        { question: "What happens after a possible fall?", answer: "The app may begin a safety check. If the alert continues, permitted context may be routed to configured contacts and an eligible monitoring workflow." },
-        { question: "What does MySentry add after a supported fall event?", answer: "MySentry can connect an eligible fall event to a Safety Check or Panic Alarm workflow, configured contacts, permitted incident context, and eligible 24/7 professional monitoring." },
+        { question: "What happens after a possible fall?", answer: "The app may begin a safety check. If the alert continues, permitted context may be routed to configured contacts and a supported monitoring workflow." },
+        { question: "What does MySentry add after a fall-like event continues through the check-in?", answer: "MySentry may route a fall-like event that continues through the check-in through a Safety Check or Panic Alarm workflow, to configured contacts, and to professional review, using permitted incident context." },
       ]}
       setupRequirements={{
         devices: "A currently supported watch, phone, and software version. Confirm exact eligibility before relying on the feature.",
         permissions: "Required motion, fitness, notification, location, background, audio, or video permissions depend on the configured workflow.",
         connectivity: "Alert delivery and shared context require an available supported device and network connection.",
-        limitations: "Slow, gradual, or otherwise atypical falls may not be detected. Detection, monitoring, contact, escalation, response, and arrival are not guaranteed.",
+        limitations: "Slow, gradual, or otherwise atypical falls may not be detected. Detection, contact, escalation, response, and arrival are not guaranteed.",
       }}
       proofBlocks={[
-        { claim: "Safety check before next steps", detail: "A possible fall can begin a user-facing check-in before an eligible alert workflow continues." },
-        { claim: "Supported-device requirement", detail: "MySentry presents fall detection only for eligible watch and phone configurations." },
+        { claim: "Safety check before next steps", detail: "A possible fall may begin a user-facing check-in before a supported alert workflow continues." },
+        { claim: "Supported-device requirement", detail: "MySentry presents fall detection only for supported watch and phone configurations." },
       ]}
       relatedLinks={[
         { text: "Wearable Fall Detection Limitations", href: "/guides/wearable-fall-detection-limitations" },

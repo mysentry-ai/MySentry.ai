@@ -95,7 +95,7 @@ export const Contact = () => {
       
       <HeroSection
         label="Contact Us"
-        title={<>We're Here<br/><span className="text-gray-600">To Help.</span></>}
+        title={<>Get Clear Answers<br/><span className="text-gray-600">About MySentry.</span></>}
         imageSrc="/images/cdn/lLrpekajBLjvQSbU.jpg"
         imageAlt="Contact MySentry Support"
       />
@@ -109,7 +109,7 @@ export const Contact = () => {
             <div>
               <h2 className="text-4xl md:text-5xl font-black mb-8 font-barlow uppercase text-[#386758]">Get in Touch</h2>
               <p className="text-xl text-gray-600 mb-12 leading-relaxed">
-                Contact MySentry for questions about plans, account access, supported features, or eligibility. Response timing can vary by request and service availability.
+                Contact MySentry with questions about plans, account access, supported features, or eligibility. Tell us what you are trying to set up or resolve. Response timing varies by request and service availability.
               </p>
               
               <div className="space-y-10">
@@ -181,11 +181,11 @@ export const Contact = () => {
                     )}
                   </div>
                   <div>
-                    <label htmlFor="email" className="block text-sm font-bold text-[#1a1a1a] mb-2 uppercase tracking-wide">Email</label>
+                    <label htmlFor="contact-email" className="block text-sm font-bold text-[#1a1a1a] mb-2 uppercase tracking-wide">Email</label>
                     <div className="relative">
                       <input 
                         type="email" 
-                        id="email" 
+                        id="contact-email"
                         name="email"
                         value={formData.email}
                         onChange={handleChange}
@@ -229,7 +229,7 @@ export const Contact = () => {
                           : "border-gray-200 focus:border-[#386758] focus:ring-2 focus:ring-[#386758]/20",
                         touched.subject && !errors.subject && "border-green-500"
                       )}
-                      placeholder="How can we help?"
+                      placeholder="How may we help?"
                       required
                     />
                     {touched.subject && !errors.subject && (

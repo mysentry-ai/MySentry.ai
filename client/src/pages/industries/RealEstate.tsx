@@ -5,13 +5,13 @@ export default function RealEstate() {
     <IndustrySafetyPage
       industry="Real Estate"
       canonical="https://mysentry.ai/industries/real-estate"
-      seoDescription="A supplemental personal-safety workflow for eligible real-estate teams with supported Panic Alarm, Safety Checks, device signals, and monitoring availability."
+      seoDescription="A supplemental safety service for real-estate teams planning configured alerts and Safety Checks for agents at listings, vacant properties, and between showings."
       audienceExamples={[
         "Independent agents meeting new clients at listings",
         "Leasing staff and property managers visiting vacant properties",
         "Brokerages documenting a consistent safety workflow for field teams",
       ]}
-      risks="Real-estate professionals may meet new people alone, enter vacant properties, and travel between listings without a nearby colleague."
+      risks="Real-estate professionals may meet new people alone, enter vacant properties, and travel between listings. Teams may plan agreed check-ins and an alert path for those moments, subject to supported devices, permissions, and connectivity."
       heroImage="/images/cdn/hero-real-estate-dAoBKmzF88UvcCt9qLwiSC.webp"
     />
   );

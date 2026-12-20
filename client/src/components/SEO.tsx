@@ -95,6 +95,7 @@ export default function SEO({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://mysentry.ai/#organization",
     name: "MySentry",
     url: "https://mysentry.ai",
     logo: "https://mysentry.ai/favicon.svg",
