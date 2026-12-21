@@ -310,7 +310,7 @@ export default function SeniorsAgingInPlace() {
             {[
               { text: "Fall Detection Feature", href: "/features/fall-detection-app" },
               { text: "Health Monitoring", href: "/features/health-monitoring" },
-              { text: "Medical Alert App for Seniors", href: "/use-cases/medical-alert-app-for-seniors" },
+              { text: "Senior Safety and Health Monitoring Service", href: "/use-cases/medical-alert-app-for-seniors" },
               { text: "Senior Safety Planning Guide", href: "/guides/senior-safety-planning" },
               { text: "Pricing Plans", href: "/pricing" },
             ].map((link, i) => (

@@ -4,7 +4,7 @@ import NurseSpecialtyPage from "@/components/NurseSpecialtyPage";
 export default function TravelNurses() {
   return (
     <NurseSpecialtyPage
-      seoTitle="Travel Nurse Safety App for New Assignments"
+      seoTitle="Travel Nurse Safety Service for New Assignments"
       seoDescription="Plan for unfamiliar facilities, housing, parking, and commutes with supported MySentry alerts, trusted contacts, setup guidance, and limitations."
       canonical="https://mysentry.ai/nurses/travel-nurses"
       label="Travel Nurse Safety"
@@ -56,8 +56,8 @@ export default function TravelNurses() {
       relatedLinks={[
         { text: "Nurse Safety Hub", href: "/nurses" },
         { text: "Night Shift Nurses", href: "/nurses/night-shift" },
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
       ]}
     />
   );

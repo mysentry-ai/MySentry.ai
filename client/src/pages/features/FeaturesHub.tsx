@@ -1,3 +1,4 @@
+import { PUBLIC_FEATURES } from "@shared/public-feature-catalog";
 
 import SEO from "@/components/SEO";
 import Layout from "@/components/Layout";
@@ -20,39 +21,24 @@ import {
   Route,
 } from "lucide-react";
 
+const featurePresentation = [
+  [HeartPulse, "bg-green-100", "text-green-700"],
+  [MapPin, "bg-cyan-100", "text-cyan-700"],
+  [ShieldCheck, "bg-blue-100", "text-blue-700"],
+  [PersonStanding, "bg-orange-100", "text-orange-700"],
+  [Car, "bg-red-100", "text-red-700"],
+  [Phone, "bg-purple-100", "text-purple-700"],
+  [Video, "bg-indigo-100", "text-indigo-700"],
+  [HeartPulse, "bg-green-100", "text-green-700"],
+  [Activity, "bg-amber-100", "text-amber-700"],
+] as const;
 const features = [
-  {
-    title: "Panic Button App",
-    description: "Start a user-activated alert from the supported app, watch, or configured voice controls. Shared context and routing follow your permissions, connectivity, region, and service conditions.",
-    href: "/features/panic-button-app",
-    icon: ShieldCheck,
-    color: "bg-blue-100",
-    iconColor: "text-blue-600",
-  },
-  {
-    title: "Fall Detection App",
-    description: "A supported watch or phone may identify a fall-like event and begin a check-in. Detection and any later escalation depend on device and service conditions.",
-    href: "/features/fall-detection-app",
-    icon: PersonStanding,
-    color: "bg-orange-100",
-    iconColor: "text-orange-600",
-  },
-  {
-    title: "Crash Detection",
-    description: "Supported phone sensors may identify a crash-like event and begin an alert workflow that may share permitted location context for review.",
-    href: "/features/crash-detection",
-    icon: Car,
-    color: "bg-red-100",
-    iconColor: "text-red-600",
-  },
-  {
-    title: "24/7 Professional Monitoring",
-    description: "A professional monitoring team may review supported alerts through the active workflow. Contact and escalation timing varies with the alert and service conditions.",
-    href: "/features/24-7-professional-monitoring",
-    icon: Phone,
-    color: "bg-purple-100",
-    iconColor: "text-purple-600",
-  },
+  ...PUBLIC_FEATURES.map((feature, index) => ({
+    ...feature,
+    icon: featurePresentation[index][0],
+    color: featurePresentation[index][1],
+    iconColor: featurePresentation[index][2],
+  })),
   {
     title: "Emergency Contacts",
     description: "Add up to 5 trusted contacts who may receive permitted alert context, such as available location or status, when a safety workflow starts.",
@@ -60,38 +46,6 @@ const features = [
     icon: Users,
     color: "bg-teal-100",
     iconColor: "text-teal-600",
-  },
-  {
-    title: "Live Video Response",
-    description: "When enabled and available, live video may give the monitoring team additional context during a supported alert. Sharing follows user permissions.",
-    href: "/features/live-video-response",
-    icon: Video,
-    color: "bg-indigo-100",
-    iconColor: "text-indigo-600",
-  },
-  {
-    title: "Health Monitoring",
-    description: "View supported wellness signals such as HRV, blood oxygen, heart rate, and activity from compatible devices. MySentry does not diagnose or predict medical emergencies.",
-    href: "/features/health-monitoring",
-    icon: HeartPulse,
-    color: "bg-green-100",
-    iconColor: "text-green-600",
-  },
-  {
-    title: "MeetSafe Check-Ins",
-    description: "Schedule a check-in for a meeting or activity. If you do not confirm your status, the configured alert flow follows your settings.",
-    href: "/features/safety-check-in-app",
-    icon: Activity,
-    color: "bg-amber-100",
-    iconColor: "text-amber-600",
-  },
-  {
-    title: "Family Connectivity",
-    description: "Keep up to 5 trusted contacts ready for an alert. Family members receive permitted alert context instead of continuous access to private wellness data.",
-    href: "/features/family-connectivity",
-    icon: MapPin,
-    color: "bg-cyan-100",
-    iconColor: "text-cyan-600",
   },
   {
     title: "Automated Call",
@@ -110,8 +64,8 @@ export default function FeaturesHub() {
 
       {/* Hero Section */}
       <HeroSection
-        label="Personal safety, health awareness, and family connection"
-        title={<>Your Safety Service,<br/><span className="text-primary">Connected.</span></>}
+        label="Family safety and health monitoring service"
+        title={<>Your Family Safety &amp; Health Service,<br/><span className="text-primary">Connected.</span></>}
         imageSrc="/images/features-hero-800w.jpg"
         imageAlt="MySentry safety features overview"
       />
@@ -124,7 +78,7 @@ export default function FeaturesHub() {
               Tools for the way your family stays connected
             </span>
             <h2 className="text-4xl md:text-5xl font-heading font-bold uppercase tracking-tight mb-6 text-[#1a1a1a]">
-              Safety, Health & Family
+              Health, Safety & Family
             </h2>
             <p className="text-xl text-gray-600 leading-relaxed">
               Choose MySentry alerts, check-ins, wellness context, and family updates. Each needs supported devices, permissions, connectivity, and service.
@@ -143,7 +97,7 @@ export default function FeaturesHub() {
                 <Link
                   href={feature.href}
                   className="block group"
-                  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                  onClick={() => { if (!feature.href.includes('#')) window.scrollTo({ top: 0, behavior: 'smooth' }); }}
                 >
                   <div className="p-8 rounded-[2rem] bg-gray-50 border border-gray-100 hover:shadow-xl hover:border-gray-200 transition-all duration-300 h-full">
                     <div className="flex items-start gap-6">

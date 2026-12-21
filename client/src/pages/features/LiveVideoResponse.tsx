@@ -53,9 +53,9 @@ export default function LiveVideoResponse() {
         { claim: "Supplemental alert support", detail: "Professional monitoring may review permitted context and coordinate next steps when appropriate, subject to service conditions and without outcome guarantees." },
       ]}
       relatedLinks={[
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
         { text: "Review Plans and Support", href: "/pricing" },
       ]}
       heroImage="/manus-storage/panic-contact-iphone_209727c2.png"

@@ -3,7 +3,7 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function PanicButtonApp() {
   return (
     <SEOPageTemplate
-      seoTitle="Panic Alarm App for Personal Safety | MySentry"
+      seoTitle="Panic Alarm for Personal Safety | MySentry"
       seoDescription="Learn how the MySentry Panic Alarm lets a person start a safety alert from a supported phone, watch, or configured voice control."
       canonical="https://mysentry.ai/features/panic-button-app"
       label="Feature"
@@ -58,7 +58,7 @@ export default function PanicButtonApp() {
       relatedLinks={[
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Emergency Contacts", href: "/features/emergency-contacts" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
         { text: "Compare Plans", href: "/pricing" },
       ]}
       heroImage="/manus-storage/panic-user-iphone_e6412ed5.png"

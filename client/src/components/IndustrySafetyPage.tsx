@@ -19,13 +19,13 @@ export default function IndustrySafetyPage({
 }: IndustrySafetyPageProps) {
   return (
     <SEOPageTemplate
-      seoTitle={`${industry} Worker Safety App | MySentry`}
+      seoTitle={`${industry} Worker Safety Service | MySentry`}
       seoDescription={seoDescription}
       canonical={canonical}
       label="Industry"
-      h1={`Add a Personal Safety Layer for ${industry} Teams`}
+      h1={`A Safety and Health Monitoring Service for ${industry} Teams`}
       h1Sub="Alerts, Safety Checks, supported-device signals, and 24/7 professional review for teams working apart."
-      heroDescription={`MySentry gives ${industry.toLowerCase()} teams a configured way to start alerts, share permitted context, and involve agreed contacts when a worker is alone or out of sight. Professional monitoring adds 24/7 alert review when enabled and available.`}
+      heroDescription={`MySentry is a workforce safety and health monitoring service that gives ${industry.toLowerCase()} teams a configured way to start alerts, share permitted context, and involve agreed contacts when a worker is alone or out of sight. Professional monitoring is included with all paid plans, subject to service availability.`}
       heroImage={heroImage}
       problem={`${risks} When a worker is alone or out of sight, it may be harder to recognize a developing problem and coordinate the next step.`}
       empathy="Workers need a clear way to request help. Connect those alerts to agreed contacts and professional review alongside your workplace training, supervision, and emergency procedures. Those workplace procedures remain primary."
@@ -36,7 +36,7 @@ export default function IndustrySafetyPage({
       ]}
       primaryCta={{ text: "Book a Demo", href: "/contact" }}
       secondaryCta={{ text: "Review How MySentry Works", href: "/how-it-works" }}
-      directAnswer={`MySentry gives ${industry.toLowerCase()} teams one configured workflow for worker alerts and Safety Checks, supported-device signals, permitted context, and agreed contacts. Agents review permitted alert context through 24/7 professional monitoring when enabled and available. Emergency escalation follows verification and the applicable response process; dispatch and arrival are not guaranteed.`}
+      directAnswer={`MySentry is a workforce safety and health monitoring service that gives ${industry.toLowerCase()} teams one configured workflow for worker alerts and Safety Checks, supported-device signals, permitted context, and agreed contacts. Agents review permitted alert context through 24/7 professional monitoring included with all paid plans, subject to service availability. Emergency escalation follows verification and the applicable response process; dispatch and arrival are not guaranteed.`}
       howItWorks={[
         "Each worker installs MySentry on a currently supported device and completes the required setup.",
         "The organization documents the intended alert, contact, and escalation workflow for each covered role.",
@@ -79,9 +79,9 @@ export default function IndustrySafetyPage({
         { claim: "Configurable organizational workflow", detail: "Agree designated contacts and internal response procedures around configured MySentry alerts. The service does not guarantee compliance." },
       ]}
       relatedLinks={[
-        { text: "Lone Worker Safety App", href: "/use-cases/lone-worker-safety-app" },
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Lone Worker Safety Service", href: "/use-cases/lone-worker-safety-app" },
+        { text: "Panic Alarm Service", href: "/features/panic-button-app" },
+        { text: "Safety Check-In Service", href: "/features/safety-check-in-app" },
         { text: "Contact MySentry", href: "/contact" },
       ]}
     />

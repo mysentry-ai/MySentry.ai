@@ -3,7 +3,7 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function WhoWeProtectDrivers() {
   return (
     <SEOPageTemplate
-      seoTitle="Crash Detection App for Drivers | 24/7 Monitoring | MySentry"
+      seoTitle="Crash Alerts and Family Safety Service for Drivers | 24/7 Monitoring | MySentry"
       seoDescription="MySentry detects car crashes automatically and sends help even if you cannot call. 24/7 professional monitoring, live video response, and prompt family alerts with GPS. Works on iPhone and Android."
       canonical="https://mysentry.ai/who-we-protect/drivers"
       label="WHO WE PROTECT"
@@ -92,9 +92,9 @@ export default function WhoWeProtectDrivers() {
         { claim: "Family alerts with live GPS location", detail: "Your emergency contacts receive your live location the moment a crash is detected." },
       ]}
       relatedLinks={[
-        { text: "Panic Button App", href: "/features/panic-button-app" },
-        { text: "Fall Detection App", href: "/features/fall-detection-app" },
-        { text: "Personal Safety App", href: "/personal-safety-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Fall Detection", href: "/features/fall-detection-app" },
+        { text: "Personal Safety Service", href: "/personal-safety-app" },
         { text: "Family Connectivity", href: "/how-it-works#family-connectivity" },
         { text: "Pricing", href: "/pricing" },
       ]}

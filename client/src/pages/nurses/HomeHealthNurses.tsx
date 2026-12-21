@@ -4,7 +4,7 @@ import NurseSpecialtyPage from "@/components/NurseSpecialtyPage";
 export default function HomeHealthNurses() {
   return (
     <NurseSpecialtyPage
-      seoTitle="Home Health Nurse Safety App and Solo Visit Planning"
+      seoTitle="Home Health Nurse Safety Service and Solo Visit Planning"
       seoDescription="Explore user-activated alerts, Safety Checks, trusted contacts, setup needs, and limitations for home health nurses working in private homes."
       canonical="https://mysentry.ai/nurses/home-health"
       label="Home Health Nurse Safety"
@@ -57,7 +57,7 @@ export default function HomeHealthNurses() {
         { text: "Nurse Safety Hub", href: "/nurses" },
         { text: "Lone Worker Safety Guide", href: "/guides/lone-worker-safety" },
         { text: "Home Healthcare Industry", href: "/industries/home-healthcare" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
       ]}
     />
   );

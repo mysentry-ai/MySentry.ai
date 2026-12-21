@@ -56,7 +56,7 @@ export default function CrashDetection() {
         { claim: "Permission-based context", detail: "Available location, audio, video, and contact context follows feature support and the permissions you enable." },
       ]}
       relatedLinks={[
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Teen Driver Safety", href: "/use-cases/teen-driver-safety" },
         { text: "Compare Plans", href: "/pricing" },

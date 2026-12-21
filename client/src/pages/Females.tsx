@@ -181,7 +181,7 @@ export default function Females() {
               <div>
                 <LabelText className="women-eyebrow">01 / Health first</LabelText>
                 <SectionHeading id="women-health-heading">A moment for your health.<br /><span className="text-primary">Before the next thing.</span></SectionHeading>
-                <BodyText>MySentry brings supported critical health readings, personal alerts, and trusted contacts into one app. Start with your wellbeing before your next run, shift, or ride home.</BodyText>
+                <BodyText>MySentry brings supported critical health readings, personal alerts, trusted contacts and 24/7 professional monitoring into one connected service. Start with your wellbeing before your next run, shift, or ride home.</BodyText>
                 <ul className="women-product-points">
                   <li><Heart aria-hidden="true" /><span>Review supported readings for wellness awareness.</span></li>
                   <li><Shield aria-hidden="true" /><span>Keep supported Panic controls within reach.</span></li>
@@ -309,7 +309,7 @@ export default function Females() {
                 <p className="women-trial-note">7-day free trial. Cancel anytime.</p>
                 <Link href="/download" className="women-trial-link"><Button className="women-trial-button">Start 7-Day Free Trial <ArrowRight aria-hidden="true" /></Button></Link>
                 <Link href="/pricing#pricing-plans" className="women-plan-details">Compare plan details</Link>
-                <p className="women-limit">Feature availability depends on supported devices, region, connectivity, and permissions. Ring's $4.99/month per device is a separate Ring offer, not MySentry app-plan pricing.</p>
+                <p className="women-limit">Feature availability depends on supported devices, region, connectivity, and permissions. Ring's $4.99/month per device is a separate Ring offer, not MySentry service-plan pricing.</p>
               </div>
             </div>
           </div>

@@ -52,7 +52,7 @@ export default function MedicalAlertForSeniors() {
   return (
     <Layout>
       <SEO
-        title="Medical Alert App for Seniors and Family Caregivers"
+        title="Senior Safety and Health Monitoring Service for Families"
         description="Compare individual and family paths for supported-device alerts, Safety Checks, trusted contacts, supported monitoring, privacy, setup, and limitations."
         canonical="https://mysentry.ai/use-cases/medical-alert-app-for-seniors"
         image={heroImage}
@@ -313,8 +313,8 @@ export default function MedicalAlertForSeniors() {
                 <div className="mt-6 flex flex-wrap gap-3">
                   {[
                     ["Senior Safety Hub", "/seniors"],
-                    ["Fall Detection App", "/features/fall-detection-app"],
-                    ["Safety Check-In App", "/features/safety-check-in-app"],
+                    ["Fall Detection", "/features/fall-detection-app"],
+                    ["Safety Checks", "/features/safety-check-in-app"],
                     ["Professional Monitoring", "/features/24-7-professional-monitoring"],
                     ["Compare Plans", "/pricing"],
                   ].map(([text, href]) => (

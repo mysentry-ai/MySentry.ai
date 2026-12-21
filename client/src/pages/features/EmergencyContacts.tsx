@@ -57,7 +57,7 @@ export default function EmergencyContacts() {
       ]}
       relatedLinks={[
         { text: "Family Connectivity", href: "/features/family-connectivity" },
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Compare Plans", href: "/pricing" },
       ]}

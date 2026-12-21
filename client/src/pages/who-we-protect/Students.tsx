@@ -82,7 +82,7 @@ export default function Students() {
   return (
     <Layout>
       <SEO
-        title="Safety App for Students | MySentry"
+        title="Safety Service for Students | MySentry"
         description="MySentry keeps college students safe on and off campus. Panic button, fall detection, crash detection, and 24/7 professional monitoring, all on their existing iPhone or Android."
         schema={{
           "@context": "https://schema.org",
@@ -146,7 +146,7 @@ export default function Students() {
           <div className="bg-[#f0f9f4] border-l-4 border-primary rounded-xl p-5 shadow-sm">
             <p className="text-sm font-bold text-primary uppercase tracking-wider mb-1">Quick Answer</p>
             <p className="text-gray-700 leading-relaxed">
-              MySentry is a personal safety app for students that combines a panic button, fall detection, crash detection, real-time GPS location sharing, and 24/7 professional monitoring in one app. It works on any iPhone or Android and requires no extra hardware. Plans start at $15/month with any introductory offer displayed during enrollment.
+              MySentry is a safety and health monitoring service for students, connecting supported health readings, Panic Alarms, supported fall and crash alerts, shared location and trusted contacts. The phone app is one part of the service, alongside supported smartwatches and 24/7 professional monitoring included in all paid plans. Device support, setup, permissions and connectivity apply. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total.
             </p>
           </div>
         </div>
@@ -316,11 +316,11 @@ export default function Students() {
           <h2 className="text-2xl font-heading font-bold text-[#1a1a1a] mb-8 uppercase tracking-tighter text-center">Related Pages</h2>
           <div className="grid md:grid-cols-3 gap-4">
             {[
-              { title: "Panic Button App", href: "/features/panic-button-app", desc: "One-tap silent SOS with live video" },
+              { title: "Panic Alarm", href: "/features/panic-button-app", desc: "One-tap silent SOS with live video" },
               { title: "MeetSafe Check-Ins", href: "/features/safety-check-in-app", desc: "Safety timers for solo outings" },
               { title: "Crash Detection", href: "/features/crash-detection", desc: "Automatic vehicle crash alerts" },
-              { title: "Safety App for Women", href: "/females", desc: "Personal safety for women on the go" },
-              { title: "Personal Safety App", href: "/personal-safety-app", desc: "The all-in-one safety app overview" },
+              { title: "Safety Service for Women", href: "/females", desc: "Personal safety for women on the go" },
+              { title: "Personal Safety Service", href: "/personal-safety-app", desc: "The complete safety service overview" },
               { title: "Pricing", href: "/pricing", desc: "Plans from $15/month" },
             ].map((link, i) => (
               <Link key={i} href={link.href}>

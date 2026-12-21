@@ -37,7 +37,7 @@ describe("sitewide active-homepage shell and CTA ownership", () => {
 
   it("keeps Older Adults linked to the new campaign and pricing to its existing anchor", () => {
     expect(PUBLIC_HEADER_HTML).toMatch(/href="\/seniors"[^>]*>\s*<span class="nav-label">Older Adults<\/span>/);
-    expect(PUBLIC_HEADER_HTML).toContain('href="/pricing#pricing-plans"');
+    expect(PUBLIC_HEADER_HTML).toContain('href="/pricing"');
     expect(read("client/src/pages/Pricing.tsx")).toContain('id="pricing-plans"');
     expect(read("client/src/pages/use-cases/FamilySafetyApp.tsx")).toContain('../Families');
   });
@@ -50,9 +50,11 @@ describe("sitewide active-homepage shell and CTA ownership", () => {
     expect(PUBLIC_HEADER_HTML).toContain('href="/integrations/ring"');
   });
 
-  it("directs the drivers audience card to the dedicated crash-detection page", () => {
-    const card = home.match(/<a\b[^>]*aria-label="Explore drivers safety"[^>]*>/)?.[0];
-    expect(card).toContain('href="/features/crash-detection"');
+  it("preserves the five approved people-first audience destinations", () => {
+    const router = home.match(/<nav aria-label="Who are you protecting today\?"[\s\S]*?<\/nav>/)?.[0];
+    for (const href of ["/seniors", "/families", "/females", "/nurses", "/integrations/ring"]) {
+      expect(router).toContain(`href="${href}"`);
+    }
   });
 
   it("uses direct app listings while leaving smart-download detection and tracking in place", () => {

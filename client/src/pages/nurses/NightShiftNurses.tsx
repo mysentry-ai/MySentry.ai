@@ -4,7 +4,7 @@ import NurseSpecialtyPage from "@/components/NurseSpecialtyPage";
 export default function NightShiftNurses() {
   return (
     <NurseSpecialtyPage
-      seoTitle="Night Shift Nurse Safety App and Check-In Planning"
+      seoTitle="Night Shift Nurse Safety Service and Check-In Planning"
       seoDescription="Prepare for after-hours transitions, parking, and commutes with Safety Checks, supported alerts, trusted contacts, and clear limitations."
       canonical="https://mysentry.ai/nurses/night-shift"
       label="Night Shift Nurse Safety"
@@ -58,7 +58,7 @@ export default function NightShiftNurses() {
         { text: "Nurse Safety Hub", href: "/nurses" },
         { text: "ER and Trauma Nurses", href: "/nurses/er-trauma" },
         { text: "Travel Nurses", href: "/nurses/travel-nurses" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
       ]}
     />
   );

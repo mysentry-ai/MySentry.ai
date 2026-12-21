@@ -4,7 +4,7 @@ import NurseSpecialtyPage from "@/components/NurseSpecialtyPage";
 export default function ErTraumaNurses() {
   return (
     <NurseSpecialtyPage
-      seoTitle="ER and Trauma Nurse Safety App and Duress Planning"
+      seoTitle="ER and Trauma Nurse Safety Service and Duress Planning"
       seoDescription="See how MySentry may supplement facility procedures with supported personal alerts, trusted contacts, setup guidance, and clear limitations."
       canonical="https://mysentry.ai/nurses/er-trauma"
       label="ER and Trauma Nurse Safety"

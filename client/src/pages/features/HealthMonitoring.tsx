@@ -3,13 +3,13 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function HealthMonitoring() {
   return (
     <SEOPageTemplate
-      seoTitle="Wearable Wellness Signals and Alerts | MySentry"
+      seoTitle="Critical Health Readings & Alerts | MySentry"
       seoDescription="View supported wellness signals from compatible wearables and understand MySentry permissions, alert settings, and non-medical limitations."
       canonical="https://mysentry.ai/features/health-monitoring"
       label="Feature"
-      h1="Use Supported Wellness Signals Alongside Your Safety Plan"
-      h1Sub="See the wellness context your connected device makes available while you plan for personal safety."
-      heroDescription="MySentry brings supported wellness signals from a compatible wearable into a personal safety workflow. Signal availability varies by device. The information is non-medical and does not diagnose, predict, treat, cure, or prevent a medical condition."
+      h1="Critical Health Readings & Alerts, Connected to Your Safety Plan"
+      h1Sub="See supported readings and configured alerts through your family safety and health monitoring service."
+      heroDescription="MySentry connects supported critical health readings, wellness signals and configured alerts with your personal safety plan. Signal availability varies by device. The information is non-medical and does not diagnose, predict, treat, cure, or prevent a medical condition."
       problem="When wellness data sits across devices and apps, it is harder to know what context is available while you review a safety concern."
       empathy="You need to know which signals are available, which permissions share them, and where the information stops."
       steps={[

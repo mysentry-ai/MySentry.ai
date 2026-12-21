@@ -57,7 +57,7 @@ export default function FamilyConnectivity() {
       ]}
       relatedLinks={[
         { text: "Emergency Contacts", href: "/features/emergency-contacts" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
         { text: "Family Safety", href: "/families" },
         { text: "Compare Plans", href: "/pricing" },
       ]}

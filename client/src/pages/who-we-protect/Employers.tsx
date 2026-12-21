@@ -3,13 +3,13 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function WhoWeProtectEmployers() {
   return (
     <SEOPageTemplate
-      seoTitle="Lone Worker Safety App for Employers | 24/7 Monitoring | MySentry"
+      seoTitle="Lone Worker Safety Service for Employers | 24/7 Monitoring | MySentry"
       seoDescription="MySentry protects lone workers with 24/7 professional monitoring, automatic fall detection, a panic button, and live video response. No extra hardware. Scales from 5 to 500 workers."
       canonical="https://mysentry.ai/who-we-protect/employers"
       label="WHO WE PROTECT"
       h1="Your Lone Workers Go Home Safe."
       h1Sub="Protect your team and simplify safety compliance."
-      heroDescription="One app covers panic alarm, fall detection, health monitoring, and lone worker check-ins for your entire team."
+      heroDescription="One safety and health monitoring service connects supported health readings, Panic Alarms, fall alerts and lone worker check-ins for your team. Device support, permissions and connectivity apply."
       heroImage="/images/cdn/hero-employers-WnPSZ2hE3S9vMko2bCkbw7.webp"
       problem="Your field technicians, home health aides, and late-shift workers are alone for hours at a time. If something happens, you may not know for hours. That is a safety failure and a legal exposure."
       empathy="You have a duty of care. And you want to meet it without burdening your workers with clunky hardware or complicated check-in procedures. MySentry gives your team real protection on the device they already carry."
@@ -29,7 +29,7 @@ export default function WhoWeProtectEmployers() {
       ]}
       primaryCta={{ text: "Get a Team Quote", href: "/contact" }}
       secondaryCta={{ text: "See How It Works", href: "/how-it-works" }}
-      directAnswer="MySentry is a lone worker safety app that protects employees with 24/7 professional monitoring, automatic fall detection, a panic button with three triggers (voice, phone tap, smartwatch tap), and live video emergency response. It works on iPhone and Android without extra hardware. Safety managers receive prompt alerts with live GPS location when a worker needs help."
+      directAnswer="MySentry is a lone worker safety and health monitoring service that protects employees with 24/7 professional monitoring, automatic fall detection, a panic button with three triggers (voice, phone tap, smartwatch tap), and live video emergency response. It works on iPhone and Android without extra hardware. Safety managers receive prompt alerts with live GPS location when a worker needs help."
       howItWorks={[
         "Each worker installs MySentry on their iPhone or Android phone.",
         "MySentry monitors their safety in the background while they work.",
@@ -93,9 +93,9 @@ export default function WhoWeProtectEmployers() {
         { claim: "Live video response from a trained agent", detail: "Our agents start a live video call to see what is happening and coordinate the right response." },
       ]}
       relatedLinks={[
-        { text: "Panic Button App", href: "/features/panic-button-app" },
-        { text: "Fall Detection App", href: "/features/fall-detection-app" },
-        { text: "Personal Safety App", href: "/personal-safety-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Fall Detection", href: "/features/fall-detection-app" },
+        { text: "Personal Safety Service", href: "/personal-safety-app" },
         { text: "Pricing", href: "/pricing" },
       ]}
     />
