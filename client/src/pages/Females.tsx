@@ -4,12 +4,42 @@ import { Button } from "@/components/ui/button";
 import { SectionHeading, BodyText, LabelText } from "@/components/ui/typography";
 import HeroSection from "@/components/HeroSection";
 import { Link } from "wouter";
-import { Activity, ArrowRight, Car, CheckCircle2, Clock, Heart, MapPin, Shield, Users } from "lucide-react";
+import { Activity, ArrowRight, Car, CheckCircle2, Clock, Download, Heart, MapPin, Play, Shield, Users } from "lucide-react";
 import ExpandableCarousel, { CarouselItem } from "@/components/ExpandableCarousel";
 import { motion } from "framer-motion";
 import "./women-health-first.css";
 
 export default function Females() {
+  const everydayProblems = [
+    {
+      setting: "01 / On your run",
+      title: "You feel unwell on a quiet path.",
+      description: "If you need to stop, who knows you might need support?",
+      image: "/images/challenge-female-jogging-night-800w.jpg",
+      alt: "Woman pausing on an evening run and looking at her watch",
+      width: 800,
+      height: 1433,
+    },
+    {
+      setting: "02 / After a late shift",
+      title: "Work ends. The walk home is still ahead.",
+      description: "Your colleagues have left, and you are heading out on your own.",
+      image: "/homepage-v14.20261203/home-health-nurse-in-navy-scrubs-outside-a-residence.webp",
+      alt: "Nurse in navy scrubs standing outside a residence",
+      width: 720,
+      height: 358,
+    },
+    {
+      setting: "03 / On the ride home",
+      title: "The route is unfamiliar.",
+      description: "You want someone you trust to know your plan before you leave.",
+      image: "/images/challenge-female-rideshare-800w.jpg",
+      alt: "Woman in a car looking at her smartwatch",
+      width: 800,
+      height: 1433,
+    },
+  ];
+
   const femaleChallenges: CarouselItem[] = [
     {
       id: "jogging-safety",
@@ -112,23 +142,51 @@ export default function Females() {
           ctaLink="/download"
         />
 
+        <section className="women-section women-problems" aria-labelledby="women-problems-heading">
+          <div className="container">
+            <div className="women-section-heading">
+              <LabelText className="women-eyebrow">The moments between your plans</LabelText>
+              <SectionHeading id="women-problems-heading">When you are the only one there.</SectionHeading>
+            </div>
+            <div className="women-problem-grid">
+              {everydayProblems.map((problem) => (
+                <article className="women-problem-card" key={problem.setting}>
+                  <img src={problem.image} alt={problem.alt} width={problem.width} height={problem.height} loading="lazy" />
+                  <div className="women-problem-copy">
+                    <p className="women-problem-setting">{problem.setting}</p>
+                    <h3>{problem.title}</h3>
+                    <p>{problem.description}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <p className="women-empathy">You have enough to think about. A check-in plan should fit around your day.</p>
+            <a className="women-text-link" href="#women-health-heading">Start with your wellbeing <ArrowRight aria-hidden="true" /></a>
+          </div>
+        </section>
+
         <section className="women-section women-health-section" aria-labelledby="women-health-heading">
           <div className="container">
             <div className="women-split">
-              <motion.div
+              <motion.figure
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
-                className="women-photo women-health-photo"
+                className="women-photo women-health-photo women-product-visual"
               >
-                <img src="/images/hero-female-active.jpg" alt="Runner taking a moment to look at her smartwatch outdoors" width="612" height="408" loading="lazy" />
-                <div className="women-photo-caption"><Heart aria-hidden="true" /> Start with your own wellbeing.</div>
-              </motion.div>
+                <img src="/images/app-home.png" alt="Supplied MySentry product mockup showing trusted contacts, Panic, family connectivity and health monitoring" width="558" height="1074" loading="lazy" />
+                <figcaption>Supplied product mockup<span>Illustrative interface. Features and layout may vary.</span></figcaption>
+              </motion.figure>
               <div>
                 <LabelText className="women-eyebrow">01 / Health first</LabelText>
                 <SectionHeading id="women-health-heading">A moment for your health.<br /><span className="text-primary">Before the next thing.</span></SectionHeading>
-                <BodyText>Before you head out for a run or settle in after work, use supported critical health readings for wellness awareness. A connected, supported wearable adds informational context to your day.</BodyText>
+                <BodyText>MySentry brings supported critical health readings, personal alerts, and trusted contacts into one app. Start with your wellbeing before your next run, shift, or ride home.</BodyText>
+                <ul className="women-product-points">
+                  <li><Heart aria-hidden="true" /><span>Review supported readings for wellness awareness.</span></li>
+                  <li><Shield aria-hidden="true" /><span>Keep supported Panic controls within reach.</span></li>
+                  <li><Users aria-hidden="true" /><span>Choose the people in your check-in plan.</span></li>
+                </ul>
                 <p className="women-limit">Available readings depend on your device, region, settings, permissions, and connection. Private wellness information remains restricted. MySentry does not diagnose conditions or replace medical advice. If you feel unwell, seek appropriate care rather than relying on an app reading.</p>
                 <Link href="/features/health-monitoring" className="women-text-link">See supported health features <ArrowRight aria-hidden="true" /></Link>
               </div>
@@ -170,6 +228,28 @@ export default function Females() {
           </div>
         </section>
 
+        <section className="women-section women-video" aria-labelledby="women-video-heading">
+          <div className="container women-split">
+            <div>
+              <LabelText className="women-eyebrow">MySentry explainer</LabelText>
+              <SectionHeading id="women-video-heading">See the app and alert process.</SectionHeading>
+              <BodyText>A general overview from MySentry's official YouTube channel, not a testimonial or a women-specific case study.</BodyText>
+              <p className="women-limit">Feature availability depends on your supported device, setup, permissions, region, and connection. The video opens on YouTube only when you choose to watch.</p>
+            </div>
+            <a
+              className="women-video-link"
+              href="https://www.youtube.com/watch?v=7eT5sQQgsm8"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch the MySentry explainer on YouTube, opens in a new tab"
+            >
+              <img src="https://i.ytimg.com/vi/7eT5sQQgsm8/hqdefault.jpg" alt="Thumbnail of the official MySentry explainer" width="480" height="360" loading="lazy" />
+              <span className="women-video-play"><Play aria-hidden="true" fill="currentColor" /></span>
+              <span className="women-video-caption">Watch the MySentry explainer <ArrowRight aria-hidden="true" /><small>YouTube · Opens in a new tab</small></span>
+            </a>
+          </div>
+        </section>
+
         <section className="women-section women-response" aria-labelledby="women-response-heading">
           <div className="container women-split">
             <div className="women-photo women-response-photo">
@@ -199,9 +279,9 @@ export default function Females() {
               <LabelText className="women-eyebrow">Before you head out</LabelText>
               <SectionHeading id="women-setup-heading">Make a plan you can use.</SectionHeading>
               <ol className="women-setup-steps">
-                <li><CheckCircle2 aria-hidden="true" /><div><h3>Check your setup</h3><p>Download the app, confirm device and regional support, and review the permissions you want to allow.</p></div></li>
-                <li><CheckCircle2 aria-hidden="true" /><div><h3>Choose your contacts</h3><p>Agree on a check-in and what your trusted contacts should do if they receive an alert.</p></div></li>
-                <li><CheckCircle2 aria-hidden="true" /><div><h3>Prepare a local backup</h3><p>Check battery and connectivity. Keep a direct way to reach emergency services if the app or connection is unavailable.</p></div></li>
+                <li><span className="women-setup-number">1</span><Download aria-hidden="true" /><div><h3>Get MySentry</h3><p>Download the app. Confirm device and regional support, then review the permissions you want to allow.</p><Link href="/download" className="women-text-link">Get the app <ArrowRight aria-hidden="true" /></Link></div></li>
+                <li><span className="women-setup-number">2</span><Users aria-hidden="true" /><div><h3>Choose your contacts</h3><p>Agree on a check-in and what your trusted contacts should do if they receive an alert.</p></div></li>
+                <li><span className="women-setup-number">3</span><Activity aria-hidden="true" /><div><h3>Check before you go</h3><p>Review supported readings, set your Safety Check, and check battery and connectivity. Keep a direct way to reach emergency services if the app is unavailable.</p></div></li>
               </ol>
               <Link href="/how-it-works" className="women-text-link">Read the setup guide <ArrowRight aria-hidden="true" /></Link>
             </div>
@@ -220,7 +300,7 @@ export default function Females() {
               </div>
               <div className="women-plan-content">
                 <LabelText className="women-eyebrow">For you, or you and your people</LabelText>
-                <h2 id="women-plans-heading">Choose your plan.</h2>
+                <h2 id="women-plans-heading">Your next outing, with a plan.</h2>
                 <div className="women-plan-options">
                   <div><h3>Individual</h3><p className="women-price">$15<span>/month</span></p><p>or $144/year</p><p>For you.</p></div>
                   <div><h3>Family</h3><p className="women-price">$30<span>/month</span></p><p>or $288/year</p><p>You plus up to 5 loved ones, 6 people total.</p></div>

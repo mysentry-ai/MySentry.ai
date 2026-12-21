@@ -632,9 +632,9 @@ export function initializeNursesV15(root: HTMLDivElement): () => void {
     attribute(videoLink, 'target', '_blank');
     attribute(videoLink, 'rel', 'noopener noreferrer');
     const iframe = doc.createElement('iframe');
-    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&playsinline=1&rel=0`;
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=0&playsinline=1&rel=0`;
     iframe.title = anchor.getAttribute('aria-label') || 'Nursing video';
-    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allow = 'encrypted-media; picture-in-picture; fullscreen';
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
     videoIframe = iframe;

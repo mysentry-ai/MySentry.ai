@@ -1,6 +1,10 @@
 import CampaignPage from "@/components/campaign/CampaignPage";
-import type { CampaignPageData, CampaignVisual } from "@/components/campaign/types";
+import type {
+  CampaignPageData,
+  CampaignVisual,
+} from "@/components/campaign/types";
 import basePage from "@/data/campaign/ring";
+import "./ring-visual.css";
 
 const trialAction = { label: "Start 7-Day Free Trial", href: "/download" };
 const ringAction = {
@@ -35,10 +39,16 @@ const page: CampaignPageData = {
   ...basePage,
   hero: {
     ...basePage.hero,
-    title: "Ring protects your home. Who protects your family?",
-    text: "Care for your wellbeing beyond the front door. MySentry brings supported critical health readings and wellness awareness, Panic Alarm, supported-device fall and crash detection, and Family GPS into your family's safety plan.",
+    title: "Your wellbeing goes beyond the Ring camera.",
+    text: "Start with supported critical health readings and wellness awareness. Add Panic, supported fall and crash detection, Family GPS and a plan for who follows up after an alert.",
     note: "Health insights are informational, not diagnosis. Features depend on supported devices, region, settings, permissions and connectivity.",
     image: familyPhoto,
+    mockup: {
+      ...basePage.hero.mockup!,
+      alt: "Supplied MySentry product mockup showing health monitoring, trusted contacts and a Panic control",
+      caption:
+        "Supplied product mockup. Illustrative screen, not a live account.",
+    },
     primaryAction: trialAction,
     secondaryAction: ringAction,
     proof: [
@@ -60,7 +70,7 @@ const page: CampaignPageData = {
       problemId: "03-01",
       kicker: "Your wellbeing comes first",
       title: "Your wellbeing matters beyond the camera view.",
-      text: "You want to enjoy a walk or an afternoon at home without asking your family to watch every move. On a supported wearable setup, MySentry uses supported critical health readings for wellness awareness. A concern may continue a configured alert workflow when its confirmation conditions are met.",
+      text: "A camera cannot show how you feel on a walk or during an afternoon at home. You want to keep your routines without asking family to watch every move.",
       note: "Available readings depend on the device and permissions. Wellness context is not diagnosis or medical advice, and it cannot identify every health concern. Keep your usual care and emergency plans.",
       layout: "split",
       tone: "light",
@@ -87,7 +97,12 @@ const page: CampaignPageData = {
         {
           title: "Panic Alarm",
           text: "Ask for help through a configured manual or voice Panic control. Supported phone and watch controls need setup, permissions and a working connection.",
-          image: basePage.sections[3].cards?.[0].image,
+          image: {
+            ...basePage.sections[3].cards![0].image!,
+            alt: "Supplied MySentry phone and watch product mockup with a Panic control",
+            caption:
+              "Supplied product mockup. Controls depend on the supported device and setup.",
+          },
         },
         {
           title: "Supported fall and crash detection",
@@ -99,7 +114,10 @@ const page: CampaignPageData = {
           text: "See the last reported location and update time for a family member under the supported Family Plan permissions. A location update is not proof of safety and does not start an emergency response.",
           note: "GPS does not trigger Panic, 911, professional monitoring or Ring. Review account permissions, settings and connectivity together.",
           image: familyPhoto,
-          action: { label: "Review family safety features", href: "/use-cases/family-safety-app" },
+          action: {
+            label: "Review family safety features",
+            href: "/use-cases/family-safety-app",
+          },
         },
       ],
       action: trialAction,
@@ -111,26 +129,27 @@ const page: CampaignPageData = {
     {
       id: "household-blind-spots",
       kicker: "Beyond the camera view",
-      title: "Make a plan for time on your own.",
-      note: "Agree together what to share. These situations are illustrative, not customer stories. Review is incident-based, not continuous surveillance.",
-      layout: "stories",
-      interaction: "stories",
+      title: "Three gaps in a camera-only plan.",
+      text: "Wanting backup should leave room for your own space. Agree together what to share.",
+      note: "Illustrative situations, not customer stories. Review is incident-based, not continuous surveillance.",
+      layout: "split",
       tone: "light",
+      image: familyPhoto,
       cards: [
         {
           title: "A change in a supported reading",
-          text: "You notice a change in the wellness information from your supported wearable. Follow your care plan and seek medical advice when needed. MySentry provides supplemental context, not a medical assessment.",
+          text: "You notice a change in your wearable's wellness information. A camera view cannot assess your health. Follow your care plan and seek medical advice when needed.",
           image: wellbeingPhoto,
         },
         {
           title: "You need help away from the doorbell",
-          text: "You are home alone and need to ask for help outside the camera view. A configured Panic control can start the supported alert workflow; it does not create footage where no camera exists.",
+          text: "You are home alone and need help in a room outside camera coverage. The doorbell cannot show what happened there.",
           problemId: "03-03",
           image: familyPhoto,
         },
         {
           title: "A fall while out walking",
-          text: "You lose your footing away from home. On a supported setup, a qualifying fall event may begin a Safety Check. Keep a direct way to call emergency services because detection and delivery are not guaranteed.",
+          text: "You lose your footing on a walk, beyond your home cameras. Reaching your phone may be difficult.",
           problemId: "03-02",
           image: walkingPhoto,
         },
@@ -164,28 +183,24 @@ const page: CampaignPageData = {
     {
       id: "ring-linking",
       kicker: "Before the next walk",
-      title: "Set it up together in four steps.",
+      title: "Get MySentry ready in three steps.",
       text: "Choose the features you want and the people you trust before you need an alert.",
-      note: "Website explanation, not an app screen. Ring linking is optional and requires a compatible setup, permission and authorized responders.",
+      note: "Website explanation, not an app screen. Ring linking is optional and requires a compatible setup, permission and authorized responders. Keep a direct way to call emergency services when safe and able.",
       layout: "steps",
       demo: "setup",
       tone: "light",
       cards: [
         {
-          title: "Check your setup",
-          text: "Review supported phone and wearable features, regional availability and connectivity.",
+          title: "Get the app",
+          text: "Download MySentry. Review supported phone and wearable features, regional availability and connectivity before starting your trial.",
         },
         {
           title: "Choose your permissions",
           text: "Enable the permissions for the wellness, Panic, detection and location features you choose.",
         },
         {
-          title: "Agree who follows up",
-          text: "Choose trusted contacts and discuss what each person should do after a Safety Check or alert.",
-        },
-        {
-          title: "Keep a direct emergency option",
-          text: "Know how to contact local emergency services. MySentry is supplemental, not a replacement for emergency services or medical advice.",
+          title: "Add your people and agree a plan",
+          text: "Choose trusted contacts and agree who follows up. Use a configured Panic control when needed. Supported alerts may continue after a Safety Check; delivery and response are not guaranteed.",
         },
       ],
       action: trialAction,
@@ -232,20 +247,24 @@ const page: CampaignPageData = {
       faqs: [
         {
           question: "What does health and wellness awareness mean?",
-          answer: "MySentry uses supported critical health readings for informational wellness context on compatible setups. A concern may continue a configured alert workflow when confirmation conditions are met. Readings and availability depend on the device, settings and permissions. This is not diagnosis, medical advice or a guarantee that a health concern will be detected.",
+          answer:
+            "MySentry uses supported critical health readings for informational wellness context on compatible setups. A concern may continue a configured alert workflow when confirmation conditions are met. Readings and availability depend on the device, settings and permissions. This is not diagnosis, medical advice or a guarantee that a health concern will be detected.",
         },
         ...basePage.sections[5].faqs!.slice(0, 3),
         {
           question: "What setup does my household need?",
-          answer: "Check supported devices, regional availability, permissions, connectivity and settings before use. Agree trusted-contact roles and keep a direct emergency option. MySentry is supplemental; Ikarya Watch is Coming Soon.",
+          answer:
+            "Check supported devices, regional availability, permissions, connectivity and settings before use. Agree trusted-contact roles and keep a direct emergency option. MySentry is supplemental; Ikarya Watch is Coming Soon.",
         },
         {
           question: "How much are the MySentry app plans?",
-          answer: "Individual is $15/month or $144/year. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
+          answer:
+            "Individual is $15/month or $144/year. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
         },
         {
           question: "Is the Ring offer the same as a MySentry app plan?",
-          answer: "No. Ring's $4.99/month per device offer is separate from the Individual and Family app plans. Review its current terms in the Ring listing. Ring and MySentry subscriptions are independent; cancelling one does not cancel the other.",
+          answer:
+            "No. Ring's $4.99/month per device offer is separate from the Individual and Family app plans. Review its current terms in the Ring listing. Ring and MySentry subscriptions are independent; cancelling one does not cancel the other.",
         },
       ],
       action: trialAction,
@@ -253,6 +272,47 @@ const page: CampaignPageData = {
     },
   ],
 };
+
+// Keep the existing campaign shell, motion and feature selector. Household
+// problems come before the feature answer, followed by an existing explainer.
+const orderedSections = [
+  "beyond-the-doorbell",
+  "household-blind-spots",
+  "ring-explainer",
+  "what-mysentry-adds",
+  "useful-context",
+  "ring-linking",
+  "ring-app-plans",
+  "ring-faq-and-action",
+];
+
+// Source: the existing HomepageExperience.tsx explainer and thumbnail.
+// Public title/channel checked, but playback is not claimed as verified.
+page.sections.push({
+  id: "ring-explainer",
+  kicker: "MySentry explainer",
+  title: "See how the pieces fit together.",
+  text: "A general MySentry overview of supported health readings, personal safety alerts and the people who can follow up. It is not a Ring setup tutorial or a customer testimonial.",
+  note: "Opens YouTube only when you choose to play. 24/7 professional monitoring is included in all paid plans. Features depend on supported devices, region, settings, permissions and connectivity. Detection, delivery and response are not guaranteed.",
+  layout: "split",
+  tone: "soft",
+  image: {
+    src: "https://i.ytimg.com/vi/7eT5sQQgsm8/hqdefault.jpg",
+    alt: "Thumbnail for the existing MySentry personal safety and health explainer on YouTube",
+    kind: "photo",
+    width: 480,
+    height: 360,
+    caption:
+      "MySentry explainer. Published by MySentry | Personal Safety & Health on YouTube.",
+  },
+  action: {
+    label: "Play MySentry explainer on YouTube",
+    href: "https://www.youtube.com/watch?v=7eT5sQQgsm8",
+  },
+});
+page.sections.sort(
+  (a, b) => orderedSections.indexOf(a.id) - orderedSections.indexOf(b.id)
+);
 
 export default function RingIntegration() {
   return <CampaignPage page={page} />;

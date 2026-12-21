@@ -506,3 +506,45 @@
     .hiw-v14 #setup .final-actions .micro { font-size: 13px !important; }
   }
 }
+
+/* December 20: the added story and media never depend on a carousel or hover. */
+@media (max-width: 760px) {
+  .hiw-v14 #overview { padding-top: 28px; padding-bottom: 32px; }
+  .hiw-v14 .hiw-story-intro { margin-bottom: 28px; }
+  .hiw-v14 .hiw-story-opening { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .hiw-v14 .hiw-story-opening .hiw-story-lead { margin: 14px 0 10px; }
+  .hiw-v14 .hiw-story-opening p { margin-bottom: 0; }
+  .hiw-v14 .hiw-life-photo { border-radius: 18px 44px 18px 18px; max-width: 480px; width: 100%; justify-self: center; }
+  .hiw-v14 .hiw-life-photo figcaption { bottom: 8px; left: 10px; padding: 4px 8px; }
+  .hiw-v14 .hiw-problem-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 18px; }
+  .hiw-v14 .hiw-problem-card { grid-template-columns: 84px minmax(0, 1fr); border-radius: 16px; }
+  .hiw-v14 .hiw-problem-card > img { width: 84px; height: 100%; min-height: 132px; }
+  .hiw-v14 .hiw-problem-card > div { padding: 14px; }
+  .hiw-v14 .hiw-problem-card h3 { margin: 5px 0 7px; }
+  .hiw-v14 #overview .hero-layout { padding-top: 26px; gap: 20px; }
+  .hiw-v14 #overview .hero-text .micro { text-align: left; }
+  .hiw-v14 #overview .hiw-nearby-limit { margin-top: 6px; }
+  .hiw-v14 #overview .service-visual { justify-self: center; padding: 14px; }
+  .hiw-v14 #overview .flow-devices .hero-phone { max-height: 230px; }
+  .hiw-v14 #overview .hiw-contact-faces img { width: 31px; height: 31px; }
+  .hiw-v14 .hiw-explainer { grid-template-columns: minmax(0, 1fr); padding: 16px; gap: 19px; border-radius: 20px; margin-top: 26px; }
+  .hiw-v14 .hiw-video-link { width: 100%; border-radius: 13px; }
+  .hiw-v14 .hiw-video-play { width: 54px; height: 54px; font-size: 21px; margin-bottom: 18px; }
+  .hiw-v14 .hiw-video-action { padding: 10px 13px; }
+  .hiw-v14 .hiw-explainer h2 br { display: none; }
+  .hiw-v14 .hiw-explainer h2 em::before { content: ' '; }
+  .hiw-v14 .hiw-explainer p { max-width: none; margin-bottom: 0; }
+  .hiw-v14 .hiw-explainer .micro { margin-top: 10px; }
+  .hiw-v14 #setup .setup-step { padding-right: 56px; }
+  .hiw-v14 #setup .hiw-step-icon { top: 15px; right: 12px; width: 29px; height: 29px; }
+  .hiw-v14 #setup .setup-step p { max-width: none; }
+  @layer base {
+    .hiw-v14 #overview .hiw-story-opening h1 { font-size: clamp(30px, 8.6vw, 40px) !important; line-height: 1.1 !important; }
+    .hiw-v14 .hiw-problem-card h3 { font-size: 20px !important; line-height: 1.15 !important; }
+    .hiw-v14 .hiw-problem-card p { font-size: 14px !important; line-height: 1.45 !important; }
+    .hiw-v14 #overview .hero-text h2,
+    .hiw-v14 .hiw-explainer h2 { font-size: clamp(28px, 8vw, 32px) !important; line-height: 1.14 !important; }
+    .hiw-v14 #overview .hiw-nearby-limit { font-size: 13px !important; line-height: 1.5 !important; }
+    .hiw-v14 p.hiw-visual-label { font-size: 12px !important; line-height: 1.4 !important; }
+  }
+}

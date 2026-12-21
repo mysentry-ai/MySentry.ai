@@ -135,3 +135,87 @@
 }
 
 @layer base { .nurses-v15 .v15-sample-note { font-size:14px !important; line-height:1.5 !important; color:#004f7b; max-width:760px; margin:12px 0 0; } }
+
+/* December visual refresh: supplied nurse videos and a visible health-first story. */
+@layer base {
+  .nurses-v15 .hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:36px; }
+  .nurses-v15 .hero-copy .lead { max-width:43ch!important; }
+  .nurses-v15 .hero .hero-visual { display:block; min-height:0!important; padding:0 0 52px; isolation:isolate; }
+  .nurses-v15 .nurse-video-poster { position:relative; display:block; width:100%; aspect-ratio:1.32; overflow:hidden; border-radius:24px; background:#102c38; color:#fff; text-decoration:none; box-shadow:0 18px 42px #004f7b1c; }
+  .nurses-v15 .nurse-video-poster > img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; object-position:45% center; }
+  .nurses-v15 .nurse-video-poster .hero-photo { width:100%; height:100%; transform:none; border-radius:0; box-shadow:none; z-index:0; }
+  .nurses-v15 .nurse-video-poster::after { content:''; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,#082737f0); pointer-events:none; }
+  .nurses-v15 .nurse-video-play { position:absolute; z-index:2; top:37%; left:50%; transform:translate(-50%,-50%); width:66px; height:66px; display:grid; place-items:center; padding-left:4px; border:2px solid #fff; border-radius:50%; background:#fffef9; color:#004f7b; font-size:25px!important; box-shadow:0 4px 25px #102c3845; transition:background .2s; }
+  .nurses-v15 .nurse-video-poster:hover .nurse-video-play { background:#a1efba; }
+  .nurses-v15 .nurse-video-poster:focus-visible { outline:4px solid #26985a; outline-offset:5px; }
+  .nurses-v15 .nurse-video-caption { position:absolute; z-index:2; left:24px; right:24px; bottom:24px; display:grid; gap:8px; color:#fff; }
+  .nurses-v15 .nurse-video-caption small { font-size:10px!important; font-weight:750!important; letter-spacing:.1em; color:#c9f4d7; }
+  .nurses-v15 .nurse-video-caption strong { max-width:16ch; font-size:clamp(25px,2.5vw,38px)!important; font-weight:750!important; letter-spacing:-.035em; line-height:1.06!important; }
+  .nurses-v15 .nurse-video-caption > span { font-size:14px!important; font-weight:700!important; }
+  .nurses-v15 .hero .hero-phone { right:-12px; bottom:0; height:210px; max-width:36%; pointer-events:none; animation:none; z-index:3; }
+  .nurses-v15 .nurse-video-note { font-size:12px!important; line-height:1.45!important; max-width:57ch; margin-top:8px; }
+  .nurses-v15 #your-day { background:#fff; }
+  .nurses-v15 #your-day .speed-wall { padding:0 0 12px; gap:14px; }
+  .nurses-v15 #your-day .scene-card { transform:none!important; box-shadow:none; }
+  .nurses-v15 #your-day .scene-card img { height:210px; }
+  .nurses-v15 #your-day .scene-copy { display:flex; gap:10px; padding:18px; }
+  .nurses-v15 #your-day .scene-copy h3 { min-height:0; font-size:23px!important; }
+  .nurses-v15 #your-day .scene-copy .overline { min-height:0; }
+  .nurses-v15 #your-day .scene-copy p { font-size:15px!important; line-height:1.45!important; }
+  .nurses-v15 #features { background:#f1f7f4; }
+  .nurses-v15 .nurse-how { background:#fff; }
+  .nurses-v15 .nurse-how-grid { margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; list-style:none; }
+  .nurses-v15 .nurse-how-card { min-width:0; border:1px solid var(--line); border-radius:22px; overflow:hidden; background:white; }
+  .nurses-v15 .nurse-step-art { position:relative; display:grid; place-items:center; height:245px; padding:24px 35px; background:linear-gradient(140deg,#edf7f0,#e8f0f7); }
+  .nurses-v15 .nurse-step-art img { width:auto; height:auto; max-width:88%; max-height:205px; object-fit:contain; filter:drop-shadow(0 8px 10px #004f7b18); }
+  .nurses-v15 .nurse-step-number { position:absolute; left:16px; top:16px; display:grid; place-items:center; width:40px; height:40px; border-radius:50%; background:#004f7b; color:white; font-size:22px!important; font-weight:750!important; }
+  .nurses-v15 .nurse-step-copy { padding:22px; }
+  .nurses-v15 .nurse-step-copy h3 { font-size:25px!important; margin-bottom:10px; }
+  .nurses-v15 .nurse-step-copy p { font-size:16px!important; line-height:1.45!important; }
+  .nurses-v15 .nurse-end { background:#eaf5ee; }
+  .nurses-v15 .nurse-end-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:40px; }
+  .nurses-v15 .nurse-end-grid > img { width:100%; height:330px; object-fit:cover; object-position:44% center; border-radius:24px; }
+  .nurses-v15 .nurse-end h2 { font-size:clamp(30px,3.5vw,50px)!important; text-wrap:balance; }
+  .nurses-v15 .nurse-end p:not(.small-note) { margin:16px 0 22px; max-width:35ch; font-size:19px!important; }
+  .nurses-v15 .nurse-more-video { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:30px; border-top:1px solid var(--line); margin-top:28px; padding-top:28px; }
+  .nurses-v15 .nurse-secondary-video { aspect-ratio:16/10; }
+  .nurses-v15 .nurse-secondary-video .nurse-video-caption strong { font-size:27px!important; max-width:23ch; }
+  .nurses-v15 .nurse-more-video h3 { font-size:30px!important; }
+  .nurses-v15 .nurse-more-video p { font-size:14px!important; margin:12px 0; }
+  .nurses-v15 .nurse-more-video .link { font-size:14px!important; }
+  .nurses-v15 .redeem > img { image-rendering:auto; object-fit:cover; padding:0; }
+  .nurses-v15 .section, .nurses-v15 .nurse-end { scroll-margin-top:105px; }
+  @media(max-width:1050px) and (min-width:761px) {
+    .nurses-v15 .hero-grid { gap:24px; }
+    .nurses-v15 .hero .hero-phone { height:165px; right:0; }
+    .nurses-v15 .nurse-video-caption { left:18px; right:18px; bottom:20px; }
+    .nurses-v15 .nurse-how-grid { gap:12px; }
+    .nurses-v15 .nurse-step-copy { padding:18px; }
+    .nurses-v15 .nurse-step-copy h3 { font-size:23px!important; }
+  }
+  @media(max-width:760px) {
+    .nurses-v15 .hero-grid, .nurses-v15 .nurse-end-grid, .nurses-v15 .nurse-more-video { grid-template-columns:minmax(0,1fr); gap:22px; }
+    .nurses-v15 .hero .hero-visual { min-height:0!important; padding-bottom:36px; }
+    .nurses-v15 .nurse-video-poster { aspect-ratio:1.35; border-radius:18px; }
+    .nurses-v15 .nurse-video-caption { left:18px; right:18px; bottom:18px; gap:7px; }
+    .nurses-v15 .nurse-video-caption strong { font-size:29px!important; }
+    .nurses-v15 .nurse-video-caption small { font-size:9px!important; }
+    .nurses-v15 .nurse-video-play { width:56px; height:56px; font-size:21px!important; top:35%; }
+    .nurses-v15 .hero .hero-phone { height:155px; right:0; max-width:35%; }
+    .nurses-v15 .nurse-video-note { font-size:11px!important; margin-top:5px; }
+    .nurses-v15 #your-day .scene-card img { height:190px; }
+    .nurses-v15 #your-day .scene-copy { padding:16px; }
+    .nurses-v15 .nurse-how-grid { grid-template-columns:minmax(0,1fr); gap:16px; }
+    .nurses-v15 .nurse-step-art { height:225px; }
+    .nurses-v15 .nurse-step-art img { max-height:190px; }
+    .nurses-v15 .nurse-step-copy { padding:20px; }
+    .nurses-v15 .nurse-step-copy h3 { font-size:25px!important; }
+    .nurses-v15 .nurse-end-grid > img { height:auto; aspect-ratio:720/358; border-radius:18px; }
+    .nurses-v15 .nurse-end p:not(.small-note) { font-size:17px!important; }
+    .nurses-v15 .nurse-end .btn { width:100%; }
+    .nurses-v15 .nurse-secondary-video { aspect-ratio:1.35; }
+    .nurses-v15 .nurse-secondary-video .nurse-video-caption strong { font-size:24px!important; }
+    .nurses-v15 .nurse-more-video h3 { font-size:26px!important; }
+    .nurses-v15 .nurse-more-video { margin-top:22px; padding-top:22px; }
+  }
+}

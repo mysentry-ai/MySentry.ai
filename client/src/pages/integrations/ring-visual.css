@@ -1,0 +1,184 @@
+/* Ring-only refinements. Keep the shared campaign shell and motion intact. */
+.campaign-ring-households .campaign-hero {
+  background:
+    radial-gradient(ellipse at 85% 25%, #dff5e8 0, transparent 48%), #fff;
+}
+
+.campaign-ring-households .campaign-hero-visual.composition {
+  padding: 12px 95px 95px 0;
+}
+
+.campaign-ring-households
+  .campaign-hero-visual.composition
+  > .campaign-visual.photo
+  img {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 28px;
+}
+
+.campaign-ring-households .campaign-hero-mockup {
+  width: 48%;
+  right: -4px;
+  bottom: -30px;
+}
+
+.campaign-ring-households .campaign-hero-mockup .campaign-visual img {
+  max-height: 430px;
+}
+
+.campaign-ring-households .campaign-hero-mockup figcaption {
+  max-width: 245px;
+  margin: 8px auto 0;
+  padding: 9px 12px;
+  background: #fff;
+  border: 1px solid #cbded6;
+  border-radius: 12px;
+  color: #004f7b;
+  font-size: 12px;
+  text-align: center;
+}
+
+.campaign-ring-households #household-blind-spots .campaign-compact-cards {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.campaign-ring-households #household-blind-spots .campaign-card {
+  padding: 18px 20px;
+  margin: 0;
+  border: 1px solid #d4e6df;
+  border-radius: 18px;
+  background: #f6faf8;
+}
+
+.campaign-ring-households #household-blind-spots .campaign-card h3 {
+  font-size: 20px;
+}
+
+.campaign-ring-households #household-blind-spots .campaign-number,
+.campaign-ring-households #ring-linking .campaign-number {
+  display: grid;
+  place-items: center;
+  align-self: start;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  background: #004f7b;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.campaign-ring-households #household-blind-spots .campaign-visual.photo img {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}
+
+.campaign-ring-households #ring-explainer .campaign-visual {
+  padding: 14px;
+  border: 1px solid #d4e6df;
+  border-radius: 26px;
+  background: #fff;
+  box-shadow: 0 20px 60px #004f7b0d;
+}
+
+.campaign-ring-households #ring-explainer .campaign-visual.photo img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.campaign-ring-households #ring-explainer .campaign-visual figcaption {
+  padding-inline: 6px;
+}
+
+.campaign-ring-households #ring-linking .campaign-card-copy {
+  grid-template-columns: 28px 1fr;
+  column-gap: 16px;
+}
+
+.campaign-ring-households #ring-linking .campaign-card {
+  padding-top: 22px;
+  margin-top: 22px;
+}
+
+.campaign-ring-households #ring-linking .campaign-compact-cards {
+  counter-reset: ring-setup;
+}
+
+.campaign-ring-households #ring-linking .campaign-number {
+  font-size: 0;
+}
+
+.campaign-ring-households #ring-linking .campaign-number::after {
+  counter-increment: ring-setup;
+  content: counter(ring-setup);
+  font-size: 13px;
+}
+
+.campaign-ring-households #ring-app-plans .campaign-card {
+  padding: 18px;
+  border: 1px solid #d4e6df;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.campaign-ring-households #ring-app-plans .campaign-card:last-child {
+  background: #e8f4ee;
+}
+
+@media (min-width: 901px) {
+  .campaign-ring-households .campaign-hero-visual.composition {
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .campaign-ring-households .campaign-hero-visual.composition {
+    margin-top: 16px;
+    padding: 12px 70px 95px 0;
+  }
+
+  .campaign-ring-households .campaign-hero-mockup {
+    bottom: -16px;
+  }
+}
+
+@media (max-width: 740px) {
+  .campaign-ring-households .campaign-hero-visual.composition {
+    padding: 0 48px 90px 0;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+  }
+
+  .campaign-ring-households .campaign-hero-mockup {
+    width: 50%;
+    right: 0;
+    bottom: -18px;
+  }
+
+  .campaign-ring-households .campaign-hero-mockup .campaign-visual img {
+    max-height: 330px;
+  }
+
+  .campaign-ring-households .campaign-hero-mockup figcaption {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .campaign-ring-households #household-blind-spots .campaign-card {
+    padding: 17px 15px;
+  }
+
+  .campaign-ring-households #ring-explainer .campaign-visual {
+    padding: 10px;
+    border-radius: 21px;
+  }
+}
