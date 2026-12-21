@@ -18,8 +18,8 @@ const sharedAfterAlert = [
 ];
 
 const peopleLivingAlone: PageConfig = {
-  seoTitle: "Personal Safety App for People Living Alone | MySentry",
-  seoDescription: "Plan check-ins, trusted contacts, and supported safety features with a supplemental personal safety app for independent routines.",
+  seoTitle: "Personal Safety Service for People Living Alone | MySentry",
+  seoDescription: "Plan check-ins, trusted contacts, and supported safety features with a supplemental personal safety service for independent routines.",
   canonical: "https://mysentry.ai/safety-for/people-living-alone",
   label: "Safety for Independent Living",
   h1: "Living Alone Should Still Feel Connected",
@@ -35,7 +35,7 @@ const peopleLivingAlone: PageConfig = {
   ],
   primaryCta: { text: "Review Individual Plans", href: "/pricing#pricing-plans" },
   secondaryCta: { text: "See How MySentry Works", href: "/how-it-works" },
-  directAnswer: "A personal safety app for someone living alone supplements an agreed routine with a user-activated Panic Alarm, scheduled Safety Checks, trusted contacts, and supported device-detected events. MySentry depends on the active plan, supported device, settings, permissions, app state, connectivity, region, and service availability. It does not provide continuous supervision or guarantee an emergency outcome.",
+  directAnswer: "A personal safety service for someone living alone supplements an agreed routine with a user-activated Panic Alarm, scheduled Safety Checks, trusted contacts, supported device-detected events, and 24/7 professional monitoring included with all paid plans. MySentry depends on the active plan, supported device, settings, permissions, app state, connectivity, region, and service availability. It does not provide continuous supervision or guarantee an emergency outcome.",
   howItWorks: [
     "Install MySentry on a supported phone and confirm current plan and regional eligibility.",
     "Choose trusted contacts and supported permissions based on the context you want available during a supported alert.",
@@ -59,8 +59,8 @@ const peopleLivingAlone: PageConfig = {
     { claim: "A backup matters", detail: "An alternative process is important when a device, battery, app, network, or third party is unavailable." },
   ],
   relatedLinks: [
-    { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
-    { text: "Personal Safety for Renters", href: "/use-cases/personal-safety-app-for-renters" },
+    { text: "Safety Check-In Service", href: "/features/safety-check-in-app" },
+    { text: "Personal Safety Service for Renters", href: "/use-cases/personal-safety-app-for-renters" },
     { text: "Solo Traveler Safety", href: "/safety-for/solo-travelers" },
     { text: "Compare Plans", href: "/pricing" },
   ],
@@ -84,7 +84,7 @@ const agingInPlace: PageConfig = {
   ],
   primaryCta: { text: "Review the Senior Decision Guide", href: "/use-cases/medical-alert-app-for-seniors" },
   secondaryCta: { text: "Explore Senior Safety", href: "/seniors" },
-  directAnswer: "An aging-in-place safety checklist is a consent-based review of the home, routines, contacts, professional guidance, transportation, technology, privacy, and emergency steps that support an older adult's goals. MySentry may supplement that plan with supported alerts, Safety Checks, trusted contacts, supported fall checks, and professional monitoring. It does not replace clinical care, home modifications, supervision, emergency services, or local support.",
+  directAnswer: "An aging-in-place safety checklist is a consent-based review of the home, routines, contacts, professional guidance, transportation, technology, privacy, and emergency steps that support an older adult's goals. MySentry is a family safety and health monitoring service that may supplement that plan with supported alerts, Safety Checks, trusted contacts, supported fall checks, and 24/7 professional monitoring included with all paid plans. It does not replace clinical care, home modifications, supervision, emergency services, or local support.",
   howItWorks: [
     "Discuss goals, routines, concerns, privacy expectations, and preferred support with the older adult.",
     "Review regularly used areas for lighting, trip hazards, access, communication, and tasks that may need a repair, adaptation, or professional assessment.",
@@ -108,7 +108,7 @@ const agingInPlace: PageConfig = {
     { claim: "Practice the workflow", detail: "A realistic plan includes device use, charging, permissions, connection, contacts, and a backup." },
   ],
   relatedLinks: [
-    { text: "Senior Safety App Guide", href: "/use-cases/medical-alert-app-for-seniors" },
+    { text: "Senior Safety Service Guide", href: "/use-cases/medical-alert-app-for-seniors" },
     { text: "Senior Safety Planning", href: "/guides/senior-safety-planning" },
     { text: "Wearable Fall Detection Limits", href: "/guides/wearable-fall-detection-limitations" },
     { text: "Compare Plans", href: "/pricing" },
@@ -133,7 +133,7 @@ const familyPrivacy: PageConfig = {
   ],
   primaryCta: { text: "Review Family Plans", href: "/pricing#pricing-plans" },
   secondaryCta: { text: "Explore Family Safety", href: "/families" },
-  directAnswer: "A family safety routine starts with an agreed situation, check in, trusted contact, supported alert workflow, and clear privacy boundary. MySentry provides configured tools for those moments, subject to the plan, device, settings, permissions, app state, connectivity, region, and service availability.",
+  directAnswer: "A family safety routine starts with an agreed situation, check in, trusted contact, supported alert workflow, and clear privacy boundary. MySentry is a family safety and health monitoring service with configured tools for those moments and 24/7 professional monitoring included with all paid plans, subject to the plan, device, settings, permissions, app state, connectivity, region, and service availability.",
   howItWorks: ["Discuss the purpose with each family member who is able to participate.", "Choose a supported Safety Check, Panic Alarm, contact, or alert workflow for the situation.", "Enable only the permissions and sharing appropriate for the agreed purpose.", "Document what a missed response means and when someone should call directly."],
   afterAlert: sharedAfterAlert,
   bestFor: ["Families who want agreed check-ins for specific moments", "Parents and older teens discussing independence and privacy", "Adults coordinating consent-based support with relatives"],
@@ -152,7 +152,7 @@ const familyPrivacy: PageConfig = {
     { claim: "Agreements may change", detail: "A useful family routine is reviewed as needs, independence, roles, and technology change." },
   ],
   relatedLinks: [
-    { text: "Family Safety App", href: "/use-cases/family-safety-app" },
+    { text: "Family Safety Service", href: "/use-cases/family-safety-app" },
     { text: "Family Connectivity", href: "/features/family-connectivity" },
     { text: "Teen Driver Safety", href: "/use-cases/teen-driver-safety" },
     { text: "Compare Plans", href: "/pricing" },
@@ -199,12 +199,12 @@ const nightShiftNurse: PageConfig = {
     { text: "Night Shift Nurses", href: "/nurses/night-shift" },
     { text: "ER and Trauma Nurses", href: "/nurses/er-trauma" },
     { text: "Travel Nurses", href: "/nurses/travel-nurses" },
-    { text: "Panic Alarm App", href: "/features/panic-button-app" },
+    { text: "Panic Alarm Service", href: "/features/panic-button-app" },
   ],
 };
 
 const renters: PageConfig = {
-  seoTitle: "Personal Safety App for Renters and Apartment Living | MySentry",
+  seoTitle: "Personal Safety Service for Renters and Apartment Living | MySentry",
   seoDescription: "Add a portable personal-safety routine for apartment living, shared spaces, transit, and time alone without replacing home security.",
   canonical: "https://mysentry.ai/use-cases/personal-safety-app-for-renters",
   label: "Personal Safety for Renters",
@@ -221,7 +221,7 @@ const renters: PageConfig = {
   ],
   primaryCta: { text: "Review Individual Plans", href: "/pricing#pricing-plans" },
   secondaryCta: { text: "Explore the Ring Integration", href: "/integrations/ring" },
-  directAnswer: "A personal safety app travels with a renter beyond the apartment and adds supported alerts, scheduled check-ins, trusted contacts, and permitted context to the property's existing safety measures. MySentry does not replace locks, lighting, cameras, alarms, building security, landlord responsibilities, emergency services, or situational judgment.",
+  directAnswer: "A personal safety service travels with a renter beyond the apartment and adds supported alerts, scheduled check-ins, trusted contacts, permitted context, and 24/7 professional monitoring included with all paid plans to the property's existing safety measures. MySentry does not replace locks, lighting, cameras, alarms, building security, landlord responsibilities, emergency services, or situational judgment.",
   howItWorks: ["Review the apartment, common areas, access, parking, transit, and neighborhood routines separately.", "Use property and home-security measures appropriate to the residence.", "Configure supported contacts, permissions, Safety Checks, and Panic Alarm access.", "Keep a backup for a lost phone, low battery, unavailable app, or disconnected network."],
   afterAlert: sharedAfterAlert,
   bestFor: ["Renters who want a portable personal-safety routine", "People moving through shared entrances, parking, transit, and neighborhoods", "Ring users comparing home and personal safety layers"],
@@ -242,7 +242,7 @@ const renters: PageConfig = {
   relatedLinks: [
     { text: "Ring Integration", href: "/integrations/ring" },
     { text: "People Living Alone", href: "/safety-for/people-living-alone" },
-    { text: "Panic Alarm App", href: "/features/panic-button-app" },
+    { text: "Panic Alarm Service", href: "/features/panic-button-app" },
     { text: "Compare Plans", href: "/pricing" },
   ],
 };
@@ -284,7 +284,7 @@ const wearableLimits: PageConfig = {
     { claim: "MySentry is non-medical", detail: "The service does not diagnose, predict, treat, or prevent a condition." },
   ],
   relatedLinks: [
-    { text: "Fall Detection App", href: "/features/fall-detection-app" },
+    { text: "Fall Detection Service", href: "/features/fall-detection-app" },
     { text: "Apple Watch", href: "/integrations/apple-watch" },
     { text: "Samsung Galaxy Watch", href: "/integrations/samsung-galaxy-watch" },
     { text: "Oura Ring Coming Soon", href: "/integrations/oura-ring" },
@@ -292,8 +292,8 @@ const wearableLimits: PageConfig = {
 };
 
 const utilityWorkers: PageConfig = {
-  seoTitle: "Personal Safety App for Utility and Field Workers | MySentry",
-  seoDescription: "Explore a supplemental personal-safety layer for changing worksites and field travel within employer training, supervision, and emergency procedures.",
+  seoTitle: "Personal Safety Service for Utility and Field Workers | MySentry",
+  seoDescription: "Explore a supplemental personal-safety service for changing worksites and field travel within employer training, supervision, and emergency procedures.",
   canonical: "https://mysentry.ai/solutions/utility-workers",
   label: "Utility and Field Worker Safety",
   h1: "Support the Worker Between Dispatch, Worksite, and Return",
@@ -309,7 +309,7 @@ const utilityWorkers: PageConfig = {
   ],
   primaryCta: { text: "Discuss Employer Fit", href: "/contact" },
   secondaryCta: { text: "Review Lone Worker Safety", href: "/use-cases/lone-worker-safety-app" },
-  directAnswer: "For utility and field-worker programs, MySentry adds a supplemental workflow for user-activated alerts, scheduled Safety Checks, configured contacts, and professional review where available. The workflow must fit the employer's hazard assessment, training, supervision, communication, security, reporting, and emergency procedures. MySentry does not guarantee legal compliance, universal coverage, detection, delivery, response, or outcome.",
+  directAnswer: "For utility and field-worker programs, MySentry is a supplemental safety service with user-activated alerts, scheduled Safety Checks, configured contacts, and 24/7 professional monitoring included with all paid plans. The workflow must fit the employer's hazard assessment, training, supervision, communication, security, reporting, and emergency procedures. MySentry does not guarantee legal compliance, universal coverage, detection, delivery, response, or outcome.",
   howItWorks: ["The employer assesses hazards by role, task, location, travel, schedule, and communication coverage.", "The team defines check-ins, internal contacts, direct emergency steps, and a disconnected backup.", "Workers who meet the service requirements configure the supported device, app, permissions, contacts, and plan.", "The employer reviews incidents, worker feedback, device limits, and changing conditions."],
   afterAlert: ["Workers follow employer and site procedures, including direct calls when appropriate.", ...sharedAfterAlert.slice(1)],
   bestFor: ["Utility and field teams evaluating a supplemental layer", "Programs with defined contacts, escalation, and disconnected backups", "Employers prepared to verify eligibility and responsibilities"],
@@ -333,7 +333,7 @@ const utilityWorkers: PageConfig = {
     { claim: "No compliance guarantee", detail: "An app cannot guarantee that every legal, regulatory, contractual, or site requirement is met." },
   ],
   relatedLinks: [
-    { text: "Lone Worker Safety App", href: "/use-cases/lone-worker-safety-app" },
+    { text: "Lone Worker Safety Service", href: "/use-cases/lone-worker-safety-app" },
     { text: "Lone Worker Safety Guide", href: "/guides/lone-worker-safety" },
     { text: "Delivery Drivers", href: "/solutions/delivery-drivers" },
     { text: "Contact MySentry", href: "/contact" },

@@ -85,7 +85,7 @@ export default function AppleWatchIntegrationPage() {
       relatedLinks={[
         { text: "Apple Watch vs MySentry", href: "/compare/apple-watch-fall-detection-vs-mysentry" },
         { text: "24/7 Professional Monitoring", href: "/features/24-7-professional-monitoring" },
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
         { text: "Compare Plans", href: "/pricing#pricing-plans" },
       ]}
       heroImage="/images/happy-senior-watch-800w.jpg"

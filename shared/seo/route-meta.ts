@@ -128,22 +128,22 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description: "You protect everyone else. Put your own supported health readings and safety plan first, with trusted contacts and monitoring included in all paid plans. 7-day free trial.",
   },
   "/nurses/er-trauma": {
-    title: "ER and Trauma Nurse Safety App and Duress Planning",
+    title: "ER and Trauma Nurse Safety Service and Duress Planning",
     description:
       "Connect personal alerts and chosen contacts through MySentry alongside facility procedures. Review device setup, monitoring options and service requirements.",
   },
   "/nurses/home-health": {
-    title: "Home Health Nurse Safety App and Solo Visit Planning",
+    title: "Home Health Nurse Safety Service and Solo Visit Planning",
     description:
       "Explore user-activated alerts, Safety Checks, trusted contacts, setup needs, and limitations for home health nurses working in private homes.",
   },
   "/nurses/night-shift": {
-    title: "Night Shift Nurse Safety App and Check-In Planning",
+    title: "Night Shift Nurse Safety Service and Check-In Planning",
     description:
       "Prepare for late shifts, parking and commutes with MySentry Safety Checks, configured alerts and chosen contacts. Review setup and service requirements.",
   },
   "/nurses/travel-nurses": {
-    title: "Travel Nurse Safety App for New Assignments",
+    title: "Travel Nurse Safety Service for New Assignments",
     description:
       "Plan personal alerts and trusted contacts for new assignments, housing and commutes through MySentry. Review supported devices, setup and service requirements.",
   },
@@ -162,22 +162,22 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Review current MySentry personal safety and wellness features, including device, plan, permission, connectivity, privacy, and monitoring requirements.",
   },
   "/features/panic-button-app": {
-    title: "Panic Button App | One-Press Emergency Alarm with Live Video",
+    title: "Panic Alarm by Voice, Watch Tap or Phone",
     description:
       "See how a configured MySentry Panic Alarm connects permitted alert context, chosen contacts and activated monitoring on supported devices. Review setup needs.",
   },
   "/features/fall-detection-app": {
-    title: "Fall Detection App | Automatic Fall Alert with Emergency Response",
+    title: "Fall Detection | Supported Alerts and Monitoring",
     description:
       "Learn how MySentry works with supported smartwatch fall signals, user prompts, professional monitoring, and selected emergency contacts.",
   },
   "/features/crash-detection": {
-    title: "Crash Detection App | Automatic Car Accident Alert & Response",
+    title: "Crash Detection | Supported Alerts and Monitoring",
     description:
       "Learn how MySentry uses supported-device crash signals, a user response window, location context, and professional monitoring during a possible crash event.",
   },
   "/features/24-7-professional-monitoring": {
-    title: "24/7 Professional Monitoring | Live Video Emergency Response",
+    title: "24/7 Professional Monitoring & Emergency Response",
     description:
       "With monitoring active on a supported MySentry setup, agents may review alerts and attempt contact. Escalation follows verification and the response process.",
   },
@@ -192,30 +192,30 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "With supported devices and video access enabled, permitted phone video adds context to MySentry alerts. Review privacy, connection and monitoring requirements.",
   },
   "/features/health-monitoring": {
-    title: "Wearable Wellness Signals and Alerts",
+    title: "Critical Health Readings & Alerts",
     description:
       "Review supported wearable wellness signals, informational alert context, device compatibility, permissions, and non-medical limitations.",
   },
   "/features/meetsafe-check-ins": {
-    title: "MeetSafe Check-Ins | Automated Safety Check-In App",
+    title: "MeetSafe Check-Ins | Automated Safety Check-Ins",
     description:
       "Set a MeetSafe check-in before a solo activity. An unresolved check-in follows your configured MySentry alert plan with the contacts and permissions you choose.",
   },
   "/features/safety-check-in-app": {
-    title: "Safety Check-In App | Scheduled Check-Ins for Lone Workers",
+    title: "Safety Check-In Service | Scheduled Check-Ins for Lone Workers",
     description:
       "Set timed Safety Checks before working or traveling alone. An unresolved response follows your configured MySentry alert plan. Review setup and connection needs.",
   },
   // Semrush-flagged duplicate  -  needs unique entry
   "/features/health-monitoring-app-with-alerts": {
-    title: "Health Monitoring App with Alerts | Vitals Tracking & Safety",
+    title: "Critical Health Readings & Alerts | Wellness and Safety",
     description:
       "Explore supported smartwatch wellness metrics and personalized safety alerts, with platform, permission, connectivity, and non-medical limitations explained.",
   },
 
   // ─── Use Cases ────────────────────────────────────────────────────────────
   "/use-cases": {
-    title: "Who Uses MySentry | Safety App Use Cases",
+    title: "Who Uses MySentry | Safety Service Use Cases",
     description:
       "Explore MySentry use cases for individuals, families, older adults, and work teams, with current feature, device, privacy, and service limitations.",
   },
@@ -229,19 +229,19 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Health awareness, supported alerts and Family GPS for you plus up to 5 loved ones, 6 people total. Family $30/month or $288/year. 7-day free trial.",
   },
   "/use-cases/medical-alert-app-for-seniors": {
-    title: "Medical Alert App for Seniors and Family Caregivers",
+    title: "Senior Safety Service for Older Adults and Family Caregivers",
     description:
       "Compare individual and family MySentry service plans for supported-device alerts, agreed contacts and professional monitoring. Review setup and care boundaries.",
   },
   "/use-cases/lone-worker-safety-app": {
-    title: "Lone Worker Safety App | Panic Alarm & 24/7 Monitoring",
+    title: "Lone Worker Safety Service | Panic Alarm & 24/7 Monitoring",
     description:
       "Connect lone-worker Panic Alarm, Safety Checks, supported-device signals and professional monitoring through MySentry alongside workplace response procedures.",
   },
   "/use-cases/home-healthcare-worker-safety": {
-    title: "Home Healthcare Worker Safety App | Lone Worker Protection",
+    title: "Home Healthcare Worker Safety Service | Lone Worker Support",
     description:
-      "Keep home healthcare workers safe with MySentry. Our app offers a panic alarm, fall detection, and 24/7 monitoring. Protect your team and book a demo today.",
+      "Support home healthcare workers with MySentry's Panic Alarm, supported-device signals, and 24/7 professional monitoring included in all paid plans. Book a demo.",
   },
   "/use-cases/teen-driver-safety": {
     title: "Teen Driver Safety: Crash Detection for Parents",
@@ -249,7 +249,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Prepare a teen-driver alert plan with supported crash signals, response windows, chosen contacts and permitted location. Review monitoring and device requirements.",
   },
   "/use-cases/personal-safety-app-for-renters": {
-    title: "Personal Safety App for Renters and Apartment Living",
+    title: "Personal Safety Service for Renters and Apartment Living",
     description:
       "Add a portable personal-safety routine for apartment living, shared spaces, transit, and time alone without replacing home security.",
   },
@@ -261,37 +261,37 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Review MySentry supplemental safety workflows for home healthcare, construction, retail, hospitality, real estate, education, and security teams working alone or across changing settings.",
   },
   "/industries/home-healthcare": {
-    title: "Home Healthcare Safety App | Lone Worker Protection",
+    title: "Home Healthcare Safety Service | Lone Worker Support",
     description:
       "See how home healthcare teams prepare MySentry Panic Alarms and Safety Checks, permitted alert context, agreed contacts, and response steps for solo visits. Review permissions and connectivity before use.",
   },
   "/industries/construction": {
-    title: "Construction Safety App for Workers",
+    title: "Construction Safety Service for Workers",
     description:
-      "Keep construction workers safe with MySentry. Our app offers fall detection, panic alarms, and 24/7 monitoring for lone workers. Get help fast. Book a demo.",
+      "Support construction teams with MySentry Panic Alarm, supported-device signals and 24/7 professional monitoring included in all paid plans. Book a demo.",
   },
   "/industries/retail": {
-    title: "Retail Worker Safety App | Silent Panic Alarm & Monitoring",
+    title: "Retail Worker Safety Service | Silent Panic Alarm",
     description:
       "Review supplemental Panic Alarm, Safety Checks, monitoring, privacy, training, and response-planning considerations for retail teams.",
   },
   "/industries/hospitality": {
-    title: "Hospitality Worker Safety App | Panic Button & 24/7 Monitoring",
+    title: "Hospitality Worker Safety Service | Panic Alarm & Monitoring",
     description:
       "Review supplemental Panic Alarm, Safety Checks, monitoring, privacy, training, and response-planning considerations for hospitality teams.",
   },
   "/industries/real-estate": {
-    title: "Real Estate Agent Safety App | Panic Button & GPS Tracking",
+    title: "Real Estate Agent Safety Service | Panic Alarm & Location",
     description:
       "Review supplemental Panic Alarm, Safety Checks, trusted contacts, monitoring, privacy, and response-planning considerations for real estate teams.",
   },
   "/industries/education": {
-    title: "Education Safety App | Staff & Campus Worker Protection",
+    title: "Education Safety Service | Staff & Campus Worker Support",
     description:
       "Review supplemental Panic Alarm, Safety Checks, monitoring, privacy, accessibility, and response-planning considerations for education teams.",
   },
   "/industries/security-guarding": {
-    title: "Security Guard Safety App | Lone Worker Monitoring & Panic Alarm",
+    title: "Security Guard Safety Service | Lone Worker Monitoring & Panic Alarm",
     description:
       "Connect guard alerts, Safety Checks and supported-device signals with MySentry monitoring options alongside training, connectivity and response planning.",
   },
@@ -391,12 +391,12 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Protect your agents with MySentry's discreet panic alarm and safety check-in features. Designed for the unique risks of the real estate industry.",
   },
   "/solutions/delivery-drivers": {
-    title: "Delivery Driver Safety App for Teams",
+    title: "Delivery Driver Safety Service for Teams",
     description:
       "Connect delivery-driver alerts, supported crash signals and Safety Checks through MySentry. Review monitoring, permissions and connectivity before rollout.",
   },
   "/solutions/utility-workers": {
-    title: "Personal Safety App for Utility and Field Workers",
+    title: "Personal Safety Service for Utility and Field Workers",
     description:
       "Explore a supplemental personal-safety layer for changing worksites and field travel within employer training, supervision, and emergency procedures.",
   },
@@ -423,12 +423,12 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Help seniors live independently with fall detection, health monitoring, and 24/7 response. Keep loved ones safe at home. Review plan eligibility.",
   },
   "/safety-for/solo-travelers": {
-    title: "Solo Travel Safety App and Check-Ins",
+    title: "Solo Travel Safety Service and Check-Ins",
     description:
       "Prepare MySentry Panic Alarm, Safety Checks, trusted contacts, monitoring, and an offline backup plan before traveling alone.",
   },
   "/safety-for/people-living-alone": {
-    title: "Personal Safety App for People Living Alone",
+    title: "Personal Safety Service for People Living Alone",
     description:
       "Keep independent routines with an agreed safety plan. MySentry connects configured alerts, chosen contacts and monitoring options. Review setup requirements.",
   },
@@ -478,7 +478,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
 
   // ─── Additional public routes ─────────────────────────────────────────────
   "/personal-safety-app": {
-    title: "Personal Safety App With Monitoring",
+    title: "Personal Safety Service With Monitoring",
     description:
       "MySentry connects personal alerts, supported-device signals, chosen contacts and professional monitoring in one service. Review setup and response boundaries.",
   },
@@ -493,7 +493,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Explore supported-watch fall signals, panic alerts, selected wellness insights, emergency contacts, and professional monitoring options for older adults.",
   },
   "/who-we-protect/students": {
-    title: "Student Safety App | Check-Ins and Panic Alerts",
+    title: "Student Safety Service | Check-Ins and Panic Alerts",
     description:
       "Explore safety check-ins, panic alerts, consent-based location sharing, emergency contacts, and monitoring options for college and adult students.",
   },
@@ -503,12 +503,12 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Build a family alert plan with MySentry Panic Alarm, supported-device crash signals and consent-based location sharing. Keep age-appropriate privacy boundaries.",
   },
   "/who-we-protect/drivers": {
-    title: "Driver Safety App | Crash Signals and Alerts",
+    title: "Driver Safety Service | Crash Signals and Alerts",
     description:
       "Learn how supported-device crash signals, user response windows, location context, emergency contacts, and professional monitoring fit into MySentry's driver workflow.",
   },
   "/who-we-protect/employers": {
-    title: "Workforce Safety App for Employers | MySentry",
+    title: "Workforce Safety Service for Employers | MySentry",
     description:
       "Explore panic alerts, check-ins, supported-device fall signals, and professional monitoring options for organizations with lone and mobile workers.",
   },

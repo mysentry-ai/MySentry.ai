@@ -24,17 +24,17 @@ const PRICING = {
 };
 
 const FEATURES_B2C = [
-  "Critical Health Readings on Supported Devices",
-  "Panic Alarm (Voice, Button, Watch)",
+  "Critical Health Readings & Alerts on Supported Devices",
+  "Family GPS on the Family Plan",
+  "Panic Alarm by Voice, Watch Tap or Phone",
   "Supported-Device Fall Detection",
   "Supported-Device Crash Detection",
-  "24/7 Professional Monitoring Included in All Paid Plans",
-  "Permitted Live Video During Alerts",
-  "Permitted Location Sharing During Alerts",
+  "24/7 Professional Monitoring & Emergency Response Coordination",
+  "Alert Video Context, With Permission",
+  "Wellness Signals From Compatible Devices",
+  "Safety Checks",
   "5 Emergency Contacts for Alerts",
-  "MeetSafe (Optional)",
   "Automated Call (Optional)",
-  "Alert-Based Family Connectivity",
 ];
 
 const FEATURES_B2B = [
@@ -575,7 +575,7 @@ export default function Pricing() {
 
       <section className="max-w-[1200px] mx-auto px-6 pb-16" aria-label="Separate Ring offer">
         <div className="rounded-3xl bg-[#F4FBF7] border border-[#c4dfd0] p-7 md:p-10 grid md:grid-cols-[1fr_auto] items-center gap-6">
-          <div><p className="text-sm font-bold text-[#004F7B]">SEPARATE RING OFFER</p><h2 className="text-2xl font-bold text-[#0F172A] mt-2">Ring: $4.99/month per device</h2><p className="text-[#334155] mt-3">Ring enrollment and billing are separate from Individual and Family app plans.</p></div>
+          <div><p className="text-sm font-bold text-[#004F7B]">SEPARATE RING OFFER</p><h2 className="text-2xl font-bold text-[#0F172A] mt-2">Ring: $4.99/month per device</h2><p className="text-[#334155] mt-3">Ring enrollment and billing are separate from Individual and Family service plans.</p></div>
           <a className="rounded-xl bg-[#004F7B] text-white px-6 py-4 font-bold text-center" href="https://ring.com/appstore/mysentry?q=mysen">Explore Ring offer</a>
         </div>
       </section>

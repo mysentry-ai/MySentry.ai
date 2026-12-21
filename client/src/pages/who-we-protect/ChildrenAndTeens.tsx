@@ -82,7 +82,7 @@ export default function ChildrenAndTeens() {
   return (
     <Layout>
       <SEO
-        title="Safety App for Children and Teens | MySentry"
+        title="Family Safety and Health Monitoring Service for Children and Teens | MySentry"
         description="MySentry gives parents real peace of mind. Crash detection, panic button, fall detection, and 24/7 professional monitoring for teens, all on their existing iPhone or Android."
         schema={{
           "@context": "https://schema.org",
@@ -146,7 +146,7 @@ export default function ChildrenAndTeens() {
           <div className="bg-[#f0f9f4] border-l-4 border-primary rounded-xl p-5 shadow-sm">
             <p className="text-sm font-bold text-primary uppercase tracking-wider mb-1">Quick Answer</p>
             <p className="text-gray-700 leading-relaxed">
-              MySentry is a safety app for teens that combines crash detection, a panic button, fall detection, real-time GPS location sharing, and 24/7 professional monitoring in one app. It works on any iPhone or Android and requires no extra hardware. Family plans start at $30/month with any introductory offer displayed during enrollment.
+              MySentry is a safety and health monitoring service for teens that combines crash detection, a panic button, fall detection, real-time GPS location sharing, and 24/7 professional monitoring in one service. Available features depend on supported phones and watches, setup, permissions and connectivity. Family plans start at $30/month with any introductory offer displayed during enrollment.
             </p>
           </div>
         </div>
@@ -317,10 +317,10 @@ export default function ChildrenAndTeens() {
           <div className="grid md:grid-cols-3 gap-4">
             {[
               { title: "Crash Detection", href: "/features/crash-detection", desc: "Automatic vehicle crash alerts" },
-              { title: "Panic Button App", href: "/features/panic-button-app", desc: "One-tap silent SOS with live video" },
+              { title: "Panic Alarm", href: "/features/panic-button-app", desc: "One-tap silent SOS with live video" },
               { title: "Family Safety", href: "/families", desc: "Whole-family protection plan" },
               { title: "Life360 vs MySentry", href: "/compare/life360-vs-mysentry", desc: "Full feature comparison" },
-              { title: "Personal Safety App", href: "/personal-safety-app", desc: "The all-in-one safety app overview" },
+              { title: "Personal Safety Service", href: "/personal-safety-app", desc: "The complete safety service overview" },
               { title: "Pricing", href: "/pricing", desc: "Family plans from $30/month" },
             ].map((link, i) => (
               <Link key={i} href={link.href}>

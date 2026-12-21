@@ -58,7 +58,7 @@ export default function LoneWorkerSafetyGuide() {
         { claim: "Tested procedures", detail: "Pilot the workflow, include disconnected-area scenarios, and document what workers and supervisors should expect." },
       ]}
       relatedLinks={[
-        { text: "Lone Worker Safety App", href: "/use-cases/lone-worker-safety-app" },
+        { text: "Lone Worker Safety Service", href: "/use-cases/lone-worker-safety-app" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Employer Safety", href: "/employers" },
         { text: "Book a Demo", href: "/contact" },

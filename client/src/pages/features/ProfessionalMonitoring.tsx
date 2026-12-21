@@ -53,8 +53,8 @@ export default function ProfessionalMonitoring() {
         { claim: "Supplemental professional review", detail: "Professional monitoring may review a supported alert and coordinate next steps when appropriate, but it does not replace emergency services or guarantee an outcome." },
       ]}
       relatedLinks={[
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
         { text: "How MySentry Works", href: "/how-it-works" },
         { text: "Review Plans and Eligibility", href: "/pricing" },
       ]}

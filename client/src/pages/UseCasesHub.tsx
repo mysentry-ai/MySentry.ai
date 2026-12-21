@@ -6,25 +6,25 @@ import GetStartedSection from "@/components/GetStartedSection";
 
 const useCases = [
   {
-    title: "Safety App for Women",
+    title: "Safety Service for Women",
     description: "Plan supported alerts, Safety Checks, and trusted contacts for a date, run, commute, or time alone, with setup shaped by your permissions and available connection.",
     href: "/use-cases/safety-app-for-women",
     icon: Shield,
   },
   {
-    title: "Family Safety App",
+    title: "Family Safety Service",
     description: "Build consent-based check-ins and choose trusted contacts so family members have a shared way to coordinate support without assuming unrestricted location access.",
     href: "/use-cases/family-safety-app",
     icon: Users,
   },
   {
-    title: "Medical Alert App for Seniors",
+    title: "Senior Safety and Health Monitoring Service",
     description: "Plan independent routines with agreed contacts and Safety Checks, then review supported fall checks and current service limits before choosing a setup.",
     href: "/use-cases/medical-alert-app-for-seniors",
     icon: Heart,
   },
   {
-    title: "Lone Worker Safety App",
+    title: "Lone Worker Safety Service",
     description: "Add supported check-ins and alerts to an employer safety plan, alongside hazard controls, training, supervision, and emergency procedures.",
     href: "/use-cases/lone-worker-safety-app",
     icon: Briefcase,

@@ -3,7 +3,7 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function WhoWeProtectWomen() {
   return (
     <SEOPageTemplate
-      seoTitle="Personal Safety App for Women | Panic Button & 24/7 Monitoring | MySentry"
+      seoTitle="Personal Safety Service for Women | Panic Button & 24/7 Monitoring | MySentry"
       seoDescription="MySentry gives women a silent panic alarm, 24/7 professional monitoring, and live video response. Trigger by voice, phone tap, or Apple Watch. Stay safe walking, running, or working alone."
       canonical="https://mysentry.ai/who-we-protect/women"
       label="WHO WE PROTECT"
@@ -29,7 +29,7 @@ export default function WhoWeProtectWomen() {
       ]}
       primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
       secondaryCta={{ text: "See How It Works", href: "/how-it-works" }}
-      directAnswer="MySentry is a personal safety app for women that includes a silent panic alarm (activated by voice, phone tap, or Apple Watch tap), 24/7 professional monitoring with live video response, automatic fall detection, and real-time GPS location sharing with emergency contacts. It works on iPhone and Android without any extra hardware."
+      directAnswer="MySentry is a personal safety and health monitoring service for women that includes a silent panic alarm (activated by voice, phone tap, or Apple Watch tap), 24/7 professional monitoring with live video response, automatic fall detection, and real-time GPS location sharing with emergency contacts. Available features depend on supported phones and watches, setup, permissions and connectivity."
       howItWorks={[
         "Activate the panic alarm silently by voice, phone tap, or Apple Watch tap.",
         "Our 24/7 monitoring team receives your alert and your live GPS location promptly.",
@@ -90,9 +90,9 @@ export default function WhoWeProtectWomen() {
         { claim: "Live GPS location shared promptly", detail: "Your emergency contacts receive your live location the moment an alarm is triggered." },
       ]}
       relatedLinks={[
-        { text: "Panic Button App", href: "/features/panic-button-app" },
-        { text: "Personal Safety App", href: "/personal-safety-app" },
-        { text: "Fall Detection App", href: "/features/fall-detection-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Personal Safety Service", href: "/personal-safety-app" },
+        { text: "Fall Detection", href: "/features/fall-detection-app" },
         { text: "Pricing", href: "/pricing" },
       ]}
     />

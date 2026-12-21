@@ -122,7 +122,7 @@ const page: CampaignPageData = {
       ],
       action: trialAction,
       secondaryAction: {
-        label: "Compare app plans",
+        label: "Compare service plans",
         href: "#ring-app-plans",
       },
     },
@@ -211,9 +211,9 @@ const page: CampaignPageData = {
     },
     {
       id: "ring-app-plans",
-      kicker: "MySentry app plans",
+      kicker: "MySentry service plans",
       title: "Choose a plan for you or your family.",
-      text: "Start with a 7-day free trial. Cancel anytime. All paid app plans include 24/7 professional monitoring.",
+      text: "Start with a 7-day free trial. Cancel anytime. All paid plans include 24/7 professional monitoring.",
       layout: "split",
       tone: "soft",
       image: familyPhoto,
@@ -228,7 +228,7 @@ const page: CampaignPageData = {
         },
         {
           title: "The separate Ring offer",
-          text: "Ring's $4.99/month per device offer is separate from these MySentry app plans. Review the Ring listing for that offer's billing, eligibility and subscription terms. Cancelling one subscription does not cancel the other.",
+          text: "Ring's $4.99/month per device offer is separate from these MySentry service plans. Review the Ring listing for that offer's billing, eligibility and subscription terms. Cancelling one subscription does not cancel the other.",
           action: ringAction,
         },
       ],
@@ -257,14 +257,14 @@ const page: CampaignPageData = {
             "Check supported devices, regional availability, permissions, connectivity and settings before use. Agree trusted-contact roles and keep a direct emergency option. MySentry is supplemental; Ikarya Watch is Coming Soon.",
         },
         {
-          question: "How much are the MySentry app plans?",
+          question: "How much are the MySentry service plans?",
           answer:
             "Individual is $15/month or $144/year. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
         },
         {
-          question: "Is the Ring offer the same as a MySentry app plan?",
+          question: "Is the Ring offer the same as a MySentry service plan?",
           answer:
-            "No. Ring's $4.99/month per device offer is separate from the Individual and Family app plans. Review its current terms in the Ring listing. Ring and MySentry subscriptions are independent; cancelling one does not cancel the other.",
+            "No. Ring's $4.99/month per device offer is separate from the Individual and Family service plans. Review its current terms in the Ring listing. Ring and MySentry subscriptions are independent; cancelling one does not cancel the other.",
         },
       ],
       action: trialAction,

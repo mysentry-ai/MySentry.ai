@@ -87,8 +87,8 @@ export default function AudienceSafetyPage({
         { claim: "Permission-based alert context", detail: "Available location, audio, video, contact, or account context depends on feature support and the permissions the user enables." },
       ]}
       relatedLinks={[
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Compare Plans", href: "/pricing" },
       ]}

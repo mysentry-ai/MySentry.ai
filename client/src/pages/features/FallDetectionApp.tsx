@@ -3,7 +3,7 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function FallDetectionApp() {
   return (
     <SEOPageTemplate
-      seoTitle="Fall Detection App for Supported Smartwatches | MySentry"
+      seoTitle="Fall Detection for Supported Smartwatches | MySentry"
       seoDescription="Learn how supported-device fall detection may begin a MySentry safety check, including watch, phone, permission, and connectivity requirements."
       canonical="https://mysentry.ai/features/fall-detection-app"
       label="Feature"

@@ -51,9 +51,9 @@ export default function AutomatedCall() {
         { claim: "Clear limits", detail: "The feature does not replace emergency services and should not be described as a guarantee of call delivery, monitoring, escalation, or safety." },
       ]}
       relatedLinks={[
-        { text: "Safety Check-In App", href: "/features/safety-check-in-app" },
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
-        { text: "Safety App for Women", href: "/use-cases/safety-app-for-women" },
+        { text: "Safety Checks", href: "/features/safety-check-in-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
+        { text: "Safety Service for Women", href: "/use-cases/safety-app-for-women" },
         { text: "Review Plans and Eligibility", href: "/pricing" },
       ]}
       heroImage="/manus-storage/home-iphone_106132ba.png"

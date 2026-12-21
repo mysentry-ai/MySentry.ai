@@ -3,7 +3,7 @@ import SEOPageTemplate from "@/components/SEOPageTemplate";
 export default function SafetyCheckInApp() {
   return (
     <SEOPageTemplate
-      seoTitle="Safety Check-In App for Planned Activities | MySentry"
+      seoTitle="Safety Checks for Planned Activities | MySentry"
       seoDescription="Schedule a MySentry safety check-in for an activity or meeting and understand how missed check-ins may continue a supported alert workflow."
       canonical="https://mysentry.ai/features/safety-check-in-app"
       label="Feature"
@@ -56,7 +56,7 @@ export default function SafetyCheckInApp() {
         { claim: "Configurable next steps", detail: "Any later alert follows the supported plan, contacts, settings, permissions, connection, and region." },
       ]}
       relatedLinks={[
-        { text: "Panic Alarm App", href: "/features/panic-button-app" },
+        { text: "Panic Alarm", href: "/features/panic-button-app" },
         { text: "Emergency Contacts", href: "/features/emergency-contacts" },
         { text: "Professional Monitoring", href: "/features/24-7-professional-monitoring" },
         { text: "Compare Plans", href: "/pricing" },
