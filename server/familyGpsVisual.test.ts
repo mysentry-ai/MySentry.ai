@@ -34,10 +34,16 @@ describe("Evidence-bounded Family GPS visual sections", () => {
     expect(Object.keys(v14MockupDefaults(home))).toHaveLength(13);
   });
   it("styles initial and hydrated GPS content without dependencies or motion requirements", () => {
-    expect(home).toContain('/family-gps.20261220.css');
-    expect(read('client/src/pages/family-v4.css')).toContain('@import url("/family-gps.20261220.css")');
-    const css=read('client/public/family-gps.20261220.css');
+    expect(home).toContain('/family-gps.20261220.0c163d0c4f5c.css');
+    expect(read('client/src/pages/family-v4.css')).toContain('@import url("/family-gps.20261220.0c163d0c4f5c.css")');
+    const css=read('client/public/family-gps.20261220.0c163d0c4f5c.css');
     for (const t of ['.family-gps','@media(max-width:700px)','scroll-snap-type:x mandatory','prefers-reduced-motion','focus-visible']) expect(css).toContain(t);
+  });
+  it("keeps the navy result paragraph white despite page-wide paragraph rules, with no layout changes", () => {
+    const corrected = read('client/public/family-gps.20261220.0c163d0c4f5c.css');
+    const previous = read('client/public/family-gps.20261220.css');
+    expect(corrected).toContain('.family-gps .fgps-result p{color:#fff!important;');
+    expect(corrected.replace('.family-gps .fgps-result p{color:#fff!important;', '.family-gps .fgps-result p{color:#e5f1f6;')).toBe(previous);
   });
   it("preserves the historical Ring announcement byte-for-byte", () => {
     expect(createHash('sha256').update(read('shared/seo/exact-ring-press-release.ts')).digest('hex')).toBe('4a044ac1ad7ec24eccdf68b6ff83fb321c5528a85872905da77f04ce3e4ce099');
