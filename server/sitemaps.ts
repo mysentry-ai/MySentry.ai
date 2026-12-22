@@ -22,6 +22,7 @@ const STATIC_PAGES = [
   { url: "/employers", priority: "0.9", changefreq: "monthly" },
   // Features
   { url: "/features", priority: "0.8", changefreq: "monthly" },
+  { url: "/features/family-gps", priority: "0.8", changefreq: "monthly" },
   { url: "/features/panic-button-app", priority: "0.8", changefreq: "monthly" },
   { url: "/features/fall-detection-app", priority: "0.8", changefreq: "monthly" },
   { url: "/features/crash-detection", priority: "0.8", changefreq: "monthly" },

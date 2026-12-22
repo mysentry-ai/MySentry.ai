@@ -136,6 +136,7 @@ const HealthMonitoring = lazyPublicPage(
 const SafetyCheckInApp = lazyPublicPage(
   () => import("./pages/features/SafetyCheckInApp")
 );
+const FamilyGps = lazyPublicPage(() => import("./pages/features/FamilyGps"));
 const FamilyConnectivity = lazyPublicPage(
   () => import("./pages/features/FamilyConnectivity")
 );
@@ -347,6 +348,7 @@ function Router() {
       <Route path="/features/health-monitoring" component={HealthMonitoring} />
       <Route path="/features/meetsafe-check-ins">{() => <RedirectRoute to="/features/safety-check-in-app" />}</Route>
       <Route path="/features/safety-check-in-app" component={SafetyCheckInApp} />
+      <Route path="/features/family-gps" component={FamilyGps} />
       <Route path="/features/family-connectivity" component={FamilyConnectivity} />
       <Route path="/features/automated-call" component={AutomatedCall} />
       <Route path="/features/secure-route" component={SecureRoute} />

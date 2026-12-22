@@ -8,7 +8,7 @@ const read = (p: string) => readFileSync(p, "utf8");
 const home = read("client/public/mysentry-homepage-v14.html");
 const expected = [
   ["Critical Health Readings & Alerts", "/features/health-monitoring"],
-  ["Family GPS", "/families#benefits"],
+  ["Family GPS", "/features/family-gps"],
   ["Panic Alarm by voice, watch tap or phone", "/features/panic-button-app"],
   ["Fall Detection", "/features/fall-detection-app"],
   ["Crash Detection", "/features/crash-detection"],
@@ -46,12 +46,13 @@ describe("health-first Features and complete service positioning", () => {
     expect(ROUTE_META["/features/health-monitoring"].title).toBe("Critical Health Readings & Alerts");
     expect(read("client/src/pages/features/HealthMonitoring.tsx")).toContain("does not diagnose");
     expect(PUBLIC_FEATURES[5].description).toContain("Included in all paid plans");
-    expect(PUBLIC_FEATURES[1].description).toContain("consent");
+    expect(PUBLIC_FEATURES[1].description).toContain("Only the Family Admin");
+    expect(PUBLIC_FEATURES[1].description).toContain("assigned children share automatically");
   });
   it("positions the complete service while preserving genuine app-download actions", () => {
     expect(home).toContain("MySentry is your family safety and health monitoring service");
     expect(home).toContain("Critical health readings, Family GPS, panic, fall and crash alerts connect you with trusted contacts");
-    expect(home).toContain("Get the app together");
+    expect(home).toContain("Open Family GPS");
     expect(home).toContain("Download on the App Store");
     expect(home).not.toContain("Explore the app");
     const students = read("client/src/pages/who-we-protect/Students.tsx");
@@ -61,10 +62,10 @@ describe("health-first Features and complete service positioning", () => {
   it("preserves the hero promise, GPS section, contrast stylesheet and regular prices", () => {
     expect(home).toContain("Never Face an"); expect(home).toContain("Emergency Alone.");
     expect(home).toContain('data-family-gps="home"');
-    expect(home).toContain("family-gps.20261220.0c163d0c4f5c.css");
+    expect(home).toMatch(/family-gps\.20261222\.[a-f0-9]+\.css/);
     expect(home).toContain('Family <del class="mysentry-regular-price">$30</del> <span class="mysentry-sale-price">$20</span>/month or <span class="mysentry-annual-price" data-pricing-cycle="yearly"><del class="mysentry-regular-price mysentry-annual-regular">$288</del> <span class="mysentry-sale-price mysentry-annual-sale">$240</span></span>/year');
     expect(home).toContain("33% off until December 31");
-    expect(home).toContain("Product UI illustration, not an app screenshot");
+    expect(home).toContain("Supplied MySentry app mockup");
   });
   it("keeps the Dockerfile and exact historical Ring announcement byte-identical", () => {
     for (const [p, hash] of [

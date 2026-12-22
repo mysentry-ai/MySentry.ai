@@ -517,6 +517,10 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description:
       "Schedule MySentry Automated Call for a discreet reason to step away from an uncomfortable situation. It supports your exit plan and is not an emergency call.",
   },
+  "/features/family-gps": {
+    title: "Family GPS | Family Locations and Place Alerts | MySentry",
+    description: "Keep available family locations and detected arrivals and departures in view. Learn Family Admin zone setup, child sharing and phone permissions on the Family Plan.",
+  },
   "/features/family-connectivity": {
     title: "Family Connectivity | Consent-Based Location Sharing",
     description:
