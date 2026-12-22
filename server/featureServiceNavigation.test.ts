@@ -50,7 +50,7 @@ describe("health-first Features and complete service positioning", () => {
   });
   it("positions the complete service while preserving genuine app-download actions", () => {
     expect(home).toContain("MySentry is your family safety and health monitoring service");
-    expect(home).toContain("phone app, supported smartwatches and compatible Ring context");
+    expect(home).toContain("Critical health readings, Family GPS, panic, fall and crash alerts connect you with trusted contacts");
     expect(home).toContain("Get the app together");
     expect(home).toContain("Download on the App Store");
     expect(home).not.toContain("Explore the app");
