@@ -24,7 +24,7 @@ export default function ActivationSteps() {
         icon: CreditCard,
         details: [
           "Go to Pricing and choose Individual or Family",
-          "Save 20% with annual billing",
+          "Choose monthly or yearly billing",
           "Essential Safety or Longevity & Wellness",
           "Current offer terms are shown during enrollment"
         ]
@@ -62,7 +62,7 @@ export default function ActivationSteps() {
         icon: CreditCard,
         details: [
           "Go to Pricing and choose Individual or Family",
-          "Save 20% with annual billing",
+          "Choose monthly or yearly billing",
           "Essential Safety or Longevity & Wellness",
           "Current offer terms are shown during enrollment"
         ]
@@ -100,7 +100,7 @@ export default function ActivationSteps() {
         icon: CreditCard,
         details: [
           "Go to Pricing and choose Individual or Family",
-          "Save 20% with annual billing",
+          "Choose monthly or yearly billing",
           "Essential Safety or Longevity & Wellness",
           "Current offer terms are shown during enrollment"
         ]

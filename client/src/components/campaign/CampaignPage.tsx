@@ -1,4 +1,4 @@
-import { OfferText } from "@/components/MonthlyPrice";
+import { OfferText, PricingOfferBanner } from "@/components/MonthlyPrice";
 import { useEffect, useRef, type ReactNode } from "react";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
@@ -76,7 +76,7 @@ export default function CampaignPage({ page, onDemoRequest, children }: Props) {
     <div ref={root} className={`campaign campaign-${page.id}`} data-campaign-page={page.id}>
       <section className="campaign-hero" aria-labelledby="campaign-hero-heading">
         <div className="campaign-container campaign-hero-grid">
-          <div className="campaign-hero-copy"><p className="campaign-kicker">{page.hero.kicker}</p><h1 id="campaign-hero-heading">{page.hero.title}</h1><p className="campaign-lead">{page.hero.text}</p><div className="campaign-actions"><Action action={page.hero.primaryAction} onDemoRequest={onDemoRequest} />{page.hero.secondaryAction && <Action action={page.hero.secondaryAction} secondary onDemoRequest={onDemoRequest} />}</div>{page.hero.note && <p className="campaign-note">{page.hero.note}</p>}{page.hero.proof && <ul className="campaign-proof">{page.hero.proof.map(point => <li key={point}>{point}</li>)}</ul>}</div>
+          <div className="campaign-hero-copy"><p className="campaign-kicker">{page.hero.kicker}</p><h1 id="campaign-hero-heading">{page.hero.title}</h1><p className="campaign-lead">{page.hero.text}</p><div className="campaign-actions"><Action action={page.hero.primaryAction} onDemoRequest={onDemoRequest} />{page.hero.secondaryAction && <Action action={page.hero.secondaryAction} secondary onDemoRequest={onDemoRequest} />}</div>{page.route === "/integrations/ring" && <PricingOfferBanner className="mt-6" />}{page.hero.note && <p className="campaign-note">{page.hero.note}</p>}{page.hero.proof && <ul className="campaign-proof">{page.hero.proof.map(point => <li key={point}>{point}</li>)}</ul>}</div>
           <div className={`campaign-hero-visual${page.hero.mockup ? " composition" : ""}`}><Visual visual={page.hero.image} priority floating={page.hero.image.kind === "mockup"} />{page.hero.mockup && <div className="campaign-hero-mockup"><Visual visual={page.hero.mockup} floating /></div>}</div>
         </div>
       </section>

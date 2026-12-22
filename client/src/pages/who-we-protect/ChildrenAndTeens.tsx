@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How much does MySentry cost for a family with teens?",
-    a: "The Family plan covers multiple family members at $20/month (regular $30/month; 33% off until December 31) or $288/year. The Individual plan starts at $10/month (regular $15/month; 33% off until December 31). Both plans include any introductory offer displayed during enrollment. No hardware purchase is required.",
+    a: "The Family plan covers you plus up to 5 loved ones, 6 people total, at $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year). The Individual plan starts at $10/month (regular $15/month; 33% off until December 31). Both plans include any introductory offer displayed during enrollment. No hardware purchase is required.",
   },
 ];
 

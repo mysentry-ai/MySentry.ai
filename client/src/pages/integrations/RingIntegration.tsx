@@ -220,11 +220,11 @@ const page: CampaignPageData = {
       cards: [
         {
           title: "Individual",
-          text: "$10/month (regular $15/month; 33% off until December 31) or $144/year for you.",
+          text: "$10/month (regular $15/month; 33% off until December 31) or $120/year (regular $144/year) for you.",
         },
         {
           title: "Family",
-          text: "$20/month (regular $30/month; 33% off until December 31) or $288/year for you plus up to 5 loved ones, 6 people total.",
+          text: "$20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total.",
         },
         {
           title: "The separate Ring offer",
@@ -259,7 +259,7 @@ const page: CampaignPageData = {
         {
           question: "How much are the MySentry service plans?",
           answer:
-            "Individual is $10/month (regular $15/month; 33% off until December 31) or $144/year. Family is $20/month (regular $30/month; 33% off until December 31) or $288/year for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
+            "Individual is $10/month (regular $15/month; 33% off until December 31) or $120/year (regular $144/year). Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
         },
         {
           question: "Is the Ring offer the same as a MySentry service plan?",

@@ -1,5 +1,5 @@
-import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
-import { PROMOTIONAL_MONTHLY } from "@shared/monthly-pricing";
+import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { ANNUAL_PRICES, PROMOTIONAL_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { Check, X, Shield, Zap, Users, Building2, Heart, AlertTriangle, Lock } from "lucide-react";
 import HeroSection from "@/components/HeroSection";
@@ -19,17 +19,15 @@ export default function Pricing() {
   const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const [selectedEmployerPlan, setSelectedEmployerPlan] = useState("");
 
-  // Static pricing logic - Updated with 20% yearly discount
-  // Individual: $15/mo (Monthly) or $144/yr (Yearly - 20% off, save $36)
-  // Family (up to 6): $30/mo (Monthly) or $288/yr (Yearly - 20% off, save $72)
+  // Consumer display prices and savings against regular annual pricing.
   
   const individualMonthly = PROMOTIONAL_MONTHLY.individual;
-  const individualYearlyTotal = 144.00; // 20% off from $180
-  const individualYearlySavings = 36.00;
+  const individualYearlyTotal = ANNUAL_PRICES.individual;
+  const individualYearlySavings = REGULAR_ANNUAL.individual - individualYearlyTotal;
 
   const familyMonthly = PROMOTIONAL_MONTHLY.family;
-  const familyYearlyTotal = 288.00; // 20% off from $360
-  const familyYearlySavings = 72.00;
+  const familyYearlyTotal = ANNUAL_PRICES.family;
+  const familyYearlySavings = REGULAR_ANNUAL.family - familyYearlyTotal;
 
   const currentMonthlyPrice = isFamily ? familyMonthly : individualMonthly;
   const currentYearlyTotal = isFamily ? familyYearlyTotal : individualYearlyTotal;
@@ -223,7 +221,7 @@ export default function Pricing() {
               "name": "Is there a contract or commitment?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No long-term contracts! All plans are month-to-month or annual (with 20% savings). You can cancel anytime with no cancellation fees."
+                "text": "No long-term contracts! All plans are month-to-month or annual. You can cancel anytime with no cancellation fees."
               }
             }
           ]
@@ -257,7 +255,7 @@ export default function Pricing() {
                 isAnnual ? "bg-primary text-white" : "text-[#1a1a1a] hover:text-primary"
               )}
             >
-              Yearly <span className="text-[10px] bg-secondary text-white px-2 py-0.5 rounded-full font-bold ml-1">SAVE 20%</span>
+              Yearly
             </button>
           </div>
         </div>
@@ -331,7 +329,7 @@ export default function Pricing() {
                     {!plan.comingSoon ? (
                       <>
                         <span className="text-5xl font-bold text-[#1a1a1a]">
-                          {!isAnnual && plan.id === "complete" ? <MonthlyPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
+                          {plan.id === "complete" ? isAnnual ? <AnnualPrice plan={isFamily ? "family" : "individual"} /> : <MonthlyPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
                         </span>
                         <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/mo'}</span>
                       </>
@@ -343,7 +341,7 @@ export default function Pricing() {
                   {!plan.comingSoon && !isAnnual && <p className="text-[#004F7B]"><OfferLabel /></p>}
                   {!plan.comingSoon && isAnnual && plan.yearlySavings && (
                     <p className="text-sm text-green-600 font-medium">
-                      Save ${plan.yearlySavings.toFixed(0)} with annual billing
+                      Save ${plan.yearlySavings.toFixed(0)}/year compared with regular annual pricing
                     </p>
                   )}
                   
@@ -587,7 +585,7 @@ export default function Pricing() {
               },
               {
                 q: "Is there a contract or commitment?",
-                a: "No long-term contracts! All plans are month-to-month or annual (with 20% savings). You can cancel anytime with no cancellation fees."
+                a: "No long-term contracts! All plans are month-to-month or annual. You can cancel anytime with no cancellation fees."
               },
               {
                 q: "How do I sign up for MySentry?",

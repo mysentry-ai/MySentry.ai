@@ -146,7 +146,7 @@ export default function Students() {
           </p>
           <div className="bg-[#f0f9f4] border-l-4 border-primary rounded-xl p-5 shadow-sm">
             <p className="text-sm font-bold text-primary uppercase tracking-wider mb-1">Quick Answer</p>
-            <p className="text-gray-700 leading-relaxed"><OfferText text={"MySentry is a safety and health monitoring service for students, connecting supported health readings, Panic Alarms, supported fall and crash alerts, shared location and trusted contacts. The phone app is one part of the service, alongside supported smartwatches and 24/7 professional monitoring included in all paid plans. Device support, setup, permissions and connectivity apply. Family is $20/month (regular $30/month; 33% off until December 31) or $288/year for you plus up to 5 loved ones, 6 people total."} /></p>
+            <p className="text-gray-700 leading-relaxed"><OfferText text={"MySentry is a safety and health monitoring service for students, connecting supported health readings, Panic Alarms, supported fall and crash alerts, shared location and trusted contacts. The phone app is one part of the service, alongside supported smartwatches and 24/7 professional monitoring included in all paid plans. Device support, setup, permissions and connectivity apply. Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total."} /></p>
           </div>
         </div>
       </section>

@@ -53,9 +53,9 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description: "Start with supported health readings, then Panic Alarm, fall and crash alerts and Family GPS. See safety checks, trusted contacts and professional incident review.",
   },
   "/pricing": {
-    title: "MySentry Pricing | 33% off until December 31",
+    title: "MySentry Pricing | Monthly: 33% off until December 31",
     description:
-      "Individual $10/month (regular $15), Family $20/month (regular $30). 33% off until December 31. Annual $144/$288 unchanged. 24/7 monitoring included in all paid plans.",
+      "Individual $10/month (regular $15/month) or $120/year (regular $144/year). Family $20/month (regular $30/month) or $240/year (regular $288/year). Monthly: 33% off until December 31. 24/7 monitoring included in all paid plans.",
   },
   "/pricing-legacy": {
     title: "Legacy Pricing | Review Current MySentry Plans",
@@ -110,7 +110,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
   "/families": {
     title: "Who Has Backup for Everyone? | MySentry Family Safety",
-    description: "Health awareness, supported alerts and Family GPS for you plus up to 5 loved ones, 6 people total. Family $20/month (regular $30). 33% off until December 31. Annual $288. 7-day free trial.",
+    description: "Health awareness, supported alerts and Family GPS for you plus up to 5 loved ones, 6 people total. Family $20/month (regular $30/month) or $240/year (regular $288/year). Monthly: 33% off until December 31. 7-day free trial.",
   },
   "/females": {
     title: "Out on Your Own. Not Without Backup. | MySentry",
@@ -226,7 +226,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/use-cases/family-safety-app": {
     title: "Who Has Backup for Everyone? | MySentry Family Safety",
     description:
-      "Health awareness, supported alerts and Family GPS for you plus up to 5 loved ones, 6 people total. Family $20/month (regular $30). 33% off until December 31. Annual $288. 7-day free trial.",
+      "Health awareness, supported alerts and Family GPS for you plus up to 5 loved ones, 6 people total. Family $20/month (regular $30/month) or $240/year (regular $288/year). Monthly: 33% off until December 31. 7-day free trial.",
   },
   "/use-cases/medical-alert-app-for-seniors": {
     title: "Senior Safety Service for Older Adults and Family Caregivers",

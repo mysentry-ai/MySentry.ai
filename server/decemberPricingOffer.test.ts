@@ -17,14 +17,14 @@ import { renderSeoHtml } from "./seo/render-seo-html";
 const read = (p: string) => readFileSync(p, "utf8");
 const home = read("client/public/mysentry-homepage-v14.html");
 const pricing = read("client/src/pages/Pricing.tsx");
-const controller = read("client/public/homepage-v14.20261203/homepage-1.20261222.js");
+const controller = read("client/public" + home.match(/src="([^"]*homepage-1[^"]*\.js)"/)![1]);
 const text = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 describe("Owner-authorized December 22 monthly pricing offer", () => {
-  it("retains regular prices and changes only monthly service prices", () => {
+  it("retains the monthly offer alongside the newly authorized annual sale", () => {
     expect(REGULAR_MONTHLY).toEqual({ individual: 15, family: 30 });
     expect(PROMOTIONAL_MONTHLY).toEqual({ individual: 10, family: 20 });
-    expect(ANNUAL_PRICES).toEqual({ individual: 144, family: 288 });
+    expect(ANNUAL_PRICES).toEqual({ individual: 120, family: 240 });
     expect(MONTHLY_OFFER_LABEL).toBe("33% off until December 31");
   });
   it.each([1, 2, 50, 10000])("renders correct regular and promotional license totals for %i licenses", licenses => {
@@ -36,9 +36,9 @@ describe("Owner-authorized December 22 monthly pricing offer", () => {
     }
   });
   it("renders explicitly annotated structured price strings, leaving other content alone", () => {
-    const html = renderToStaticMarkup(createElement(OfferText, { text: "$20/month (regular $30/month; 33% off until December 31) or $288/year. Ring $4.99/month per device is separate." }));
+    const html = renderToStaticMarkup(createElement(OfferText, { text: "$20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year). Ring $4.99/month per device is separate." }));
     expect(html).toContain("<del");
-    for (const t of ["$20", "$30", "$288/year", "$4.99/month", MONTHLY_OFFER_LABEL]) expect(text(html)).toContain(t);
+    for (const t of ["$20", "$30", "$288", "$240", "$4.99/month", MONTHLY_OFFER_LABEL]) expect(text(html)).toContain(t);
     expect(renderToStaticMarkup(createElement(OfferText, { text: "A saved place, 15 minutes away." }))).toBe("A saved place, 15 minutes away.");
   });
   it.each([["Family", FAMILY_V4_HTML], ["Seniors", SENIORS_V6_HTML], ["Nurses", NURSES_V15_HTML], ["How It Works", HOW_IT_WORKS_V14_HTML]])("puts the offer in current %s initial/hydrated source", (_, html) => {
@@ -50,8 +50,8 @@ describe("Owner-authorized December 22 monthly pricing offer", () => {
     expect(html).not.toMatch(/[\u2013\u2014]/);
   });
   it("keeps homepage regular prices beside discounted values and the separate Ring offer", () => {
-    expect(home).toContain('<del class="mysentry-regular-price" id="iregular">$15</del><strong id="iprice">$10</strong>');
-    expect(home).toContain('<del class="mysentry-regular-price" id="fregular">$30</del><strong id="fprice">$20</strong>');
+    expect(home).toMatch(/<del[^>]*id="iregular"[^>]*>\$15<\/del>\s*<span[^>]*id="iprice"[^>]*>\$10<\/span>/);
+    expect(home).toMatch(/<del[^>]*id="fregular"[^>]*>\$30<\/del>\s*<span[^>]*id="fprice"[^>]*>\$20<\/span>/);
     expect(home).toContain(MONTHLY_OFFER_LABEL);
     expect(home).toContain("$4.99");
     expect(home).toContain("overview-video.2b64d942faa3.js");
@@ -65,18 +65,19 @@ describe("Owner-authorized December 22 monthly pricing offer", () => {
     expect(select("#iprice").textContent).toBe("$10"); expect(select("#fprice").textContent).toBe("$20");
     expect(select("#ibill").textContent).toContain(MONTHLY_OFFER_LABEL);
     run(select, true);
-    expect(select("#iprice").textContent).toBe("$144"); expect(select("#fprice").textContent).toBe("$288");
-    expect(select("#iregular").hidden).toBe(true); expect(select("#fregular").hidden).toBe(true);
+    expect(select("#iprice").textContent).toBe("$120"); expect(select("#fprice").textContent).toBe("$240");
+    expect(select("#iregular").textContent).toBe("$144"); expect(select("#fregular").textContent).toBe("$288");
+    expect(select("#iregular").hidden).toBe(false); expect(select("#fregular").hidden).toBe(false);
     expect(select("#ibill").textContent).not.toContain(MONTHLY_OFFER_LABEL);
     run(select, false);
     expect(select("#iregular").hidden).toBe(false); expect(select("#fregular").hidden).toBe(false);
     expect(select("#iprice").textContent).toBe("$10");
   });
-  it("keeps annual calculations based on regular prices and does not claim annual savings against the deal", () => {
-    expect(pricing).toContain("individual_yearly: 15 * 12 * 0.8");
-    expect(pricing).toContain("family_yearly: 30 * 12 * 0.8");
-    expect(pricing).toContain("const monthlyPerLicense = REGULAR_MONTHLY[coverage]");
-    expect(pricing).toContain("Savings vs. regular monthly rates");
+  it("uses confirmed annual prices and compares reductions only against original annual prices", () => {
+    expect(pricing).toContain("individual_yearly: ANNUAL_PRICES.individual");
+    expect(pricing).toContain("family_yearly: ANNUAL_PRICES.family");
+    expect(pricing).toContain("REGULAR_ANNUAL[coverage] * numLicenses - total");
+    expect(pricing).toContain("Reduction from original yearly price");
     expect(pricing).not.toContain('description="Save more with annual billing."');
   });
   it("does not alter existing signup UUID mappings or enterprise license handoffs", () => {
@@ -100,7 +101,8 @@ describe("Owner-authorized December 22 monthly pricing offer", () => {
     expect(after).toContain('<del class="mysentry-regular-price">$15</del>');
     expect(after).toContain('<del class="mysentry-regular-price">$30</del>');
     expect(after).toContain("$10"); expect(after).toContain("$20"); expect(after).toContain(MONTHLY_OFFER_LABEL);
-    expect(after).toContain("$144/year"); expect(after).toContain("$288/year");
+    expect(after).toContain("$144</del>"); expect(after).toContain("$288</del>");
+    expect(after).toContain("$120</span>"); expect(after).toContain("$240</span>");
     expect(after).toContain("Device and connection limits apply.");
     expect(after).toContain("<p>Insurance costs $30/month.</p>");
     expect(withCurrentMonthlyArticlePrices(after)).toBe(after);
@@ -113,8 +115,8 @@ describe("Owner-authorized December 22 monthly pricing offer", () => {
     expect(blog).toMatch(/isExactRingPressRelease\s*\? optimizePublicImageHtml\(post\.contentHtml \|\| ''\)/);
     expect(blog).toContain('aria-label="Current service terms"');
   });
-  it("keeps semantic price styling readable and native annual hiding reliable", () => {
-    const css = read("client/public/monthly-offer.20261222.css");
+  it("keeps semantic price styling readable and uses fresh public asset URLs", () => {
+    const css = read("client/public" + home.match(/href="([^"]*monthly-offer[^"]*\.css)"/)![1]);
     expect(css).toBe(read("client/src/styles/monthly-offer.css"));
     expect(css).toContain("text-decoration: line-through !important");
     expect(css).toContain(".price [hidden] { display: none !important; }");
