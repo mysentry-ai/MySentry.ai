@@ -1,9 +1,10 @@
-import { AnnualPrice, MonthlyPrice, OfferLabel, PricingOfferBanner } from "@/components/MonthlyPrice";
+import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { SectionHeading, BodyText, LabelText } from "@/components/ui/typography";
 import HeroSection from "@/components/HeroSection";
+import YearEndOffer from "@/components/YearEndOffer";
 import { Link } from "wouter";
 import { Activity, ArrowRight, Car, CheckCircle2, Clock, Download, Heart, MapPin, Play, Shield, Users } from "lucide-react";
 import ExpandableCarousel, { CarouselItem } from "@/components/ExpandableCarousel";
@@ -116,7 +117,7 @@ export default function Females() {
       title: "Family GPS for familiar places",
       description: "On the Family Plan, your Admin creates zones and assigns members. See available locations and detected arrivals or departures. Phone permissions and connectivity apply; GPS does not start emergency monitoring.",
       image: "/family-gps-homezone-960.cd859cea37e9.webp",
-      alt: "Supplied Family GPS mockup showing saved zones and an example arrival alert; addresses redacted",
+      alt: "MySentry Family GPS app screen showing saved zones and an arrival alert",
       href: "/features/family-gps",
       linkText: "Explore Family GPS"
     }
@@ -135,6 +136,7 @@ export default function Females() {
       <div className="women-health-first">
         <HeroSection
           className="women-hero"
+          heroBanner={<YearEndOffer />}
           label="Your health. Your plans. Your people."
           title={<>Out on your own.<br /><span className="text-gray-600">Not without backup.</span></>}
           subtitle="A morning run, a late shift, a ride home. Start with supported critical health readings and wellness awareness, with personal alerts and trusted contacts in the same app."
@@ -148,7 +150,6 @@ export default function Females() {
               Start 7-Day Free Trial
             </Link>
           </div>
-          <PricingOfferBanner className="mt-6" />
         </HeroSection>
 
         <section className="women-section women-problems" aria-labelledby="women-problems-heading">
@@ -184,8 +185,7 @@ export default function Females() {
                 transition={{ duration: 0.6 }}
                 className="women-photo women-health-photo women-product-visual"
               >
-                <img src="/images/app-home.png" alt="Supplied MySentry product mockup showing trusted contacts, Panic, family connectivity and health monitoring" width="558" height="1074" loading="lazy" />
-                <figcaption>Supplied product mockup<span>Illustrative interface. Features and layout may vary.</span></figcaption>
+                <img src="/images/app-home.png" alt="MySentry app home screen showing trusted contacts, Panic, family connectivity and health monitoring" width="558" height="1074" loading="lazy" />
               </motion.figure>
               <div>
                 <LabelText className="women-eyebrow">01 / Health first</LabelText>
@@ -213,7 +213,6 @@ export default function Females() {
                 >
                   <div className={`women-feature-image${feature.href === "/features/family-gps" ? " women-gps-image" : ""}`}>
                     <img src={feature.image} alt={feature.alt} width={feature.href === "/features/family-gps" ? 960 : 612} height={feature.href === "/features/family-gps" ? 1144 : 408} loading="lazy" decoding="async" />
-                    {feature.href === "/features/family-gps" && <small>Supplied app mockup. Example account; addresses redacted.</small>}
                     <span className="women-feature-number"><feature.icon aria-hidden="true" /> {feature.number}</span>
                   </div>
                   <div className="women-feature-copy">

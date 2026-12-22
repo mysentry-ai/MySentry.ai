@@ -47,7 +47,7 @@ describe("Confirmed December 22 annual display update", () => {
     const home = read("client/public/mysentry-homepage-v14.html");
     const hero = home.slice(home.indexOf('<section class="hero"'), home.indexOf('</section>', home.indexOf('<section class="hero"')));
     for (const amount of [15, 10, 30, 20, 144, 120, 288, 240]) expect(hero).toContain("$" + amount);
-    expect(hero).toContain("mysentry-pricing-offer");
+    expect(hero).toContain("year-end-offer");
   });
   it.each([["Family", FAMILY_V4_HTML], ["Seniors", SENIORS_V6_HTML], ["Nurses", NURSES_V15_HTML], ["How", HOW_IT_WORKS_V14_HTML]])("updates %s current annual clauses without unsupported percentages", (_, html) => {
     expect(html).toContain("mysentry-annual-regular");

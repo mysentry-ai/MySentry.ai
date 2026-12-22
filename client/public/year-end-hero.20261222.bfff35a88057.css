@@ -1,0 +1,65 @@
+/* Owner-approved December 22 hero corrections. All layout rules are page scoped. */
+body .year-end-offer{box-sizing:border-box;display:flex!important;align-items:center;justify-content:center;gap:18px;width:calc(100% - 64px);max-width:1200px;min-height:42px;margin:0 auto 22px!important;padding:10px 12px!important;border:1px solid #7bb995;border-radius:10px;background:#dff5e7!important;color:#073651!important;font-family:"Proxima Nova",Arial,sans-serif;font-size:14px!important;font-weight:600;line-height:20px!important;letter-spacing:normal!important;text-align:center!important;white-space:nowrap}
+.year-end-offer *{box-sizing:border-box;font-size:inherit!important;line-height:inherit!important;letter-spacing:normal!important;color:inherit!important}
+.year-end-offer .ye-heading,.year-end-offer .ye-prices,.year-end-offer .ye-plan{display:inline-flex!important;align-items:baseline;white-space:nowrap;flex-wrap:nowrap!important;gap:4px}
+.year-end-offer .ye-heading{gap:0}.year-end-offer .ye-prices{gap:5px}.year-end-offer .mysentry-monthly-price,.year-end-offer .mysentry-annual-price{display:inline-flex;flex-wrap:nowrap!important;gap:3px;white-space:nowrap}
+.year-end-offer del{text-decoration:line-through!important;font-weight:500!important;opacity:1}.year-end-offer .mysentry-sale-price{font-weight:800!important}
+@layer base{@media(min-width:1101px){
+ body>section#hero.hero,body section#hero.hero:has(.hero-message){padding:26px 0 30px!important;min-height:0!important}
+ body section#hero.hero:has(.hero-message) .hero-grid{min-height:0!important;gap:32px!important}
+ body section#hero.hero:has(.hero-message) h1{font-size:clamp(54px,4.6vw,66px)!important;line-height:1.02!important}
+ body section#hero.hero:has(.hero-message) .hero-art{height:390px!important;min-height:0!important}
+ body section#hero.hero:has(.hero-message) .hero-people-photo{width:92%!important;max-height:340px!important;object-fit:contain!important}
+ body section#hero.hero:has(.hero-message) .hero-copy p{font-size:18px!important;line-height:1.4!important;margin:15px 0!important}
+ body section#hero.hero:has(.hero-message) .hero-copy .micro,body section#hero.hero:has(.hero-message) .hero-health-note{font-size:13px!important;margin:10px 0!important}
+ body section#hero.hero:has(.hero-message) .store-row{margin-top:14px!important}
+ :is(.family-v4,.seniors-v6,.nurses-v15) #hero.hero{padding:26px 0 30px!important}
+ :is(.family-v4,.seniors-v6,.nurses-v15) #hero.hero h1{font-size:48px!important;line-height:1.04!important}
+ :is(.family-v4,.seniors-v6,.nurses-v15) #hero.hero .lead{font-size:18px!important;line-height:1.4!important;margin:16px 0!important}
+ :is(.family-v4,.seniors-v6,.nurses-v15) #hero.hero .hero-grid{gap:32px!important}
+ :is(.family-v4,.seniors-v6,.nurses-v15) #hero.hero .hero-visual{min-height:350px!important}
+ :is(.family-v4,.seniors-v6) #hero.hero .hero-photo{height:280px!important}
+ .nurses-v15 #hero.hero .hero-photo{height:290px!important}.nurses-v15 #hero.hero .hero-phone{height:245px!important}
+ .nurses-v15 #hero.hero .nurse-video-note{font-size:12px!important;line-height:1.4!important;margin:10px 0!important}
+ .seniors-v6 #hero.hero .hero-watch-note{margin-top:16px!important}
+ .family-gps-page .gps-hero{padding:24px 0 30px!important}.family-gps-page .gps-hero-grid{gap:32px!important}
+ .family-gps-page .gps-breadcrumb{margin-bottom:14px!important}.family-gps-page h1{font-size:70px!important}
+ .family-gps-page .gps-lead{font-size:19px!important;margin:18px 0!important}
+ .family-gps-page .gps-hero-art{min-height:0!important;height:430px!important;padding:0!important}
+ .family-gps-page .gps-hero-people{height:235px!important;margin-top:12px!important}
+ .family-gps-page .gps-hero-phone{width:320px!important;margin:-150px 0 0 auto!important}
+ .women-health-first .women-hero{display:block!important;min-height:0!important;padding:119px 0 32px!important}
+ .women-health-first .women-hero>.absolute{inset:180px 0 24px 51%!important}
+ .women-health-first .women-hero .container{margin-top:0!important}.women-health-first .women-hero .container>div>div{padding-top:0!important}
+ .women-health-first .women-hero h1{font-size:56px!important}.women-health-first .women-hero p{font-size:18px!important;line-height:1.4!important;margin-bottom:16px!important}
+ .women-health-first .women-hero .container>div>div>span{margin-bottom:14px!important}
+ .campaign-ring-households .campaign-hero{padding:119px 0 30px!important}.campaign-ring-households .campaign-hero-grid{gap:32px!important}
+ .campaign-ring-households .campaign-hero h1{font-size:56px!important;line-height:1.04!important}.campaign-ring-households .campaign-lead{font-size:18px!important;line-height:1.4!important}
+ .campaign-ring-households .campaign-hero-visual.composition{min-height:350px!important;padding:0 70px 55px 0!important}
+ .campaign-ring-households .campaign-hero-mockup .campaign-visual img{max-height:290px!important}.campaign-ring-households .campaign-hero-mockup{bottom:0!important}
+ .hiw-v14 #overview{padding:24px 0 30px!important}.hiw-v14 #overview h1{font-size:56px!important;line-height:1.04!important}
+ .hiw-v14 #overview .hiw-story-intro{margin-bottom:0!important}.hiw-v14 #overview .hiw-story-opening{gap:32px!important}
+ .hiw-v14 #overview .hiw-life-photo img{height:290px!important;object-fit:cover!important}.hiw-v14 #overview .hiw-story-lead{font-size:18px!important;margin:16px 0 12px!important}
+ .hiw-v14 .hiw-story-details{padding:24px 0 48px}.hiw-v14 .hiw-story-details .hero-layout{padding-top:38px;border-top:1px solid #c9ded1}
+ .pricing-hero{padding:119px 20px 24px!important}.pricing-hero h1{font-size:40px!important;max-width:1000px;margin:0 auto 12px!important}
+ .pricing-hero>p{font-size:18px!important;line-height:1.4!important;margin-bottom:16px!important}.pricing-hero>a{margin-bottom:18px!important}
+ .pricing-hero>img{width:520px!important;height:190px!important;object-fit:cover!important;margin-bottom:20px!important}
+}}
+/* Remove obsolete reservations left by deleted screen captions. */
+.family-gps .fgps-visual{padding-bottom:0!important}.gps-related figure{padding-bottom:0!important}
+.family-gps-page .gps-hero-art{padding-bottom:0!important}
+@media(max-width:1100px){body .year-end-offer{width:calc(100% - 40px);gap:9px;font-size:11px!important;padding:9px 8px!important;flex-wrap:wrap;row-gap:2px}.year-end-offer .ye-heading{width:100%;justify-content:center}.women-health-first .women-hero{padding-top:104px!important}.campaign-ring-households .campaign-hero{padding-top:104px!important}.pricing-hero{padding-top:104px!important}}
+@media(max-width:700px){
+ body .year-end-offer{width:calc(100% - 32px);margin-bottom:18px!important;min-height:54px;font-size:11px!important;gap:0;line-height:18px!important;padding:8px 4px!important}
+ .year-end-offer .ye-prices{font-size:10.7px!important;gap:3px!important;justify-content:center;width:100%}.year-end-offer .ye-plan{gap:2px!important}.year-end-offer .mysentry-monthly-price,.year-end-offer .mysentry-annual-price{gap:2px!important}
+ .women-health-first .women-hero{padding-top:98px!important;gap:18px!important}.women-health-first .women-hero>body .year-end-offer{order:-1}.women-health-first .women-hero>.absolute{height:260px!important}
+ .campaign-ring-households .campaign-hero{padding-top:98px!important}.pricing-hero{padding:98px 0 24px!important}.pricing-hero h1,.pricing-hero>p{padding-inline:16px}.pricing-hero>img{width:calc(100% - 32px)!important;max-height:240px!important;margin-bottom:20px!important}
+ .family-gps-page .gps-hero-art{min-height:0!important;max-width:400px}.family-gps-page .gps-hero-people{margin-top:0!important}.family-gps-page .gps-hero-phone{width:80%!important;margin:-95px 0 0 auto!important}
+ .hiw-v14 #overview .hiw-story-intro{margin-bottom:0!important}.hiw-v14 .hiw-story-details{padding:20px 0 30px}
+}
+@media(max-width:360px){.year-end-offer .ye-prices{font-size:9px!important}.year-end-offer .ye-heading{font-size:10px!important}}
+/* New pricing presentation is separate from the configurator and checkout. */
+.pricing-offer-context{width:calc(100% - 40px);max-width:1200px;margin:0 auto 48px;color:#073651}.pricing-offer-context h2{font-size:28px;font-weight:800;margin-bottom:20px}.pricing-plan-offers{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pricing-plan-offers article{border:1px solid #bfd6e1;border-radius:20px;padding:24px;background:#f4faf7}.pricing-plan-offers h3{font-size:23px;font-weight:800;margin-bottom:14px}.pricing-plan-offers p{margin:12px 0;font-size:17px;line-height:1.5}.pricing-offer-context table{width:100%;border-collapse:collapse;font-size:16px}.pricing-offer-context th,.pricing-offer-context td{padding:14px 8px;border-bottom:1px solid #bfd6e1;text-align:left}.pricing-offer-context details{padding:18px;border:1px solid #bfd6e1;border-radius:12px;margin-bottom:12px}.pricing-offer-context summary{font-weight:700;min-height:32px;cursor:pointer}.pricing-offer-context details p{margin-top:12px;line-height:1.5}.pricing-offer-context a{display:inline-flex;min-height:48px;align-items:center;padding:12px 20px;border-radius:12px;background:#004f7b;color:#fff;font-weight:700;margin-top:12px}.pricing-offer-context .offer-table-wrap{overflow-x:auto}.pricing-offer-context body .year-end-offer{width:100%;margin-bottom:18px!important}
+@media(max-width:700px){.pricing-plan-offers{grid-template-columns:1fr}.pricing-offer-context{width:calc(100% - 32px)}.pricing-offer-context table{font-size:13px}.pricing-offer-context th,.pricing-offer-context td{padding:12px 4px}}
+
+@layer base{@media(min-width:1101px){.family-v4 #hero.hero h1{font-size:42px!important;line-height:1.04!important}.nurses-v15 #hero.hero .hero-visual{height:360px!important;padding:0!important}.nurses-v15 #hero.hero .nurse-video-poster{height:290px!important}.family-v4 #hero.hero .hero-photo,.seniors-v6 #hero.hero .hero-photo{height:280px!important}.family-v4 #hero.hero .note{font-size:13px!important;line-height:1.4!important}.nurses-v15 #hero.hero .hero-visual .hero-photo{height:290px!important}.seniors-v6 #hero.hero .hero-visual{height:350px!important;min-height:350px!important}.women-health-first .women-product-visual{padding-bottom:0!important}.campaign-ring-households .campaign-hero-visual.composition{padding-bottom:40px!important}}}

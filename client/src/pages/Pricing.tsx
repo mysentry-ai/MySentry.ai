@@ -1,4 +1,5 @@
 import { MonthlyPrice, AnnualPrice, OfferLabel } from "@/components/MonthlyPrice";
+import YearEndOffer from "@/components/YearEndOffer";
 import { REGULAR_ANNUAL, ANNUAL_PRICES, PROMOTIONAL_MONTHLY } from "@shared/monthly-pricing";
 import { useState, useCallback, useMemo, useEffect, useRef } from "react";
 import { User, Users, Shield, HeartPulse, Calendar, CalendarCheck, Building2, Check, X, Loader2 } from "lucide-react";
@@ -365,12 +366,13 @@ export default function Pricing() {
       <SEO />
 
       {/* Hero  -  title + subtitle + toggle */}
-      <section className="text-center pt-28 md:pt-32 pb-10 px-5">
+      <section className="pricing-hero text-center pt-28 md:pt-32 pb-10 px-5">
+        <YearEndOffer />
         <h1 className="text-3xl md:text-[55px] font-extrabold text-[#0F172A] uppercase tracking-tight mb-3 leading-tight">
           Health first. One safety plan for your people.
         </h1>
         <p className="text-lg md:text-xl text-[#475569] font-medium max-w-[600px] mx-auto mb-8">
-          <OfferLabel />. Individual <MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year. Family <MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year. 24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.
+          24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.
         </p>
         <a href="/download" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#004F7B] text-white font-bold px-6 py-3 mb-7">Start 7-Day Free Trial</a>
         <img src="/homepage-v14.20261203/family-relaxing-together-at-home.webp" alt="Family spending time together at home" width="720" height="358" decoding="async" className="w-full max-w-[720px] mx-auto rounded-3xl mb-8 object-cover" />
@@ -544,13 +546,19 @@ export default function Pricing() {
 
               {/* Savings Row */}
               {billing === "yearly" && calculated.savings > 0 && (
-                <div className="flex justify-between text-[15px] font-bold text-[#166534] bg-[#DCFCE7] px-4 py-3 rounded-xl mb-6">
+                <div className="flex justify-between gap-3 text-[15px] font-bold text-[#166534] bg-[#DCFCE7] px-4 py-3 rounded-xl mb-6">
                   <span>Reduction from original yearly price</span>
-                  <span>{formatMoney(calculated.savings)}</span>
+                  <span className="shrink-0">{formatMoney(calculated.savings)}</span>
                 </div>
               )}
 
               {/* CTA Buttons */}
+              {mode === "b2c" && (
+                <p className="pricing-summary-offer mb-4 text-sm text-[#475569]">
+                  {billing === "monthly" ? <OfferLabel /> : "Discounted yearly price, billed annually."}
+                  <span className="block mt-1">7-day free trial, cancel anytime.</span>
+                </p>
+              )}
               <button
                 onClick={handleCheckout}
                 className="w-full py-4.5 bg-[#004F7B] text-white border-none rounded-xl text-base font-bold cursor-pointer transition-all shadow-[0_4px_15px_rgba(0,79,123,0.24)] hover:translate-y-[-2px] hover:bg-[#003A5B] hover:shadow-[0_8px_20px_rgba(0,79,123,0.3)] flex justify-center items-center gap-2.5"
@@ -573,6 +581,101 @@ export default function Pricing() {
           </div>
         </div>
       </section>
+
+      {mode === "b2c" && (
+        <section id="pricing-plan-offers" className="pricing-offer-context max-w-[1200px] mx-auto px-6 pb-16" aria-labelledby="personal-plan-offers">
+          <div className="text-center mb-8">
+            <h2 id="personal-plan-offers" className="text-3xl font-bold text-[#0F172A]">Individual and Family plans</h2>
+            <OfferLabel className="block mt-3 text-[#004F7B]" />
+            <p className="mt-3 text-[#475569]">24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.</p>
+          </div>
+
+          <div className="pricing-plan-offers grid gap-6 md:grid-cols-2">
+            {(["individual", "family"] as const).map((plan) => (
+              <article key={plan} className="rounded-3xl border border-[#E2E8F0] bg-white p-6 md:p-8">
+                <h3 className="text-2xl font-bold text-[#0F172A]">{plan === "individual" ? "Individual" : "Family"}</h3>
+                <p className="mt-2 text-[#475569]">{plan === "individual" ? "Coverage for one person." : "You plus up to 5 loved ones, 6 people total."}</p>
+                <div className="mt-6 space-y-4">
+                  <div>
+                    <p className="text-sm font-bold text-[#475569]">Monthly</p>
+                    <p className="mt-1 text-2xl font-bold text-[#0F172A]"><MonthlyPrice plan={plan} /><span className="text-base font-medium">/month</span></p>
+                    <OfferLabel className="block mt-1 text-[#004F7B]" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-bold text-[#475569]">Yearly</p>
+                    <p className="mt-1 text-2xl font-bold text-[#0F172A]"><AnnualPrice plan={plan} /><span className="text-base font-medium">/year</span></p>
+                    <p className="mt-1 text-sm text-[#475569]">Discounted yearly price, billed annually.</p>
+                  </div>
+                </div>
+                <ul className="mt-6 space-y-3 text-sm text-[#334155]">
+                  <li>Critical health readings and alerts on supported devices.</li>
+                  <li>24/7 professional monitoring included.</li>
+                  <li><a className="underline underline-offset-4" href="/features/family-gps">{plan === "family" ? "Family GPS included with the Family Plan." : "Family GPS requires the Family Plan."}</a></li>
+                </ul>
+                <p className="mt-5 text-xs text-[#64748B]">Features depend on supported devices, setup, permissions, connectivity and region.</p>
+                <a href="/download" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#004F7B] px-6 py-3 font-bold text-white">Start 7-Day Free Trial</a>
+              </article>
+            ))}
+          </div>
+
+          <div id="pricing-offer-comparison" className="mt-12" aria-labelledby="personal-plan-comparison">
+            <h2 id="personal-plan-comparison" className="text-2xl font-bold text-[#0F172A] mb-5">Compare personal plans</h2>
+            <div className="offer-table-wrap overflow-x-auto rounded-2xl border border-[#E2E8F0]">
+              <table className="w-full min-w-[560px] text-left text-sm text-[#334155]">
+                <caption className="sr-only">Individual and Family monthly and yearly prices and included features</caption>
+                <thead className="bg-[#F4FBF7] text-[#0F172A]">
+                  <tr><th scope="col" className="p-4">Price or feature</th><th scope="col" className="p-4">Individual</th><th scope="col" className="p-4">Family</th></tr>
+                </thead>
+                <tbody className="divide-y divide-[#E2E8F0]">
+                  <tr><th scope="row" className="p-4 font-semibold">Monthly price</th><td className="p-4"><MonthlyPrice plan="individual" />/month</td><td className="p-4"><MonthlyPrice plan="family" />/month</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">Yearly price</th><td className="p-4"><AnnualPrice plan="individual" />/year</td><td className="p-4"><AnnualPrice plan="family" />/year</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">People covered</th><td className="p-4">1 person</td><td className="p-4">You plus up to 5 loved ones, 6 people total</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">Critical health readings and alerts on supported devices</th><td className="p-4">Included</td><td className="p-4">Included</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">24/7 professional monitoring</th><td className="p-4">Included</td><td className="p-4">Included</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">Family GPS</th><td className="p-4">Not included</td><td className="p-4">Included with the Family Plan</td></tr>
+                  <tr><th scope="row" className="p-4 font-semibold">Free trial</th><td className="p-4">7 days, cancel anytime</td><td className="p-4">7 days, cancel anytime</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm text-[#475569]"><OfferLabel />. Yearly prices are discounted and billed annually. Feature availability depends on supported devices, setup, permissions, connectivity and region.</p>
+          </div>
+
+          <div id="pricing-offer-faq" className="mt-12" aria-labelledby="personal-offer-faq">
+            <h2 id="personal-offer-faq" className="text-2xl font-bold text-[#0F172A] mb-5">Plan and offer questions</h2>
+            <div className="space-y-3">
+              <details className="rounded-xl border border-[#E2E8F0] p-5">
+                <summary className="min-h-11 cursor-pointer font-bold text-[#0F172A]">What are the monthly and yearly prices?</summary>
+                <div className="mt-3 space-y-2 text-[#334155]">
+                  <p>Individual: <MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year.</p>
+                  <p>Family: <MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year.</p>
+                  <p><OfferLabel />. Yearly prices are discounted and billed annually.</p>
+                </div>
+              </details>
+              <details className="rounded-xl border border-[#E2E8F0] p-5">
+                <summary className="min-h-11 cursor-pointer font-bold text-[#0F172A]">Is there a free trial?</summary>
+                <p className="mt-3 text-[#334155]">7-day free trial, cancel anytime. 24/7 professional monitoring included in all paid plans.</p>
+              </details>
+              <details className="rounded-xl border border-[#E2E8F0] p-5">
+                <summary className="min-h-11 cursor-pointer font-bold text-[#0F172A]">What is included in both paid plans?</summary>
+                <p className="mt-3 text-[#334155]">Critical health readings and alerts on supported devices and 24/7 professional monitoring are included in all paid plans. Features depend on supported devices, setup, permissions, connectivity and region.</p>
+              </details>
+              <details className="rounded-xl border border-[#E2E8F0] p-5">
+                <summary className="min-h-11 cursor-pointer font-bold text-[#0F172A]">Who does the Family Plan cover?</summary>
+                <p className="mt-3 text-[#334155]">You plus up to 5 loved ones, 6 people total. Family GPS is included only with the Family Plan.</p>
+              </details>
+            </div>
+          </div>
+
+          <div id="pricing-offer-cta" className="mt-12 rounded-3xl bg-[#F4FBF7] border border-[#c4dfd0] p-7 md:p-10 text-center" aria-labelledby="personal-plan-trial">
+            <h2 id="personal-plan-trial" className="text-2xl font-bold text-[#0F172A]">Start your 7-day free trial</h2>
+            <OfferLabel className="block mt-3 text-[#004F7B]" />
+            <p className="mt-3 text-[#334155]">Individual: <MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year.</p>
+            <p className="mt-2 text-[#334155]">Family: <MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year.</p>
+            <p className="mt-3 text-[#475569]">24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.</p>
+            <a href="/download" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#004F7B] px-6 py-3 font-bold text-white">Start 7-Day Free Trial</a>
+          </div>
+        </section>
+      )}
 
       <section className="max-w-[1200px] mx-auto px-6 pb-16" aria-label="Separate Ring offer">
         <div className="rounded-3xl bg-[#F4FBF7] border border-[#c4dfd0] p-7 md:p-10 grid md:grid-cols-[1fr_auto] items-center gap-6">

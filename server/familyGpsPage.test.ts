@@ -20,13 +20,14 @@ describe("Family GPS dedicated page", () => {
     expect(html).toContain('"@type":"FAQPage"'); expect(html).toContain('rel="canonical" href="https://mysentry.ai/features/family-gps"');
     expect(html).toContain('id="gps-pricing"'); expect(html).toContain("Does my child need to approve each zone?");
   });
-  it("uses only provided local, dimensioned images and honest mockup descriptions", () => {
+  it("uses provided local, dimensioned real app screens without disclaimer captions", () => {
     for (const m of FAMILY_GPS_FEATURE_HTML.matchAll(/<img\b[^>]*>/g)) {
       expect(m[0]).toMatch(/width="\d+"/); expect(m[0]).toMatch(/height="\d+"/); expect(m[0]).toMatch(/alt=".+?"/);
       const src=m[0].match(/src="([^"]+)"/)![1]; expect(src).toMatch(/^\//); expect(existsSync('client/public'+src)).toBe(true);
     }
     for (const pair of Object.values(FAMILY_GPS_ASSETS)) for (const src of pair) expect(existsSync('client/public'+src)).toBe(true);
-    expect(FAMILY_GPS_FEATURE_HTML).toContain("Supplied MySentry app mockup");
+    expect(FAMILY_GPS_FEATURE_HTML).toContain("MySentry Family GPS app screen");
+    expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/mockup|<figcaption|Layout may vary|Example details|addresses redacted/i);
     expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/real customer|captured production|Product UI illustration|family-gps-map-illustration/);
   });
   it("keeps Admin-only zones, automatic child sharing and no GPS emergency activation", () => {
