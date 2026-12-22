@@ -18,6 +18,7 @@ interface HeroSectionProps {
   className?: string;
   showCta?: boolean;
   children?: React.ReactNode;
+  heroBanner?: React.ReactNode;
   /** Optional phone mockup image shown on the right side of the hero */
   phoneMockupSrc?: string;
   phoneMockupAlt?: string;
@@ -39,6 +40,7 @@ export default function HeroSection({
   className,
   showCta = true,
   children,
+  heroBanner,
   phoneMockupSrc,
   phoneMockupAlt = "MySentry app dashboard",
   showBackgroundImage = true,
@@ -46,6 +48,7 @@ export default function HeroSection({
 }: HeroSectionProps) {
   return (
     <section className={cn("relative min-h-screen flex items-center bg-[#e8f5e9] pt-32 md:pt-40 lg:pt-24 pb-20 overflow-hidden", className)}>
+      {heroBanner}
       {showBackgroundImage && (
         <div className="absolute inset-0 z-0">
           <PerformanceImage

@@ -8,7 +8,7 @@ import FamilyGpsDemo from "./FamilyGpsDemo";
 import { SceneSwitcher, ServiceVisual } from "./CampaignScenes";
 import "./campaign.css";
 
-type Props = { page: CampaignPageData; onDemoRequest?: () => void; children?: ReactNode };
+type Props = { page: CampaignPageData; onDemoRequest?: () => void; children?: ReactNode; heroBanner?: ReactNode };
 
 function Action({ action, secondary, onDemoRequest }: { action: CampaignAction; secondary?: boolean; onDemoRequest?: () => void }) {
   if (action.href === "#demo" && onDemoRequest) {
@@ -40,7 +40,7 @@ function Section({ section, onDemoRequest }: { section: CampaignSection; onDemoR
   </section>;
 }
 
-export default function CampaignPage({ page, onDemoRequest, children }: Props) {
+export default function CampaignPage({ page, onDemoRequest, children, heroBanner }: Props) {
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = root.current;
@@ -75,8 +75,9 @@ export default function CampaignPage({ page, onDemoRequest, children }: Props) {
     <SEO title={page.title} description={page.description} canonical={`https://mysentry.ai${page.route}`} schema={faqSchema} />
     <div ref={root} className={`campaign campaign-${page.id}`} data-campaign-page={page.id}>
       <section className="campaign-hero" aria-labelledby="campaign-hero-heading">
+        {heroBanner}
         <div className="campaign-container campaign-hero-grid">
-          <div className="campaign-hero-copy"><p className="campaign-kicker">{page.hero.kicker}</p><h1 id="campaign-hero-heading">{page.hero.title}</h1><p className="campaign-lead">{page.hero.text}</p><div className="campaign-actions"><Action action={page.hero.primaryAction} onDemoRequest={onDemoRequest} />{page.hero.secondaryAction && <Action action={page.hero.secondaryAction} secondary onDemoRequest={onDemoRequest} />}</div>{page.route === "/integrations/ring" && <PricingOfferBanner className="mt-6" />}{page.hero.note && <p className="campaign-note">{page.hero.note}</p>}{page.hero.proof && <ul className="campaign-proof">{page.hero.proof.map(point => <li key={point}>{point}</li>)}</ul>}</div>
+          <div className="campaign-hero-copy"><p className="campaign-kicker">{page.hero.kicker}</p><h1 id="campaign-hero-heading">{page.hero.title}</h1><p className="campaign-lead">{page.hero.text}</p><div className="campaign-actions"><Action action={page.hero.primaryAction} onDemoRequest={onDemoRequest} />{page.hero.secondaryAction && <Action action={page.hero.secondaryAction} secondary onDemoRequest={onDemoRequest} />}</div>{page.route === "/integrations/ring" && !heroBanner && <PricingOfferBanner className="mt-6" />}{page.hero.note && <p className="campaign-note">{page.hero.note}</p>}{page.hero.proof && <ul className="campaign-proof">{page.hero.proof.map(point => <li key={point}>{point}</li>)}</ul>}</div>
           <div className={`campaign-hero-visual${page.hero.mockup ? " composition" : ""}`}><Visual visual={page.hero.image} priority floating={page.hero.image.kind === "mockup"} />{page.hero.mockup && <div className="campaign-hero-mockup"><Visual visual={page.hero.mockup} floating /></div>}</div>
         </div>
       </section>

@@ -65,7 +65,8 @@ describe("health-first Features and complete service positioning", () => {
     expect(home).toMatch(/family-gps\.20261222\.[a-f0-9]+\.css/);
     expect(home).toContain('Family <del class="mysentry-regular-price">$30</del> <span class="mysentry-sale-price">$20</span>/month or <span class="mysentry-annual-price" data-pricing-cycle="yearly"><del class="mysentry-regular-price mysentry-annual-regular">$288</del> <span class="mysentry-sale-price mysentry-annual-sale">$240</span></span>/year');
     expect(home).toContain("33% off until December 31");
-    expect(home).toContain("Supplied MySentry app mockup");
+    expect(home).not.toContain("Supplied MySentry app mockup");
+    expect(home).toContain("MySentry Family GPS app screen");
   });
   it("keeps the Dockerfile and exact historical Ring announcement byte-identical", () => {
     for (const [p, hash] of [

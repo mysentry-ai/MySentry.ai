@@ -7,12 +7,13 @@ const read = (p: string) => fs.readFileSync(p, "utf8");
 const home = read("client/public/mysentry-homepage-v14.html");
 const section = (h: string) => h.match(/<section class="family-gps"[\s\S]*?<\/section>/)?.[0] ?? "";
 const cssPath = home.match(/href="(\/family-gps\.20261222\.[a-f0-9]+\.css)"/)![1];
-describe("KB-bounded Family GPS supplied-mockup sections", () => {
+describe("KB-bounded Family GPS real app screen sections", () => {
   for (const [name, html] of [["homepage", home], ["Families", FAMILY_V4_HTML]]) {
     it(`${name} has one visual GPS section in problem/empathy/answer/change/end-result order`, () => {
       expect((html.match(/data-family-gps=/g) || []).length).toBe(1);
       expect([...section(html).matchAll(/data-peace="([^"]+)"/g)].map(m => m[1])).toEqual(["problem", "empathy", "answer", "change", "end-result"]);
-      for (const t of ["Did they get there?", "MySentry Family GPS", "Supplied MySentry app mockup", "addresses redacted", "Family Admin", "shared automatically", "phone permissions", "Arrival, Departure or Both", "detected arrivals and departures", "critical health", "Panic", "fall and crash", "included in all paid plans", "6 people total", "Place alerts do not trigger emergency dispatch, Panic Alarm or professional monitoring"]) expect(section(html)).toContain(t);
+      for (const t of ["Did they get there?", "MySentry Family GPS", "Family Admin", "shared automatically", "phone permissions", "Arrival, Departure or Both", "detected arrivals and departures", "critical health", "Panic", "fall and crash", "included in all paid plans", "6 people total", "Place alerts do not trigger emergency dispatch, Panic Alarm or professional monitoring"]) expect(section(html)).toContain(t);
+      expect(section(html)).not.toMatch(/<figcaption|Supplied MySentry app mockup|addresses redacted|Layout may vary|example details/i);
       expect((section(html).match(/class="fgps-step"/g) || []).length).toBe(3);
       expect(section(html)).not.toMatch(/[\u2013\u2014]|guaranteed response|continuous real-time|parental controls|location history|chooses whether to share|Product UI illustration/i);
     });

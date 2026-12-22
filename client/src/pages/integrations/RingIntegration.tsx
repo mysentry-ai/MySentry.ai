@@ -1,4 +1,5 @@
 import CampaignPage from "@/components/campaign/CampaignPage";
+import YearEndOffer from "@/components/YearEndOffer";
 import type {
   CampaignPageData,
   CampaignVisual,
@@ -45,9 +46,8 @@ const page: CampaignPageData = {
     image: familyPhoto,
     mockup: {
       ...basePage.hero.mockup!,
-      alt: "Supplied MySentry product mockup showing health monitoring, trusted contacts and a Panic control",
-      caption:
-        "Supplied product mockup. Illustrative screen, not a live account.",
+      alt: "MySentry app home screen showing health monitoring, trusted contacts and a Panic control",
+      caption: undefined,
     },
     primaryAction: trialAction,
     secondaryAction: ringAction,
@@ -99,9 +99,8 @@ const page: CampaignPageData = {
           text: "Ask for help through a configured manual or voice Panic control. Supported phone and watch controls need setup, permissions and a working connection.",
           image: {
             ...basePage.sections[3].cards![0].image!,
-            alt: "Supplied MySentry phone and watch product mockup with a Panic control",
-            caption:
-              "Supplied product mockup. Controls depend on the supported device and setup.",
+            alt: "MySentry phone and watch app screens with a Panic control",
+            caption: undefined,
           },
         },
         {
@@ -113,7 +112,7 @@ const page: CampaignPageData = {
           title: "Family GPS",
           text: "On the Family Plan, your Admin creates shared zones and assigns members. See available family locations and detected arrivals or departures. A location update is not proof of safety and does not start an emergency response.",
           note: "Assigned children share available location automatically, subject to phone permissions and connectivity. GPS does not trigger Panic, 911, professional monitoring or Ring.",
-          image: { src: "/family-gps-homezone-960.cd859cea37e9.webp", width: 960, height: 1144, kind: "mockup", alt: "Supplied Family GPS mockup with saved zones and an example arrival notification", caption: "Supplied app mockup. Example account; addresses redacted." },
+          image: { src: "/family-gps-homezone-960.cd859cea37e9.webp", width: 960, height: 1144, kind: "mockup", alt: "MySentry Family GPS app screen showing saved zones and an arrival notification" },
           action: {
             label: "Explore Family GPS",
             href: "/features/family-gps",
@@ -315,5 +314,5 @@ page.sections.sort(
 );
 
 export default function RingIntegration() {
-  return <CampaignPage page={page} />;
+  return <CampaignPage page={page} heroBanner={<YearEndOffer />} />;
 }
