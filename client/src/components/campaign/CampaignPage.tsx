@@ -1,3 +1,4 @@
+import { OfferText } from "@/components/MonthlyPrice";
 import { useEffect, useRef, type ReactNode } from "react";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
@@ -25,7 +26,7 @@ function Visual({ visual, priority = false, floating = false }: { visual: Campai
 
 function Card({ card, number, onDemoRequest }: { card: CampaignCard; number: number; onDemoRequest?: () => void }) {
   return <article className="campaign-card compact" data-problem-id={card.problemId}>
-    <div className="campaign-card-copy"><span className="campaign-number" aria-hidden="true">{String(number + 1).padStart(2, "0")}</span><h3>{card.title}</h3><p>{card.text}</p>{card.note && <p className="campaign-note">{card.note}</p>}{card.action && <Action action={card.action} secondary onDemoRequest={onDemoRequest} />}</div>
+    <div className="campaign-card-copy"><span className="campaign-number" aria-hidden="true">{String(number + 1).padStart(2, "0")}</span><h3>{card.title}</h3><p><OfferText text={card.text} /></p>{card.note && <p className="campaign-note">{card.note}</p>}{card.action && <Action action={card.action} secondary onDemoRequest={onDemoRequest} />}</div>
   </article>;
 }
 
@@ -35,7 +36,7 @@ function Section({ section, onDemoRequest }: { section: CampaignSection; onDemoR
   const copy = <>{section.kicker && <p className="campaign-kicker">{section.kicker}</p>}<h2 id={`${section.id}-heading`}>{section.title}</h2>{section.text && <p className="campaign-lead">{section.text}</p>}{section.note && <p className="campaign-note">{section.note}</p>}</>;
   const actions = <div className="campaign-actions">{section.action && <Action action={section.action} onDemoRequest={onDemoRequest} />}{section.secondaryAction && <Action action={section.secondaryAction} secondary onDemoRequest={onDemoRequest} />}</div>;
   return <section id={section.id} data-problem-id={section.problemId} className={`campaign-section campaign-${section.layout} tone-${section.tone || "light"}${interactive ? " has-switcher" : " has-split"}`} aria-labelledby={`${section.id}-heading`}>
-    <div className="campaign-container">{interactive ? <><div className="campaign-section-copy campaign-switcher-heading" data-reveal>{copy}</div><SceneSwitcher section={section} renderAction={(secondary, index) => { const action = secondary ? section.secondaryAction : section.cards?.[index || 0]?.action || section.action; return action ? <Action action={action} secondary={secondary} onDemoRequest={onDemoRequest} /> : null; }} /></> : <div className="campaign-split"><div className="campaign-section-copy" data-reveal>{copy}{(section.action || section.secondaryAction) && actions}{section.cards && <div className="campaign-compact-cards">{section.cards.map((card, index) => <Card key={card.title} card={card} number={index} onDemoRequest={onDemoRequest} />)}</div>}{section.faqs && <div className="campaign-faqs">{section.faqs.map(faq => <details key={faq.question}><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>)}</div>}</div><div className="campaign-section-visual" data-reveal>{visual}</div></div>}</div>
+    <div className="campaign-container">{interactive ? <><div className="campaign-section-copy campaign-switcher-heading" data-reveal>{copy}</div><SceneSwitcher section={section} renderAction={(secondary, index) => { const action = secondary ? section.secondaryAction : section.cards?.[index || 0]?.action || section.action; return action ? <Action action={action} secondary={secondary} onDemoRequest={onDemoRequest} /> : null; }} /></> : <div className="campaign-split"><div className="campaign-section-copy" data-reveal>{copy}{(section.action || section.secondaryAction) && actions}{section.cards && <div className="campaign-compact-cards">{section.cards.map((card, index) => <Card key={card.title} card={card} number={index} onDemoRequest={onDemoRequest} />)}</div>}{section.faqs && <div className="campaign-faqs">{section.faqs.map(faq => <details key={faq.question}><summary>{faq.question}<span aria-hidden="true">+</span></summary><p><OfferText text={faq.answer} /></p></details>)}</div>}</div><div className="campaign-section-visual" data-reveal>{visual}</div></div>}</div>
   </section>;
 }
 

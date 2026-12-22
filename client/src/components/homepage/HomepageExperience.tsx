@@ -1,3 +1,4 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import PerformanceImage from "@/components/PerformanceImage";
 import { AnimatePresence, motion, MotionConfig } from "framer-motion";
 import {
@@ -588,15 +589,17 @@ export default function HomepageExperience() {
                 <article className="hp-plan">
                   <p className="hp-plan-label">Individual</p>
                   <h3 className="hp-plan-price">
-                    $15<span>/month</span>
+                    <MonthlyPrice plan="individual" /><span>/month</span>
                   </h3>
+                  <p><OfferLabel /></p>
                   <p>Personal safety and connected alerts for you.</p>
                 </article>
                 <article className="hp-plan is-featured">
                   <p className="hp-plan-label">Family</p>
                   <h3 className="hp-plan-price">
-                    $30<span>/month</span>
+                    <MonthlyPrice plan="family" /><span>/month</span>
                   </h3>
+                  <p><OfferLabel /></p>
                   <p>Support for the people you care about.</p>
                 </article>
               </div>

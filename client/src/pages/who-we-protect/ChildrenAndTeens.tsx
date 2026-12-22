@@ -1,3 +1,4 @@
+import { OfferText } from "@/components/MonthlyPrice";
 import PerformanceImage from "@/components/PerformanceImage";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
@@ -28,7 +29,7 @@ const faqs = [
   },
   {
     q: "How much does MySentry cost for a family with teens?",
-    a: "The Family plan covers multiple family members at $30/month or $288/year. The Individual plan starts at $15/month. Both plans include any introductory offer displayed during enrollment. No hardware purchase is required.",
+    a: "The Family plan covers multiple family members at $20/month (regular $30/month; 33% off until December 31) or $288/year. The Individual plan starts at $10/month (regular $15/month; 33% off until December 31). Both plans include any introductory offer displayed during enrollment. No hardware purchase is required.",
   },
 ];
 
@@ -145,9 +146,7 @@ export default function ChildrenAndTeens() {
           </p>
           <div className="bg-[#f0f9f4] border-l-4 border-primary rounded-xl p-5 shadow-sm">
             <p className="text-sm font-bold text-primary uppercase tracking-wider mb-1">Quick Answer</p>
-            <p className="text-gray-700 leading-relaxed">
-              MySentry is a safety and health monitoring service for teens that combines crash detection, a panic button, fall detection, real-time GPS location sharing, and 24/7 professional monitoring in one service. Available features depend on supported phones and watches, setup, permissions and connectivity. Family plans start at $30/month with any introductory offer displayed during enrollment.
-            </p>
+            <p className="text-gray-700 leading-relaxed"><OfferText text={"MySentry is a safety and health monitoring service for teens that combines crash detection, a panic button, fall detection, real-time GPS location sharing, and 24/7 professional monitoring in one service. Available features depend on supported phones and watches, setup, permissions and connectivity. Family plans start at $20/month (regular $30/month; 33% off until December 31) with any introductory offer displayed during enrollment."} /></p>
           </div>
         </div>
       </section>
@@ -236,7 +235,7 @@ export default function ChildrenAndTeens() {
             {[
               { step: "1", title: "Download the app on your teen's phone", desc: "Available on iOS (iPhone) and Android. Pairs with Apple Watch (Series 7+) and Samsung Galaxy Watch (Watch 4+) for wrist-based alerts." },
               { step: "2", title: "Add parents as emergency contacts", desc: "Up to 3 emergency contacts. Each receives SMS, push notification, and email alerts with live GPS location during an emergency." },
-              { step: "3", title: "Choose a plan", desc: "Family plan from $30/month covers multiple family members. Individual plan from $15/month. Current offer terms and eligibility are shown during enrollment." },
+              { step: "3", title: "Choose a plan", desc: "Family plan from $20/month (regular $30/month; 33% off until December 31) covers multiple family members. Individual plan from $10/month (regular $15/month; 33% off until December 31). Current offer terms and eligibility are shown during enrollment." },
               { step: "4", title: "Crash detection and fall detection run automatically", desc: "No action needed from your teen. If a crash or fall is detected, MySentry alerts parents and the monitoring team immediately." },
             ].map((s, i) => (
               <div key={i} className="flex gap-6 items-start">
@@ -245,7 +244,7 @@ export default function ChildrenAndTeens() {
                 </div>
                 <div>
                   <h3 className="font-bold text-[#1a1a1a] text-lg mb-1">{s.title}</h3>
-                  <p className="text-gray-600 leading-relaxed">{s.desc}</p>
+                  <p className="text-gray-600 leading-relaxed"><OfferText text={s.desc} /></p>
                 </div>
               </div>
             ))}
@@ -275,7 +274,7 @@ export default function ChildrenAndTeens() {
               <tbody>
                 {comparisonRows.map((row, i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                    <td className="p-4 text-gray-700">{row.feature}</td>
+                    <td className="p-4 text-gray-700">{<OfferText text={row.feature} />}</td>
                     <td className="p-4 text-center">
                       {row.mysentry ? <span className="text-primary font-bold text-lg">✓</span> : <span className="text-gray-400 font-bold">✗</span>}
                     </td>
@@ -303,7 +302,7 @@ export default function ChildrenAndTeens() {
             {faqs.map((faq, i) => (
               <div key={i} className="border-b border-gray-100 pb-6">
                 <h3 className="font-bold text-[#1a1a1a] mb-2">{faq.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                <p className="text-gray-600 leading-relaxed"><OfferText text={faq.a} /></p>
               </div>
             ))}
           </div>
@@ -321,12 +320,12 @@ export default function ChildrenAndTeens() {
               { title: "Family Safety", href: "/families", desc: "Whole-family protection plan" },
               { title: "Life360 vs MySentry", href: "/compare/life360-vs-mysentry", desc: "Full feature comparison" },
               { title: "Personal Safety Service", href: "/personal-safety-app", desc: "The complete safety service overview" },
-              { title: "Pricing", href: "/pricing", desc: "Family plans from $30/month" },
+              { title: "Pricing", href: "/pricing", desc: "Family plans from $20/month (regular $30/month; 33% off until December 31)" },
             ].map((link, i) => (
               <Link key={i} href={link.href}>
                 <div className="bg-white rounded-xl p-4 border border-gray-100 hover:shadow-md transition-all cursor-pointer">
                   <p className="font-bold text-primary text-sm mb-1 flex items-center gap-1">{link.title} <ArrowRight className="w-3 h-3" /></p>
-                  <p className="text-gray-500 text-xs">{link.desc}</p>
+                  <p className="text-gray-500 text-xs">{<OfferText text={link.desc} />}</p>
                 </div>
               </Link>
             ))}

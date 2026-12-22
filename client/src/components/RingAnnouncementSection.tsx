@@ -1,3 +1,4 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import PerformanceImage from "@/components/PerformanceImage";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
@@ -97,7 +98,7 @@ export default function RingAnnouncementSection() {
 
             {/* Offer Line  -  Save 67% has glow pulse */}
             <div className="inline-flex flex-wrap items-center gap-3 bg-gradient-to-r from-primary/5 to-transparent border border-primary/20 rounded-2xl px-5 py-3 mb-8 shadow-sm">
-              <span className="text-sm text-gray-500 line-through">Regular price: $15/month</span>
+              <span className="text-sm text-primary">Individual: <MonthlyPrice plan="individual" />/month. <OfferLabel /></span>
               <span className="w-px h-4 bg-gray-200 hidden sm:block" />
               <span className="text-sm font-bold text-primary">Ring Appstore: $4.99/month</span>
               <span className="w-px h-4 bg-gray-200 hidden sm:block" />
