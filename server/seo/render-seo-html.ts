@@ -7,6 +7,7 @@ import { HOW_IT_WORKS_V14_HTML } from "../../shared/how-it-works-v14";
 import { NURSES_V15_HTML } from "../../shared/nurses-v15";
 import { SENIORS_V6_HTML } from "../../shared/seniors-v6";
 import { FAMILY_V4_HTML } from "../../shared/family-v4";
+import { FAMILY_GPS_FEATURE_HTML, FAMILY_GPS_FAQS } from "../../shared/family-gps";
 import { monthlyPricingSummaryHtml, withCurrentMonthlyArticlePrices } from "../../shared/monthly-pricing-html";
 
 const SITE_ORIGIN = "https://mysentry.ai";
@@ -147,6 +148,10 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
     });
   }
 
+  if (meta.canonicalPath === "/features/family-gps") {
+    schemas.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAMILY_GPS_FAQS.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) });
+  }
+
   if (meta.routeType === "article") {
     schemas.push({
       "@context": "https://schema.org",
@@ -169,6 +174,9 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
 }
 
 function buildFallback(meta: ResolvedMeta): string {
+  if (meta.canonicalPath === "/features/family-gps") {
+    return `<main id="ssr-content" data-ssr-fallback="true">${FAMILY_GPS_FEATURE_HTML}</main>`;
+  }
   if (["/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) {
     return `<main id="ssr-content" data-ssr-fallback="true" class="family-v4">${FAMILY_V4_HTML}</main>`;
   }

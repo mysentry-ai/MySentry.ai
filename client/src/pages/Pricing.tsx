@@ -536,8 +536,8 @@ export default function Pricing() {
               <div className="py-6 border-t border-b border-[#E2E8F0] flex flex-col gap-3 mb-6">
                 {features.map((feat, i) => (
                   <div key={i} className="flex items-start gap-3 text-sm font-medium text-[#334155]">
-                    <Check className="w-4 h-4 text-[#255044] mt-0.5 shrink-0" />
-                    <span>{feat}</span>
+                    {feat === "Family GPS on the Family Plan" && coverage === "individual" ? <X className="w-4 h-4 text-[#64748B] mt-0.5 shrink-0" /> : <Check className="w-4 h-4 text-[#255044] mt-0.5 shrink-0" />}
+                    {feat === "Family GPS on the Family Plan" ? <a className="underline underline-offset-4" href="/features/family-gps">{coverage === "family" ? "Family GPS included with the Family Plan" : "Family GPS requires the Family Plan"}</a> : <span>{feat}</span>}
                   </div>
                 ))}
               </div>
@@ -580,6 +580,8 @@ export default function Pricing() {
           <a className="rounded-xl bg-[#004F7B] text-white px-6 py-4 font-bold text-center" href="https://ring.com/appstore/mysentry?q=mysen">Explore Ring offer</a>
         </div>
       </section>
+
+      <section className="container py-10" aria-labelledby="pricing-gps-faq"><h2 id="pricing-gps-faq" className="text-2xl font-bold text-[#004F7B] mb-5">Family GPS and your plan</h2><details className="rounded-xl border p-5"><summary className="min-h-11 cursor-pointer font-bold">Which plan includes Family GPS?</summary><p className="mt-4 text-[#334155]">Family GPS requires the Family Plan, for you plus up to 5 loved ones, 6 people total. Only the Family Admin manages shared zones and assignments. An assigned child's available location is shared automatically, subject to phone permissions and connectivity. Detected place crossings do not activate Panic, emergency dispatch, monitoring or Ring cameras.</p><a className="inline-block py-3 text-[#004F7B] font-bold underline" href="/features/family-gps">See Family GPS setup and permissions ↗</a></details></section>
 
       {/* Demo Modal (for "Get Offer") */}
       <EmployerDemoModal

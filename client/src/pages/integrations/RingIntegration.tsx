@@ -111,12 +111,12 @@ const page: CampaignPageData = {
         },
         {
           title: "Family GPS",
-          text: "See the last reported location and update time for a family member under the supported Family Plan permissions. A location update is not proof of safety and does not start an emergency response.",
-          note: "GPS does not trigger Panic, 911, professional monitoring or Ring. Review account permissions, settings and connectivity together.",
-          image: familyPhoto,
+          text: "On the Family Plan, your Admin creates shared zones and assigns members. See available family locations and detected arrivals or departures. A location update is not proof of safety and does not start an emergency response.",
+          note: "Assigned children share available location automatically, subject to phone permissions and connectivity. GPS does not trigger Panic, 911, professional monitoring or Ring.",
+          image: { src: "/family-gps-homezone-960.cd859cea37e9.webp", width: 960, height: 1144, kind: "mockup", alt: "Supplied Family GPS mockup with saved zones and an example arrival notification", caption: "Supplied app mockup. Example account; addresses redacted." },
           action: {
-            label: "Review family safety features",
-            href: "/use-cases/family-safety-app",
+            label: "Explore Family GPS",
+            href: "/features/family-gps",
           },
         },
       ],

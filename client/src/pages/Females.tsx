@@ -113,12 +113,12 @@ export default function Females() {
     {
       number: "04",
       icon: MapPin,
-      title: "Family GPS with sharing choices",
-      description: "Choose how to share permitted location with loved ones. Family GPS depends on permissions and connection, not constant surveillance.",
-      image: "/images/family-hero-base.jpg",
-      alt: "Parents and children smiling together while looking at a phone",
-      href: "/guides/family-safety-without-constant-tracking",
-      linkText: "Plan Family Sharing"
+      title: "Family GPS for familiar places",
+      description: "On the Family Plan, your Admin creates zones and assigns members. See available locations and detected arrivals or departures. Phone permissions and connectivity apply; GPS does not start emergency monitoring.",
+      image: "/family-gps-homezone-960.cd859cea37e9.webp",
+      alt: "Supplied Family GPS mockup showing saved zones and an example arrival alert; addresses redacted",
+      href: "/features/family-gps",
+      linkText: "Explore Family GPS"
     }
   ];
 
@@ -211,8 +211,9 @@ export default function Females() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="women-feature-card"
                 >
-                  <div className="women-feature-image">
-                    <img src={feature.image} alt={feature.alt} width="612" height="408" loading="lazy" />
+                  <div className={`women-feature-image${feature.href === "/features/family-gps" ? " women-gps-image" : ""}`}>
+                    <img src={feature.image} alt={feature.alt} width={feature.href === "/features/family-gps" ? 960 : 612} height={feature.href === "/features/family-gps" ? 1144 : 408} loading="lazy" decoding="async" />
+                    {feature.href === "/features/family-gps" && <small>Supplied app mockup. Example account; addresses redacted.</small>}
                     <span className="women-feature-number"><feature.icon aria-hidden="true" /> {feature.number}</span>
                   </div>
                   <div className="women-feature-copy">
