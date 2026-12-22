@@ -62,7 +62,8 @@ describe("health-first Features and complete service positioning", () => {
     expect(home).toContain("Never Face an"); expect(home).toContain("Emergency Alone.");
     expect(home).toContain('data-family-gps="home"');
     expect(home).toContain("family-gps.20261220.0c163d0c4f5c.css");
-    expect(home).toContain("Family $30/month or $288/year");
+    expect(home).toContain('Family <del class="mysentry-regular-price">$30</del> <span class="mysentry-sale-price">$20</span>/month or $288/year');
+    expect(home).toContain("33% off until December 31");
     expect(home).toContain("Product UI illustration, not an app screenshot");
   });
   it("keeps the Dockerfile and exact historical Ring announcement byte-identical", () => {

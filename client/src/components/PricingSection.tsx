@@ -1,3 +1,5 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { PROMOTIONAL_MONTHLY } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Users } from "lucide-react";
 import { useState } from "react";
@@ -9,11 +11,11 @@ export default function PricingSection() {
   const [employeeCount, setEmployeeCount] = useState(50);
 
   // Pricing Constants - Updated
-  const individualMonthly = 15;
+  const individualMonthly = PROMOTIONAL_MONTHLY.individual;
   const individualYearlyTotal = 144; // 20% off from $180 ($15 x 12)
   const individualYearlySavings = 36;
   
-  const familyMonthly = 30;
+  const familyMonthly = PROMOTIONAL_MONTHLY.family;
   const familyYearlyTotal = 288; // 20% off from $360 ($30 x 12)
   const familyYearlySavings = 72;
 
@@ -148,10 +150,12 @@ export default function PricingSection() {
               <h3 className="text-2xl font-bold text-[#1a1a1a] mb-2">{plan.name}</h3>
               
               <div className="flex items-baseline gap-1 mb-1">
-                <span className="text-4xl font-bold text-[#1a1a1a]">{plan.price}</span>
+                <span className="text-4xl font-bold text-[#1a1a1a]">{!isAnnual && !plan.isEmployer ? <MonthlyPrice plan={plan.name === "Family" ? "family" : "individual"} /> : plan.price}</span>
                 <span className="text-gray-500 font-medium">{plan.period}</span>
               </div>
               <p className={`text-sm font-medium mb-4 ${isAnnual && !plan.isEmployer ? "text-[#66d48f]" : "text-gray-400"}`}>{plan.billing}</p>
+
+              {!isAnnual && !plan.isEmployer && <p className="text-[#004F7B] mb-3"><OfferLabel /></p>}
 
               {/* Family Note */}
               {plan.familyNote && (

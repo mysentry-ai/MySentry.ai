@@ -1,3 +1,5 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { PROMOTIONAL_MONTHLY } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { Check, X, Shield, Zap, Users, Building2, Heart, AlertTriangle, Lock } from "lucide-react";
 import HeroSection from "@/components/HeroSection";
@@ -21,11 +23,11 @@ export default function Pricing() {
   // Individual: $15/mo (Monthly) or $144/yr (Yearly - 20% off, save $36)
   // Family (up to 6): $30/mo (Monthly) or $288/yr (Yearly - 20% off, save $72)
   
-  const individualMonthly = 15.00;
+  const individualMonthly = PROMOTIONAL_MONTHLY.individual;
   const individualYearlyTotal = 144.00; // 20% off from $180
   const individualYearlySavings = 36.00;
 
-  const familyMonthly = 30.00;
+  const familyMonthly = PROMOTIONAL_MONTHLY.family;
   const familyYearlyTotal = 288.00; // 20% off from $360
   const familyYearlySavings = 72.00;
 
@@ -329,7 +331,7 @@ export default function Pricing() {
                     {!plan.comingSoon ? (
                       <>
                         <span className="text-5xl font-bold text-[#1a1a1a]">
-                          ${isAnnual ? plan.annualPrice : plan.price}
+                          {!isAnnual && plan.id === "complete" ? <MonthlyPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
                         </span>
                         <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/mo'}</span>
                       </>
@@ -338,6 +340,7 @@ export default function Pricing() {
                     )}
                   </div>
                   
+                  {!plan.comingSoon && !isAnnual && <p className="text-[#004F7B]"><OfferLabel /></p>}
                   {!plan.comingSoon && isAnnual && plan.yearlySavings && (
                     <p className="text-sm text-green-600 font-medium">
                       Save ${plan.yearlySavings.toFixed(0)} with annual billing

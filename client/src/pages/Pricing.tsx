@@ -1,3 +1,5 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { REGULAR_MONTHLY, PROMOTIONAL_MONTHLY } from "@shared/monthly-pricing";
 import { useState, useCallback, useMemo, useEffect, useRef } from "react";
 import { User, Users, Shield, HeartPulse, Calendar, CalendarCheck, Building2, Check, X, Loader2 } from "lucide-react";
 import Layout from "@/components/Layout";
@@ -16,9 +18,9 @@ import { trackLeadEvent } from "@/lib/metaPixel";
 
 /* ─── Pricing Data ─── */
 const PRICING = {
-  individual_monthly: 15,   // $15 per license per month
-  family_monthly: 30,       // $30 per license per month
-  // Yearly = monthly × 12 × 0.8 (20% discount)
+  individual_monthly: PROMOTIONAL_MONTHLY.individual,
+  family_monthly: PROMOTIONAL_MONTHLY.family,
+  // Annual prices remain unchanged and are based on regular monthly prices.
   individual_yearly: 15 * 12 * 0.8,   // $144 per license per year
   family_yearly: 30 * 12 * 0.8,       // $288 per license per year
 };
@@ -287,7 +289,7 @@ export default function Pricing() {
     const numLicenses = mode === "b2b" ? licenses : 1;
 
     if (billing === "monthly") {
-      // Monthly: Individual = 15 × licenses, Family = 30 × licenses
+      // December monthly offer: Individual = 10 × licenses, Family = 20 × licenses.
       const perLicense = coverage === "individual" ? PRICING.individual_monthly : PRICING.family_monthly;
       const total = perLicense * numLicenses;
       return {
@@ -299,7 +301,7 @@ export default function Pricing() {
     } else {
       // Yearly: Individual = 15 × 12 × 0.8 × licenses ($144), Family = 30 × 12 × 0.8 × licenses ($288)
       const yearlyPerLicense = coverage === "individual" ? PRICING.individual_yearly : PRICING.family_yearly;
-      const monthlyPerLicense = coverage === "individual" ? PRICING.individual_monthly : PRICING.family_monthly;
+      const monthlyPerLicense = REGULAR_MONTHLY[coverage];
       const total = yearlyPerLicense * numLicenses;
       const monthlyEquiv = total / 12;
       const savings = (monthlyPerLicense * 12 * numLicenses) - total;
@@ -369,7 +371,7 @@ export default function Pricing() {
           Health first. One safety plan for your people.
         </h1>
         <p className="text-lg md:text-xl text-[#475569] font-medium max-w-[600px] mx-auto mb-8">
-          Individual $15/month or $144/year. Family $30/month or $288/year. 24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.
+          Individual <MonthlyPrice plan="individual" />/month or $144/year. Family <MonthlyPrice plan="family" />/month or $288/year. <OfferLabel />. 24/7 professional monitoring included in all paid plans. 7-day free trial, cancel anytime.
         </p>
         <a href="/download" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#004F7B] text-white font-bold px-6 py-3 mb-7">Start 7-Day Free Trial</a>
         <img src="/homepage-v14.20261203/family-relaxing-together-at-home.webp" alt="Family spending time together at home" width="720" height="358" decoding="async" className="w-full max-w-[720px] mx-auto rounded-3xl mb-8 object-cover" />
@@ -504,7 +506,7 @@ export default function Pricing() {
                   onClick={() => setBilling("yearly")}
                   icon={<CalendarCheck className="w-6 h-6 text-[#2E7D6F]" />}
                   title="Yearly"
-                  description="Save more with annual billing."
+                  description="Annual pricing: 20% off regular monthly rates."
                   badge={<span className="absolute -top-2.5 right-4 bg-[#0F172A] text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Save 20%</span>}
                 />
               </div>
@@ -522,13 +524,14 @@ export default function Pricing() {
 
               {/* Price */}
               <div className="mb-6">
-                <div className="text-5xl md:text-[56px] font-extrabold text-[#0F172A] leading-none tracking-tighter">
-                  {formatMoney(calculated.displayPrice)}
+                <div className={cn("font-extrabold text-[#0F172A] leading-none tracking-tighter", mode === "b2b" && calculated.displayPrice >= 10000 ? "text-[32px] md:text-[48px]" : "text-5xl md:text-[56px]")}>
+                  {billing === "monthly" ? <MonthlyPrice plan={coverage} licenses={mode === "b2b" ? licenses : 1} precision /> : formatMoney(calculated.displayPrice)}
                 </div>
                 {calculated.costPerUser && (
                   <div className="text-sm font-bold text-[#255044] mt-1">{calculated.costPerUser}</div>
                 )}
                 <div className="text-[15px] text-[#64748B] font-medium mt-2">{calculated.cycleLabel}</div>
+                {billing === "monthly" && <OfferLabel className="block mt-2 text-[#004F7B]" />}
               </div>
 
               {/* Features */}
@@ -544,7 +547,7 @@ export default function Pricing() {
               {/* Savings Row */}
               {billing === "yearly" && calculated.savings > 0 && (
                 <div className="flex justify-between text-[15px] font-bold text-[#166534] bg-[#DCFCE7] px-4 py-3 rounded-xl mb-6">
-                  <span>Yearly Savings</span>
+                  <span>Savings vs. regular monthly rates</span>
                   <span>{formatMoney(calculated.savings)}</span>
                 </div>
               )}

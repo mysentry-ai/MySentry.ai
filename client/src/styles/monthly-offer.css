@@ -1,0 +1,9 @@
+/* December monthly offer. Inherit surrounding brand colors, including white on dark CTAs. */
+.mysentry-monthly-price { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .16em; max-width: 100%; }
+.mysentry-regular-price { text-decoration: line-through !important; font-size: max(.65em, 12px) !important; font-weight: 600; color: inherit; }
+.mysentry-sale-price { font-size: inherit !important; font-weight: 800; color: inherit; }
+.mysentry-offer-label { display: inline-block; max-width: 100%; font-size: 13px !important; line-height: 1.5 !important; font-weight: 700; letter-spacing: normal; color: inherit; white-space: normal; }
+.price .mysentry-regular-price { margin-right: .16em; font-size: 28px !important; }
+.price [hidden] { display: none !important; }
+#ibill, #fbill { font-size: 13px !important; line-height: 1.5 !important; }
+.women-price .mysentry-monthly-price, .hp-plan-price .mysentry-monthly-price { font-size: inherit !important; }

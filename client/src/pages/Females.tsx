@@ -1,3 +1,4 @@
+import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -302,11 +303,11 @@ export default function Females() {
                 <LabelText className="women-eyebrow">For you, or you and your people</LabelText>
                 <h2 id="women-plans-heading">Your next outing, with a plan.</h2>
                 <div className="women-plan-options">
-                  <div><h3>Individual</h3><p className="women-price">$15<span>/month</span></p><p>or $144/year</p><p>For you.</p></div>
-                  <div><h3>Family</h3><p className="women-price">$30<span>/month</span></p><p>or $288/year</p><p>You plus up to 5 loved ones, 6 people total.</p></div>
+                  <div><h3>Individual</h3><p className="women-price"><MonthlyPrice plan="individual" /><span>/month</span></p><p>or $144/year</p><p>For you.</p></div>
+                  <div><h3>Family</h3><p className="women-price"><MonthlyPrice plan="family" /><span>/month</span></p><p>or $288/year</p><p>You plus up to 5 loved ones, 6 people total.</p></div>
                 </div>
                 <p className="women-plan-included"><CheckCircle2 aria-hidden="true" /> 24/7 professional monitoring included in all paid plans.</p>
-                <p className="women-trial-note">7-day free trial. Cancel anytime.</p>
+                <p className="women-trial-note"><OfferLabel />. 7-day free trial. Cancel anytime.</p>
                 <Link href="/download" className="women-trial-link"><Button className="women-trial-button">Start 7-Day Free Trial <ArrowRight aria-hidden="true" /></Button></Link>
                 <Link href="/pricing#pricing-plans" className="women-plan-details">Compare plan details</Link>
                 <p className="women-limit">Feature availability depends on supported devices, region, connectivity, and permissions. Ring's $4.99/month per device is a separate Ring offer, not MySentry service-plan pricing.</p>
