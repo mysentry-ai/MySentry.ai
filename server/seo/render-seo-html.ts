@@ -206,7 +206,7 @@ function buildFallback(meta: ResolvedMeta): string {
     <article>
       <h1>${heading}</h1>
       <p>${summary}</p>
-      ${["/pricing", "/pricing-legacy"].includes(meta.canonicalPath) ? monthlyPricingSummaryHtml() : ""}
+      ${["/pricing", "/pricing-legacy", "/females", "/use-cases/safety-app-for-women", "/integrations/ring"].includes(meta.canonicalPath) || (meta.routeType === "article" && meta.found) ? monthlyPricingSummaryHtml() : ""}
       ${articleBody}
       ${meta.found ? '<a href="/pricing">Review Plans</a>' : '<a href="/">Return to MySentry</a>'}
     </article>

@@ -7,3 +7,22 @@
 .price [hidden] { display: none !important; }
 #ibill, #fbill { font-size: 13px !important; line-height: 1.5 !important; }
 .women-price .mysentry-monthly-price, .hp-plan-price .mysentry-monthly-price { font-size: inherit !important; }
+
+/* Yearly display prices and compact, cycle-specific plan offers. */
+.mysentry-annual-price { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .16em; max-width: 100%; font-size: inherit !important; line-height: inherit !important; color: inherit; }
+.mysentry-annual-regular, .mysentry-annual-sale { color: inherit; }
+.pricing .price .mysentry-monthly-price, .pricing .price .mysentry-annual-price { font-size: 55px !important; letter-spacing: -.065em; color: var(--blue, #004f7b); }
+.pricing .price .mysentry-sale-price { color: var(--blue, #004f7b); }
+.mysentry-pricing-offer { display: grid; gap: 6px; min-width: 0; max-width: 100%; margin: 14px 0; padding: 12px 14px; border: 1px solid #bfd6e1; border-radius: 12px; background: #eef6fa !important; color: #073651 !important; text-align: left !important; font-size: 15px !important; line-height: 1.5 !important; letter-spacing: normal !important; }
+.mysentry-pricing-offer p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 0 !important; padding: 0; max-width: 100%; color: inherit !important; font-size: 15px !important; line-height: 1.5 !important; letter-spacing: normal !important; }
+.mysentry-pricing-offer b, .mysentry-pricing-offer p > span, .mysentry-pricing-offer .mysentry-monthly-price, .mysentry-pricing-offer .mysentry-annual-price { color: inherit !important; font-size: inherit !important; line-height: inherit !important; letter-spacing: normal !important; }
+.mysentry-pricing-offer .mysentry-regular-price { color: inherit !important; font-size: 13px !important; }
+.mysentry-pricing-offer a { justify-self: start; color: #073651 !important; font-size: 14px !important; line-height: 1.5 !important; text-decoration: underline; text-underline-offset: 2px; }
+/* Template rules use !important; scope the compact font overrides to these offers. */
+:is(.family-v4, .seniors-v6, .nurses-v15, .hiw-v14, #hero, #pricing) .mysentry-pricing-offer p { margin: 0 !important; font-size: 15px !important; line-height: 1.5 !important; color: #073651 !important; }
+:is(.family-v4, .seniors-v6, .nurses-v15, .hiw-v14, #hero, #pricing) .mysentry-pricing-offer b, :is(.family-v4, .seniors-v6, .nurses-v15, .hiw-v14, #hero, #pricing) .mysentry-pricing-offer p span { font-size: inherit !important; line-height: inherit !important; color: #073651 !important; letter-spacing: normal !important; }
+:is(.family-v4, .seniors-v6, .nurses-v15, .hiw-v14, #hero, #pricing) .mysentry-pricing-offer .mysentry-regular-price { font-size: 13px !important; color: #073651 !important; }
+@media (max-width: 480px) {
+  .mysentry-pricing-offer { padding: 10px 12px; }
+  .mysentry-pricing-offer p, :is(.family-v4, .seniors-v6, .nurses-v15, .hiw-v14, #hero, #pricing) .mysentry-pricing-offer p { font-size: 14px !important; }
+}

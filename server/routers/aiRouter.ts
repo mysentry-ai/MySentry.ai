@@ -17,7 +17,7 @@ Key facts about MySentry:
 - "Responding To" group: people who are monitoring you
 - Automated Call: hands-free emergency escalation
 - Works with Apple Watch Series 6+ and Samsung Galaxy Watch 6+
-- Plans: Individual $10/month (regular $15/month), Family $20/month (regular $30/month), 33% off until December 31, 2026. Annual Individual $144/year and Family $288/year remain unchanged. Family is you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring included in all paid plans. Ring $4.99/month per device is a separate offer. Refer to mysentry.ai/pricing for current terms.
+- Plans: Individual $10/month (regular $15/month), Family $20/month (regular $30/month). Monthly: 33% off until December 31, 2026. Annual Individual $120/year (regular $144/year) and Family $240/year (regular $288/year). Family is you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring included in all paid plans. Ring $4.99/month per device is a separate offer. Refer to mysentry.ai/pricing for current terms.
 - Current offer terms and eligibility are shown during enrollment
 - Onboarding: download app, create account, choose plan, add emergency contacts, pair watch, enable monitoring, test PANIC button
 

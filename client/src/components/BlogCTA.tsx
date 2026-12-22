@@ -1,4 +1,4 @@
-import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import React from 'react';
 import { Link } from 'wouter';
 
@@ -10,10 +10,10 @@ const BlogCTA = () => {
           Experience True <br className="hidden md:block" /> Peace of Mind
         </h3>
         <p className="text-white/90 mb-10 max-w-xl mx-auto text-lg font-light leading-relaxed">
-          Individual <MonthlyPrice plan="individual" />/month. Family <MonthlyPrice plan="family" />/month for you plus up to 5 loved ones, 6 people total. <OfferLabel />. 24/7 professional monitoring is included in all paid plans.
+          Individual <MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year. Family <MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year for you plus up to 5 loved ones, 6 people total. <OfferLabel />. 24/7 professional monitoring is included in all paid plans.
         </p>
         <Link 
-          href="/pricing#pricing-plans" 
+          href="/pricing#pricing-plans"
           className="inline-block bg-[#6AD990] text-[#0b2f4f] px-10 py-5 rounded-full font-bold text-sm uppercase tracking-widest hover:bg-[#5BC880] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
         >
           Review Plans and Pricing

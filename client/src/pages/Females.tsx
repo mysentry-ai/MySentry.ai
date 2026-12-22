@@ -1,4 +1,4 @@
-import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { AnnualPrice, MonthlyPrice, OfferLabel, PricingOfferBanner } from "@/components/MonthlyPrice";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -8,6 +8,7 @@ import { Link } from "wouter";
 import { Activity, ArrowRight, Car, CheckCircle2, Clock, Download, Heart, MapPin, Play, Shield, Users } from "lucide-react";
 import ExpandableCarousel, { CarouselItem } from "@/components/ExpandableCarousel";
 import { motion } from "framer-motion";
+import { trackLeadEvent } from "@/lib/metaPixel";
 import "./women-health-first.css";
 
 export default function Females() {
@@ -141,7 +142,14 @@ export default function Females() {
           imageAlt="Woman smiling as she checks her smartwatch after a run"
           ctaText="Start 7-Day Free Trial"
           ctaLink="/download"
-        />
+        >
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Link href="/download" onClick={trackLeadEvent} className="bg-primary text-white hover:bg-primary/90 font-bold uppercase tracking-wider rounded-full px-10 h-16 text-lg transition-all hover:scale-105 shadow-xl flex items-center justify-center">
+              Start 7-Day Free Trial
+            </Link>
+          </div>
+          <PricingOfferBanner className="mt-6" />
+        </HeroSection>
 
         <section className="women-section women-problems" aria-labelledby="women-problems-heading">
           <div className="container">
@@ -303,8 +311,8 @@ export default function Females() {
                 <LabelText className="women-eyebrow">For you, or you and your people</LabelText>
                 <h2 id="women-plans-heading">Your next outing, with a plan.</h2>
                 <div className="women-plan-options">
-                  <div><h3>Individual</h3><p className="women-price"><MonthlyPrice plan="individual" /><span>/month</span></p><p>or $144/year</p><p>For you.</p></div>
-                  <div><h3>Family</h3><p className="women-price"><MonthlyPrice plan="family" /><span>/month</span></p><p>or $288/year</p><p>You plus up to 5 loved ones, 6 people total.</p></div>
+                  <div><h3>Individual</h3><p className="women-price"><MonthlyPrice plan="individual" /><span>/month</span></p><p>or <AnnualPrice plan="individual" />/year</p><p>For you.</p></div>
+                  <div><h3>Family</h3><p className="women-price"><MonthlyPrice plan="family" /><span>/month</span></p><p>or <AnnualPrice plan="family" />/year</p><p>You plus up to 5 loved ones, 6 people total.</p></div>
                 </div>
                 <p className="women-plan-included"><CheckCircle2 aria-hidden="true" /> 24/7 professional monitoring included in all paid plans.</p>
                 <p className="women-trial-note"><OfferLabel />. 7-day free trial. Cancel anytime.</p>
