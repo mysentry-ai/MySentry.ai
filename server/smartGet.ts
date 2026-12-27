@@ -23,7 +23,7 @@ export const SMART_GET_HTML = `<!doctype html>
 <body>
 <main class="get-card" data-smart-get aria-labelledby="get-heading">
 <div>
-<img class="get-logo" src="/performance-art/mysentry-logo-tagline-b866a0e6-528.f7fc1ea01b1f3a6f.webp" alt="MySentry. Live Safe. Stay Healthy." width="528" height="180" decoding="async" fetchpriority="high">
+<img class="get-logo" src="/brand/mysentry-logo-tagline-display.192c2c528e82.webp" alt="MySentry. Live Safe. Stay Healthy." width="704" height="406" decoding="async" fetchpriority="high">
 <p class="get-eyebrow">Your health. Your people.</p>
 <h1 id="get-heading">Health first.<br><span>Your people connected.</span></h1>
 <p class="get-intro">Keep supported critical health readings, personal safety alerts and trusted contacts in one MySentry service. Choose your phone's store to get started.</p>

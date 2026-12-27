@@ -29,7 +29,7 @@ export default function AdminLogin({ onLogin, error, isLoading }: AdminLoginProp
         <div className="absolute bottom-20 right-20 w-48 h-48 bg-[#004F7B]/10 rounded-full blur-3xl" />
         
         <div className="relative z-10 text-center max-w-md">
-          <img src="/favicon.svg" alt="MySentry" className="w-16 h-16 mx-auto mb-6" />
+          <img src="/brand/mysentry-logo-tagline-display.192c2c528e82.webp" alt="MySentry" width="704" height="406" className="w-56 h-auto mx-auto mb-6" />
           <h1 className="text-3xl font-bold text-[#232020] mb-3">MySentry Blog CMS</h1>
           <p className="text-[#5C5C5C] text-lg leading-relaxed">
             Create, manage, and publish blog content with AI-powered tools and SEO optimization.
@@ -42,7 +42,7 @@ export default function AdminLogin({ onLogin, error, isLoading }: AdminLoginProp
         <div className="w-full max-w-sm">
           {/* Mobile logo */}
           <div className="lg:hidden flex items-center justify-center gap-3 mb-8">
-            <img src="/favicon.svg" alt="MySentry" className="w-10 h-10" />
+            <img src="/brand/mysentry-logo-tagline-display.192c2c528e82.webp" alt="MySentry" width="704" height="406" className="w-36 h-auto" />
             <span className="text-xl font-bold text-[#232020]">Blog CMS</span>
           </div>
 

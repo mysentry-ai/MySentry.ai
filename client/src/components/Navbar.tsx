@@ -20,13 +20,18 @@ export default function Navbar() {
     const header = shell.querySelector<HTMLElement>(".site-header")!;
     const banner = shell.querySelector<HTMLElement>(".topbar")!;
     const measure = () => {
+      const headerHeight = header.getBoundingClientRect().height;
       shell.style.setProperty(
         "--public-header-height",
-        `${header.getBoundingClientRect().height}px`
+        `${headerHeight}px`
       );
-      // Existing pages already reserve their fixed-header space in their hero.
-      // Add only the banner height, rather than doubling that page offset.
-      shell.style.height = `${banner.getBoundingClientRect().height}px`;
+      // Existing heroes reserve the previous header height. Add only the new
+      // logo's extra clearance, preserving the original page spacing below it.
+      const previousHeaderHeight = window.matchMedia("(max-width: 740px)").matches
+        ? 74
+        : window.matchMedia("(max-width: 1279px)").matches ? 78 : 93;
+      const logoHeightDelta = Math.max(0, headerHeight - previousHeaderHeight);
+      shell.style.height = `${banner.getBoundingClientRect().height + logoHeightDelta}px`;
     };
     measure();
     const observer = new ResizeObserver(measure);

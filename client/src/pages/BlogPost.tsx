@@ -205,7 +205,7 @@ const BlogPost = () => {
               url: "https://mysentry.ai",
               logo: {
                 "@type": "ImageObject",
-                url: "https://mysentry.ai/mysentry-logo.svg"
+                url: "https://mysentry.ai/brand/mysentry-logo-tagline.326aee005a17.png"
               }
             },
             mainEntityOfPage: {

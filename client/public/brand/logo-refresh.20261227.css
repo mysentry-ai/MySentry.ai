@@ -1,0 +1,33 @@
+/* Supplied MySentry logo only. Preserve the full mark and readable tagline. */
+.public-shell.public-shell-header {
+  --public-shell-header-height: 144px;
+}
+:root:root {
+  --v14-header-height: 144px;
+}
+.public-shell #siteHeader.site-header {
+  --nav-header-height: var(--public-shell-header-height);
+  height: var(--nav-header-height);
+}
+.public-shell #siteHeader.site-header .header-inner .brand {
+  width: 220px;
+}
+.public-shell #siteHeader.site-header .header-inner .brand img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 704 / 406;
+  object-fit: contain;
+}
+.public-shell .site-footer .footer-brand img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 704 / 406;
+  object-fit: contain;
+}
+@media (max-width: 380px) {
+  .public-shell.public-shell-header { --public-shell-header-height: 112px; }
+  :root:root { --v14-header-height: 112px; }
+}
