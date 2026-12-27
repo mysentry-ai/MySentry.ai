@@ -150,8 +150,8 @@ export default function AdminLayout() {
         {/* Logo area */}
         <div className="h-16 px-5 flex items-center border-b border-white/10">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
-              <img src="/favicon.svg" alt="MySentry" className="w-5 h-5" />
+            <div className="w-24 bg-white rounded-lg flex items-center justify-center">
+              <img src="/brand/mysentry-logo-tagline-display.192c2c528e82.webp" alt="MySentry" width="704" height="406" className="w-24 h-auto" />
             </div>
             <div>
               <span className="font-bold text-white text-sm">MySentry</span>

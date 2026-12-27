@@ -98,7 +98,7 @@ export default function SEO({
     "@id": "https://mysentry.ai/#organization",
     name: "MySentry",
     url: "https://mysentry.ai",
-    logo: "https://mysentry.ai/favicon.svg",
+    logo: "https://mysentry.ai/brand/mysentry-logo-tagline.326aee005a17.png",
     description:
       "Personal safety and wellness support with panic alerts, supported-device safety signals, emergency contacts, and professional monitoring options.",
     sameAs: [

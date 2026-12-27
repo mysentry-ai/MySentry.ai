@@ -106,7 +106,7 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
       "@id": `${SITE_ORIGIN}/#organization`,
       name: SITE_NAME,
       url: SITE_ORIGIN,
-      logo: `${SITE_ORIGIN}/favicon.svg`,
+      logo: `${SITE_ORIGIN}/brand/mysentry-logo-tagline.326aee005a17.png`,
       sameAs: [
         "https://www.facebook.com/MySentryAi",
         "https://www.instagram.com/mysentry.ai/",
