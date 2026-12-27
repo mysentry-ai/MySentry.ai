@@ -1,5 +1,6 @@
 import { Express } from "express";
 import { isHeldBlogSlug } from "../shared/seo/content-governance";
+import { isNoindexPath } from "../shared/seo/indexability";
 import { listPublicBlogs } from "./publicBlogResolver";
 import {
   CANONICAL_REDIRECTS,
@@ -155,7 +156,7 @@ export function registerSitemapRoutes(app: Express) {
 
   // ── Pages Sitemap (static pages) ──
   app.get("/sitemap_pages.xml", (_req, res) => {
-    const urls = STATIC_PAGES.map(
+    const urls = STATIC_PAGES.filter(page => !isNoindexPath(page.url)).map(
       (page) => `  <url>
     <loc>${BASE_URL}${escapeXml(page.url)}</loc>
     <changefreq>${page.changefreq}</changefreq>
