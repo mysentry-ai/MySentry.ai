@@ -1,4 +1,15 @@
 import partners from "./partners";
 import monitoring from "./monitoring";
+import health from "./health";
+import panic from "./panic";
+import fall from "./fall";
+import crash from "./crash";
+import females from "./females";
+import ring from "./ring";
+import features from "./features";
 import { renderApprovedPage } from "./template";
-export const APPROVED_PAGE_HTML: Record<string, string> = Object.fromEntries([partners, monitoring].map(page => [page.path, renderApprovedPage(page)]));
+
+export const APPROVED_PAGE_HTML: Record<string, string> = Object.fromEntries(
+  [partners, monitoring, health, panic, fall, crash, females, ring, features]
+    .map(page => [page.path, renderApprovedPage(page)]),
+);
