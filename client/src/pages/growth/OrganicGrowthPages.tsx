@@ -1,5 +1,6 @@
 import type { ComponentProps } from "react";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
+import { GuidePage } from "../Guides";
 
 type PageConfig = ComponentProps<typeof SEOPageTemplate>;
 
@@ -66,142 +67,11 @@ const peopleLivingAlone: PageConfig = {
   ],
 };
 
-const agingInPlace: PageConfig = {
-  seoTitle: "Aging in Place Safety Checklist for Older Adults and Families | MySentry",
-  seoDescription: "Use a respectful room-by-room checklist to plan home safety, communication, support, technology, privacy, and emergency contacts together.",
-  canonical: "https://mysentry.ai/guides/aging-in-place-checklist",
-  label: "Aging in Place Guide",
-  h1: "An Aging in Place Checklist to Complete Together",
-  h1Sub: "Protect independence by planning with the older adult, not around them.",
-  heroDescription: "Use the checklist to organize the home, family contacts, routines, professional guidance, and supported MySentry safety tools around the older adult's goals.",
-  heroImage: "/images/cdn/hero-family-multigenerational-E2GoJdiP8d3vSnxHi3L9fP.webp",
-  problem: "Aging in place involves more than buying a device. Lighting, floors, stairs, bathrooms, transportation, medications, communication, nearby support, privacy, and emergency information all shape the plan.",
-  empathy: "Older adults and families may agree on the goal but differ on how much support feels useful. A written, consent-based checklist keeps expectations visible and independence at the center.",
-  steps: [
-    { title: "Start with goals and consent", description: "Ask what independence means to the older adult, which routines matter, who should participate, and what information they want to share." },
-    { title: "Review the home and routine", description: "Walk through entrances, lighting, floors, stairs, bathrooms, transportation, phones, charging, and nearby help with appropriate professionals." },
-    { title: "Write and practice the plan", description: "Document contacts, clinician-managed information, check-in expectations, emergency steps, technology requirements, and a backup for device or connection problems." },
-  ],
-  primaryCta: { text: "Review the Senior Decision Guide", href: "/use-cases/medical-alert-app-for-seniors" },
-  secondaryCta: { text: "Explore Senior Safety", href: "/seniors" },
-  directAnswer: "An aging-in-place safety checklist is a consent-based review of the home, routines, contacts, professional guidance, transportation, technology, privacy, and emergency steps that support an older adult's goals. MySentry is a family safety and health monitoring service that may supplement that plan with supported alerts, Safety Checks, trusted contacts, supported fall checks, and 24/7 professional monitoring included with all paid plans. It does not replace clinical care, home modifications, supervision, emergency services, or local support.",
-  howItWorks: [
-    "Discuss goals, routines, concerns, privacy expectations, and preferred support with the older adult.",
-    "Review regularly used areas for lighting, trip hazards, access, communication, and tasks that may need a repair, adaptation, or professional assessment.",
-    "Organize medication and health questions with qualified clinicians or pharmacists rather than relying on an app to manage care.",
-    "Write contacts, transportation options, check-in expectations, direct emergency steps, and technology backups.",
-  ],
-  afterAlert: sharedAfterAlert,
-  bestFor: ["Older adults participating in their own planning", "Families coordinating practical, consent-based support", "Caregivers documenting contacts, routines, and backups"],
-  notIdealFor: ["Replacing clinical or home-safety assessment", "Making decisions without the older adult when they are able to participate", "Treating technology as a substitute for repairs, care, supervision, or local help"],
-  keyTakeaways: ["Independence, dignity, privacy, and consent belong in the checklist.", "Combine environment, people, professional guidance, routines, and technology.", "MySentry adds supported alerts, wellness context, and trusted contacts to the plan, subject to device, permissions, connectivity, and service requirements."],
-  faqs: [
-    { question: "Who should complete the checklist?", answer: "The older adult should participate whenever possible. Family, caregivers, clinicians, pharmacists, therapists, home-safety professionals, and local support organizations may contribute within their roles." },
-    { question: "What rooms should we review?", answer: "Review entrances, hallways, bedrooms, bathrooms, kitchen, stairs, outdoor paths, and any area used regularly. Consider lighting, floors, reach, access, communication, and routine." },
-    { question: "Does an app prevent falls?", answer: "No. MySentry does not prevent falls. Supported devices may identify some fall-like events and begin a supported check, but no system detects every event." },
-    { question: "How should family support respect privacy?", answer: "Agree on contacts, situations, permissions, information sharing, and review dates with the older adult. MySentry does not describe unrestricted continuous access to private wellness data." },
-  ],
-  setupRequirements: sharedSetup,
-  proofBlocks: [
-    { claim: "Consent comes first", detail: "The older adult helps choose contacts, routines, permissions, and the technology they want to use." },
-    { claim: "Technology is one layer", detail: "The checklist also covers the home, professional guidance, transportation, local support, and direct emergency steps." },
-    { claim: "Practice the workflow", detail: "A realistic plan includes device use, charging, permissions, connection, contacts, and a backup." },
-  ],
-  relatedLinks: [
-    { text: "Senior Safety Service Guide", href: "/use-cases/medical-alert-app-for-seniors" },
-    { text: "Senior Safety Planning", href: "/guides/senior-safety-planning" },
-    { text: "Wearable Fall Detection Limits", href: "/guides/wearable-fall-detection-limitations" },
-    { text: "Compare Plans", href: "/pricing" },
-  ],
-};
 
-const familyPrivacy: PageConfig = {
-  seoTitle: "Family Safety Without Constant Tracking | MySentry",
-  seoDescription: "Build consent-based family safety routines with agreed check-ins, trusted contacts, situational sharing, and clear privacy boundaries.",
-  canonical: "https://mysentry.ai/guides/family-safety-without-constant-tracking",
-  label: "Family Safety and Privacy Guide",
-  h1: "Family Safety Does Not Have to Mean Constant Tracking",
-  h1Sub: "Agree on the moments that need support, the information to share, and when the routine ends.",
-  heroDescription: "MySentry helps families set up purpose specific check-ins, trusted contacts, permissions, and supported alerts for the moments they agree need extra support.",
-  heroImage: "/images/cdn/hero-family-safety-mefr82ZSQwHKQykhJyfmsj.webp",
-  problem: "During a commute, trip, late arrival, first drive, or time alone, families need a shared plan for who checks in, what information is useful, and what happens if the response does not come. Without that agreement, location access may create confusion as well as reassurance.",
-  empathy: "Caring for one another and respecting privacy work best when the family agrees on the moment, the people involved, the information shared, and how the plan ends or changes.",
-  steps: [
-    { title: "Name the situation", description: "Define the moments that need a check-in, such as arriving home, completing a trip, meeting someone, or returning from an activity." },
-    { title: "Agree on contacts and information", description: "Choose who participates, what a missed check-in means, which permissions fit, and when situational sharing should stop." },
-    { title: "Practice and revisit", description: "Test the workflow, document a backup for device or network problems, and review the agreement as routines and needs change." },
-  ],
-  primaryCta: { text: "Review Family Plans", href: "/pricing#pricing-plans" },
-  secondaryCta: { text: "Explore Family Safety", href: "/families" },
-  directAnswer: "A family safety routine starts with an agreed situation, check in, trusted contact, supported alert workflow, and clear privacy boundary. MySentry is a family safety and health monitoring service with configured tools for those moments and 24/7 professional monitoring included with all paid plans, subject to the plan, device, settings, permissions, app state, connectivity, region, and service availability.",
-  howItWorks: ["Discuss the purpose with each family member who is able to participate.", "Choose a supported Safety Check, Panic Alarm, contact, or alert workflow for the situation.", "Enable only the permissions and sharing appropriate for the agreed purpose.", "Document what a missed response means and when someone should call directly."],
-  afterAlert: sharedAfterAlert,
-  bestFor: ["Families who want agreed check-ins for specific moments", "Parents and older teens discussing independence and privacy", "Adults coordinating consent-based support with relatives"],
-  notIdealFor: ["Secret monitoring or unrestricted information access", "Parental-control, speed-monitoring, or driving-telemetry expectations", "Replacing direct family communication or emergency services"],
-  keyTakeaways: ["Start with a shared purpose, not a tracking feature.", "Choose the minimum information and duration that fit.", "Revisit the agreement as independence, routines, and devices change."],
-  faqs: [
-    { question: "Does family safety work without constant location sharing?", answer: "Yes. Families may use agreed check-ins, trusted contacts, and supported context during specific workflows rather than making continuous access the default." },
-    { question: "Does MySentry support secret monitoring of a teen?", answer: "This guide does not recommend secret monitoring. Use should follow applicable law, account roles, supported features, age requirements, household agreements, and consent where required." },
-    { question: "Does MySentry provide driving speed reports?", answer: "This page does not claim speed monitoring, driving scores, or continuous driving telemetry. Review current product documentation for supported features." },
-    { question: "What should happen after a missed check-in?", answer: "Agree on a contact sequence, direct calls, nearby help, and when to contact local emergency services. Do not rely on a single notification." },
-  ],
-  setupRequirements: sharedSetup,
-  proofBlocks: [
-    { claim: "Situation-specific planning", detail: "The family defines the event, contact expectations, and information that fit the moment." },
-    { claim: "Permission-based sharing", detail: "Supported context depends on settings, permissions, plan, device, and active workflow." },
-    { claim: "Agreements may change", detail: "A useful family routine is reviewed as needs, independence, roles, and technology change." },
-  ],
-  relatedLinks: [
-    { text: "Family Safety Service", href: "/use-cases/family-safety-app" },
-    { text: "Family Connectivity", href: "/features/family-connectivity" },
-    { text: "Teen Driver Safety", href: "/use-cases/teen-driver-safety" },
-    { text: "Compare Plans", href: "/pricing" },
-  ],
-};
 
-const nightShiftNurse: PageConfig = {
-  seoTitle: "Night Shift Nurse Safety Checklist for Parking and Commutes | MySentry",
-  seoDescription: "Plan transitions before and after a nursing shift with workplace procedures, parking, communication, and fatigue-aware commute decisions.",
-  canonical: "https://mysentry.ai/guides/night-shift-nurse-safety-checklist",
-  label: "Night Shift Nurse Guide",
-  h1: "Plan the Shift, the Parking Route, and the Trip Home",
-  h1Sub: "A personal safety checklist should reinforce workplace procedures and fatigue-aware decisions.",
-  heroDescription: "Use a repeatable plan for arrival, handoff, access, parking, communication, and the commute before an urgent concern changes the moment.",
-  heroImage: "/images/cdn/hero-lone-worker-JfxZMZUbkeVn8y8gsYxau5.webp",
-  problem: "Night-shift nurses may move through quieter entrances, parking areas, public transit, or long commutes while staffing, visibility, transportation, and alertness vary.",
-  empathy: "A checklist cannot remove those risks. It may make employer procedures, communication steps, transportation choices, and personal-safety tools easier to review before the end of a demanding shift.",
-  steps: [
-    { title: "Prepare before the shift", description: "Review approved entrances, parking or transit, security contacts, charging, transportation, and employer escort and reporting procedures." },
-    { title: "Use facility procedures", description: "Follow staffing, duress, de-escalation, security, incident-reporting, and access-control processes. MySentry does not replace them." },
-    { title: "Reassess before leaving", description: "Consider alertness, route, lighting, escort options, transportation alternatives, and direct contact before beginning the trip home." },
-  ],
-  primaryCta: { text: "Explore Night Shift Safety", href: "/nurses/night-shift" },
-  secondaryCta: { text: "Review Plans", href: "/pricing" },
-  directAnswer: "A night-shift nurse safety checklist is a repeatable plan for workplace procedures, access, parking or transit, communication, alertness, and the commute. MySentry may add a supported Panic Alarm, scheduled Safety Check, and trusted contacts, but it does not replace employer policy, security, clinical judgment, transportation decisions, or emergency services.",
-  howItWorks: ["Save facility security, supervisor, transportation, and personal contact information.", "Confirm approved routes and use available escort procedures when appropriate.", "Follow workplace violence prevention, duress, de-escalation, reporting, and emergency procedures.", "Before leaving, reassess whether you are able to travel safely and use an appropriate alternative if not."],
-  afterAlert: ["Use facility duress, security, and emergency procedures first when appropriate.", ...sharedAfterAlert.slice(1)],
-  bestFor: ["Nurses reviewing parking, transit, and commute routines", "Travel and home-health nurses adapting to unfamiliar locations", "Teams discussing how personal tools fit employer procedures"],
-  notIdealFor: ["Replacing training, staffing, security, escorts, or reporting", "Diagnosing fatigue or fitness to drive", "Guaranteeing prevention, contact, escalation, response, or outcome"],
-  keyTakeaways: ["The checklist begins with employer procedures and judgment.", "Parking and the commute are separate planning moments from bedside work.", "Do not drive if you are not able to do so safely. Use an appropriate alternative."],
-  faqs: [
-    { question: "How does MySentry fit with a hospital duress system?", answer: "Follow facility duress, security, emergency, and reporting procedures. MySentry may add personal alerts, Safety Checks, permitted context, and contacts for approved situations." },
-    { question: "What should I check before walking to parking?", answer: "Review the approved route, lighting, access, security or escort options, transportation, phone battery, connection, and employer procedures." },
-    { question: "Does an app determine whether I am too tired to drive?", answer: "No. MySentry does not diagnose fatigue or determine fitness to drive. If you are not able to travel safely, use an appropriate alternative." },
-    { question: "Will an alert guarantee that security or police arrive?", answer: "No. Alert delivery, contact, escalation, third-party response, arrival, and outcome are not guaranteed." },
-  ],
-  setupRequirements: sharedSetup,
-  proofBlocks: [
-    { claim: "Employer procedures remain primary", detail: "Facility security, duress, training, reporting, staffing, and emergency procedures are not replaced by an app." },
-    { claim: "Transitions deserve a plan", detail: "Arrival, parking, transit, and the commute have different conditions from the clinical unit." },
-    { claim: "A supported alert connects people and context", detail: "A supported alert may connect the nurse, configured contacts, and permitted context, subject to device, permission, connection, plan, and service conditions." },
-  ],
-  relatedLinks: [
-    { text: "Night Shift Nurses", href: "/nurses/night-shift" },
-    { text: "ER and Trauma Nurses", href: "/nurses/er-trauma" },
-    { text: "Travel Nurses", href: "/nurses/travel-nurses" },
-    { text: "Panic Alarm Service", href: "/features/panic-button-app" },
-  ],
-};
+
+
+
 
 const renters: PageConfig = {
   seoTitle: "Personal Safety Service for Renters and Apartment Living | MySentry",
@@ -247,49 +117,7 @@ const renters: PageConfig = {
   ],
 };
 
-const wearableLimits: PageConfig = {
-  seoTitle: "Wearable Fall Detection: Capabilities and Limitations | MySentry",
-  seoDescription: "Understand what supported consumer devices may detect, why events may be missed, and which settings, permissions, wearing conditions, and connections matter.",
-  canonical: "https://mysentry.ai/guides/wearable-fall-detection-limitations",
-  label: "Wearable Fall Detection Guide",
-  h1: "Fall Detection May Help, but It Cannot Detect Every Fall",
-  h1Sub: "Device, sensors, setup, wearing conditions, event motion, app state, and connectivity all matter.",
-  heroDescription: "Use this guide to check whether a supported phone or watch fits your safety plan, what a fall alert may do, and what your family still needs to decide.",
-  heroImage: "/images/happy-senior-watch-800w.jpg",
-  problem: "A fall may happen while a phone or watch is out of reach or not being worn or carried as intended. Sensor patterns vary, and settings or connectivity may be unavailable, so a real fall may not match the event a device is designed to recognize.",
-  empathy: "A useful decision starts with the person, the device, and the response plan. Fall detection may add a useful layer, but it does not replace direct emergency action, clinical assessment, or a complete safety plan.",
-  steps: [
-    { title: "Check the person and device", description: "Confirm the supported phone or watch model, software, app version, region, settings, permissions, battery, and wearing requirements before relying on a workflow." },
-    { title: "Walk through a possible alert", description: "Review what may start a check, how the wearer may respond or cancel, what configured contacts may receive, and when direct emergency action is needed." },
-    { title: "Plan for the missed event", description: "Keep local emergency numbers, nearby contacts, appropriate home changes, professional guidance, and a backup for a dead battery, unavailable connection, or device left behind." },
-  ],
-  primaryCta: { text: "Review Fall Detection", href: "/features/fall-detection-app" },
-  secondaryCta: { text: "Check Wearable Options", href: "/integrations/apple-watch" },
-  directAnswer: "Wearable fall detection uses supported device sensors and software to identify some fall-like motion patterns. It may miss an event or identify non-fall motion. Behavior varies by device, model, software, configuration, permissions, wearing conditions, event characteristics, app state, connection, plan, region, and service availability. MySentry is not a medical device and does not guarantee detection or response.",
-  howItWorks: ["A supported device observes supported motion or sensor information.", "A qualifying pattern may begin a safety-check workflow when the integration and plan support it.", "The user may be asked to respond, cancel, or provide context when safe and able.", "A missed event, false alert, permission problem, battery issue, or unavailable connection remains possible."],
-  afterAlert: sharedAfterAlert,
-  bestFor: ["People comparing supported phone and wearable fall detection", "Older adults and families building a broader plan", "Users willing to confirm setup, wearing, battery, permissions, and connectivity before relying on an alert workflow"],
-  notIdealFor: ["Replacing clinical assessment, prevention, supervision, or prescribed equipment", "Assuming every fall will be detected", "Presenting unverified Oura or WHOOP integrations as available"],
-  keyTakeaways: ["Treat fall detection as one layer in a broader safety plan, not the whole plan.", "Check the device, settings, wearing, battery, permissions, and connection before relying on an alert workflow.", "MySentry connects supported alerts with user response, trusted contacts, and direct emergency planning as part of that broader plan."],
-  faqs: [
-    { question: "Why might a wearable miss a fall?", answer: "The motion may not match a supported pattern, the device may not be carried or worn as expected, or settings, permissions, battery, app state, software, or connectivity may affect the workflow." },
-    { question: "Might fall detection produce a false alert?", answer: "Yes. Non-fall movement may resemble a supported pattern. Users should understand how to respond to or cancel an alert when safe and able." },
-    { question: "Is MySentry integrated with Oura Ring today?", answer: "No. The Oura Ring page is explicitly Coming Soon and does not represent a live integration, launch date, model list, or current data transfer." },
-    { question: "Does a detected fall guarantee emergency help?", answer: "No. Detection, delivery, contact, escalation, third-party response, arrival, and outcome are not guaranteed." },
-  ],
-  setupRequirements: sharedSetup,
-  proofBlocks: [
-    { claim: "Eligibility is specific", detail: "Model, software, plan, region, configuration, permissions, and app requirements determine support." },
-    { claim: "Events may be missed", detail: "No supported phone or wearable should be represented as detecting every fall-like event." },
-    { claim: "MySentry is non-medical", detail: "The service does not diagnose, predict, treat, or prevent a condition." },
-  ],
-  relatedLinks: [
-    { text: "Fall Detection Service", href: "/features/fall-detection-app" },
-    { text: "Apple Watch", href: "/integrations/apple-watch" },
-    { text: "Samsung Galaxy Watch", href: "/integrations/samsung-galaxy-watch" },
-    { text: "Oura Ring Coming Soon", href: "/integrations/oura-ring" },
-  ],
-};
+
 
 const utilityWorkers: PageConfig = {
   seoTitle: "Personal Safety Service for Utility and Field Workers | MySentry",
@@ -345,9 +173,12 @@ function GrowthPage({ config }: { config: PageConfig }) {
 }
 
 export const PeopleLivingAlonePage = () => <GrowthPage config={peopleLivingAlone} />;
-export const AgingInPlaceChecklistPage = () => <GrowthPage config={agingInPlace} />;
-export const FamilySafetyWithoutTrackingPage = () => <GrowthPage config={familyPrivacy} />;
-export const NightShiftNurseChecklistPage = () => <GrowthPage config={nightShiftNurse} />;
+export const AgingInPlaceChecklistPage = () => <GuidePage path="/guides/aging-in-place-checklist" />;
+export const FamilySafetyWithoutTrackingPage = () => <GuidePage path="/guides/family-safety-without-constant-tracking" />;
+export const NightShiftNurseChecklistPage = () => <GuidePage path="/guides/night-shift-nurse-safety-checklist" />;
 export const RenterSafetyPage = () => <GrowthPage config={renters} />;
-export const WearableFallLimitationsPage = () => <GrowthPage config={wearableLimits} />;
+export const WearableFallLimitationsPage = () => <GuidePage path="/guides/wearable-fall-detection-limitations" />;
 export const UtilityWorkersPage = () => <GrowthPage config={utilityWorkers} />;
+
+export const LoneWorkerSafetyGuidePage = () => <GuidePage path="/guides/lone-worker-safety" />;
+export const SeniorSafetyPlanningGuidePage = () => <GuidePage path="/guides/senior-safety-planning" />;

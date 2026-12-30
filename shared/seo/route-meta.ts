@@ -542,6 +542,11 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
 
   // ─── Guides ───────────────────────────────────────────────────────────────
+  "/guides": {
+    title: "Safety Guides for Home, Family, Lone Work and Commutes",
+    description:
+      "Plan home safety, family check-ins, lone work and the trip home with the people involved. Explore MySentry guides for everyday routines and supported tools.",
+  },
   "/guides/lone-worker-safety": {
     title: "Lone Worker Safety Planning Guide",
     description:

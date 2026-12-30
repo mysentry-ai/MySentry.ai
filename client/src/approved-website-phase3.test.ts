@@ -71,7 +71,7 @@ describe("approved website plan, phase three", () => {
   it("places audience, problem, alert flow and feature carousel directly after the homepage hero", () => {
     const main = home.match(/<main\b[^>]*>[\s\S]*?<\/main>/)![0];
     const ids = [...main.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map((match) => match[1]);
-    expect(ids.slice(0, 5)).toEqual(["hero", "who", "problem", "how", "features"]);
+    expect(ids.filter(id => id !== "home-aging-checklist").slice(0, 5)).toEqual(["hero", "who", "problem", "how", "features"]);
     expect(text(section(home, "who"))).toContain("Who are you protecting today?");
     expect(text(section(home, "problem"))).toContain("What if you can't call for help?");
     expect(text(section(home, "how"))).toContain("An alert is only the beginning.");

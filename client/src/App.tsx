@@ -104,6 +104,7 @@ const Contact = lazyPublicPage(() => import("./pages/Contact"));
 const Team = lazyPublicPage(() => import("./pages/Team"));
 const Blogs = lazyPublicPage(() => import("./pages/Blogs"));
 const BlogPost = lazyPublicPage(() => import("./pages/BlogPost"));
+const Guides = lazyPublicPage(() => import("./pages/Guides"));
 const Privacy = lazyPublicPage(() => import("./pages/Privacy"));
 const AccountDeletion = lazyPublicPage(() => import("./pages/AccountDeletion"));
 const Partners = lazyPublicPage(() => import("./pages/Partners"));
@@ -432,6 +433,7 @@ function Router() {
       <Route path="/integrations/ring" component={RingIntegration} />
 
       {/* Phase 2 - Guides (Authority Content) */}
+      <Route path="/guides" component={Guides} />
       <Route path="/guides/lone-worker-safety" component={LoneWorkerSafetyGuide} />
       <Route path="/guides/professional-monitoring">{() => <RedirectRoute to="/features/24-7-professional-monitoring" />}</Route>
       <Route path="/guides/senior-safety-planning" component={SeniorSafetyPlanningGuide} />

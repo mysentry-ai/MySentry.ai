@@ -189,24 +189,36 @@ export const appRouter = router({
     subscribe: publicProcedure
       .input(
         z.object({
-          email: z.string().email("Invalid email address"),
-          name: z.string().optional(),
-          source: z.string().optional(),
+          email: z.string().trim().email("Invalid email address").max(320),
+          name: z.string().trim().max(255).optional(),
+          source: z.string().trim().max(100).optional(),
         })
       )
       .mutation(async ({ input }) => {
-        const result = await createNewsletterSubscription(input);
-
-        if (!result.alreadySubscribed) {
-          // Notify owner of new subscription
-          await notifyOwner({
-            title: "New Newsletter Subscription",
-            content: `Email: ${input.email}\nSource: ${input.source || "N/A"}`,
+        // Save-only mode. notifyOwner is not subscriber delivery and is not called here.
+        // No email provider or credentials are configured; nothing is sent.
+        const { TRPCError } = await import("@trpc/server");
+        let result: Awaited<ReturnType<typeof createNewsletterSubscription>>;
+        try {
+          result = await createNewsletterSubscription(input);
+          // Never accept a fabricated success or an unavailable-DB sentinel id.
+          if (!Number.isSafeInteger(result.id) || result.id <= 0) {
+            throw new Error("Newsletter address was not saved");
+          }
+        } catch {
+          throw new TRPCError({
+            code: "SERVICE_UNAVAILABLE",
+            message: "We could not save your email address. Please try again later. No email has been sent.",
           });
         }
 
         return {
           success: true,
+          saved: true,
+          mode: "save-only" as const,
+          emailSent: false,
+          deliveryActive: false,
+          message: "Your email address has been saved. No email has been sent.",
           id: result.id,
           alreadySubscribed: result.alreadySubscribed || false,
           reactivated: result.reactivated || false,
