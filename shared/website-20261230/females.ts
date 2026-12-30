@@ -36,7 +36,7 @@ const page: ApprovedPage = {
   heroImage: womanCommuting,
   heroAlt: "Woman commuting on a city sidewalk",
   heroKind: "photo",
-  heroNote: "7-day free trial. No credit card needed. Cancel anytime.",
+  heroNote: "24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans. 7-day free trial. No credit card needed. Cancel anytime.",
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: BOUNDARIES,
@@ -98,19 +98,19 @@ const page: ApprovedPage = {
       body:
         `<div class="gps-setup">${[
           card(
-            "MeetSafe: before a late shift, solo trip or meeting",
+            "What if you’re meeting someone and want backup?",
             "Before a date, ride or client visit, set your check-in. An unresolved check follows your configured alert plan. Keep permissions and connection in place.",
             meetSafe,
             "Existing MySentry MeetSafe scheduling and safety confirmation screen",
-            link("Explore MeetSafe", "/features/safety-check-in-app"),
+            paragraph("MeetSafe", "gps-kicker") + link("Explore MeetSafe", "/features/safety-check-in-app"),
           ),
           // Webinar Automated Call animation is not available locally. No invented visual or broken video source.
           card(
-            "Automated Call: a reason to leave",
+            "What if you need an easy way out of a bad situation?",
             "Set up an automated call as an exit prompt when a situation feels uncomfortable.",
             undefined,
             undefined,
-            paragraph("An Automated Call may help you create a reason to leave. It is not an emergency service, does not contact others automatically, and should not replace calling local emergency services when needed.", "gps-note") +
+            paragraph("Automated Call", "gps-kicker") + paragraph("An Automated Call may help you create a reason to leave. It is not an emergency service, does not contact others automatically, and should not replace calling local emergency services when needed.", "gps-note") +
             link("Explore Automated Call", "/features/automated-call"),
           ),
           card(
@@ -139,7 +139,6 @@ const page: ApprovedPage = {
       heading: "A check-in. Then the next right step.",
       tone: "soft",
       body:
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
         steps([
           {
             title: "An alert starts a safety check.",
@@ -199,7 +198,7 @@ const page: ApprovedPage = {
       heading: "Your next outing, with a plan.",
       tone: "soft",
       body:
-        monthlyPricingSummaryHtml() +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }) +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
         link("Compare plan details", "/pricing#pricing-plans"),
       cta: true,
@@ -219,7 +218,7 @@ const page: ApprovedPage = {
           },
           {
             question: "Who gets my alert?",
-            answer: "An alert can start a safety check, then notify up to five emergency contacts you choose. 24/7 professional monitoring is included in all paid plans. A professional can review available location and permitted incident details and help coordinate emergency assistance when appropriate.",
+            answer: "An alert can start a safety check, then notify up to five emergency contacts you choose. A professional can review available location and permitted incident details and help coordinate emergency assistance when appropriate.",
           },
           {
             question: "What does Automated Call do?",

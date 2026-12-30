@@ -1,4 +1,4 @@
-import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { CurrentPlanPrice, OfferLabel } from "@/components/MonthlyPrice";
 import { ANNUAL_PRICES, PROMOTIONAL_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { Check, X, Shield, Zap, Users, Building2, Heart, AlertTriangle, Lock } from "lucide-react";
@@ -328,10 +328,10 @@ export default function Pricing() {
                   <div className="flex items-baseline gap-1 mb-2">
                     {!plan.comingSoon ? (
                       <>
-                        <span className="text-5xl font-bold text-[#1a1a1a]">
-                          {plan.id === "complete" ? isAnnual ? <AnnualPrice plan={isFamily ? "family" : "individual"} /> : <MonthlyPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
+                        <span className={plan.id === "complete" ? "text-base font-bold text-[#1a1a1a]" : "text-5xl font-bold text-[#1a1a1a]"}>
+                          {plan.id === "complete" ? <CurrentPlanPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
                         </span>
-                        <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/mo'}</span>
+                        {plan.id !== "complete" && <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/mo'}</span>}
                       </>
                     ) : (
                       <span className="text-4xl font-bold text-[#1a1a1a]">Coming Soon</span>

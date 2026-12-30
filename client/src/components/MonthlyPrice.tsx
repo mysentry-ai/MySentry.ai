@@ -1,5 +1,6 @@
 import React, { Fragment } from "react";
 import { REGULAR_MONTHLY, PROMOTIONAL_MONTHLY, REGULAR_ANNUAL, ANNUAL_PRICES, MONTHLY_OFFER_DISPLAY_LABEL, type MonthlyPlan } from "@shared/monthly-pricing";
+import { currentPlanPriceHtml } from "@shared/monthly-pricing-html";
 import "../styles/monthly-offer.css";
 
 function money(amount: number, precision: boolean): string {
@@ -24,11 +25,16 @@ export function OfferLabel({ className = "" }: { className?: string }) {
   return <span className={`mysentry-offer-label ${className}`.trim()}>{MONTHLY_OFFER_DISPLAY_LABEL}</span>;
 }
 
+/** Fixed current marketing copy only; amount-only checkout helpers remain unchanged. */
+export function CurrentPlanPrice({ plan }: { plan: MonthlyPlan }) {
+  return <span dangerouslySetInnerHTML={{ __html: currentPlanPriceHtml(plan) }} />;
+}
+
 export function PricingOfferBanner({ className = "" }: { className?: string }) {
   return <div className={`mysentry-pricing-offer ${className}`.trim()} aria-label="Monthly and yearly plan offers">
     <OfferLabel />
-    <p><b>Individual</b> <span><MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year</span></p>
-    <p><b>Family</b> <span><MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year</span></p>
+    <p><CurrentPlanPrice plan="individual" /></p>
+    <p><CurrentPlanPrice plan="family" /></p>
     <a href="/pricing">View plans</a>
   </div>;
 }

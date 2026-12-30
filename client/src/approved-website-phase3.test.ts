@@ -26,7 +26,7 @@ const home = read("client/public/mysentry-homepage-v14.html");
 const trial = "Start Your 7-Day Free Trial";
 const trialTerms = "Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.";
 const exactBanner = "Year-end offer until December 31. Monthly plans 33% off: Family $20/mo, Individual $10/mo. Yearly plans: Family $240/yr, Individual $120/yr.";
-const monitoringCopy = "A monitoring professional at Rapid Response Monitoring reviews supported details and helps coordinate emergency assistance when appropriate. Included in all paid plans.";
+const monitoringCopy = "A monitoring professional at Rapid Response Monitoring reviews details and helps coordinate emergency assistance when appropriate.";
 const wellnessScreen = "/nurses-v15.20261207/mysentry-wellness-monitoring-interface-0f562b90.webp";
 
 function text(html: string): string {
@@ -97,13 +97,14 @@ describe("approved website plan, phase three", () => {
     expect(cards.slice(0, 6)).toEqual(["safety-feature-4", "safety-feature-9", "safety-feature-1", "safety-feature-2", "safety-feature-3", "safety-feature-10"]);
     expect(features).toContain(wellnessScreen);
     expect(features).toContain("/family-v4/safety-check-mockup.d77e070d7c15.webp");
-    expect(features).toContain("/nurses-v15.20261207/mysentry-emergency-contacts-interface-ac72569d.webp");
+    expect(features).not.toContain("/nurses-v15.20261207/mysentry-emergency-contacts-interface-ac72569d.webp");
+    expect(cards).toHaveLength(6);
   });
 
   it("gives the homepage seniors path and seniors page a health-and-fall co-lead", () => {
     const parentCard = section(home, "who").match(/<article\b[^>]*>[\s\S]*?<\/article>/)![0];
     expect(parentCard).toContain('href="/seniors"');
-    expect(text(parentCard)).toContain("Critical health readings, supported fall alerts and a plan for reaching help.");
+    expect(text(parentCard)).toContain("Critical health readings, fall alerts and a plan for reaching help.");
     const hero = section(SENIORS_V6_HTML, "hero");
     expect(hero).toContain('aria-label="Critical health monitoring and fall detection for seniors"');
     expect(hero).toContain('href="#health">Critical health monitoring</a>');
@@ -128,7 +129,8 @@ describe("approved website plan, phase three", () => {
   it("preserves the exact Rapid Response Monitoring carousel replacement and numbered alert flow", () => {
     const features = section(home, "features");
     const card = features.match(/<article\b[^>]*\bid="safety-feature-10"[^>]*>[\s\S]*?<\/article>/)![0];
-    expect(card).toContain(`<p>${monitoringCopy}</p>`);
+    expect(text(card)).toContain("An alert needs a response plan.");
+    expect(card).not.toContain("Included in all paid plans.");
     const flow = section(home, "how");
     expect(flow).toContain("24/7 professional monitoring provided by Rapid Response Monitoring.");
     for (const sentence of ["An alert starts a safety check.", "Your trusted people are notified.", "A person can review the details."]) expect(text(flow)).toContain(sentence);
@@ -139,7 +141,8 @@ describe("approved website plan, phase three", () => {
     const gps = section(home, "family");
     expect(text(gps)).toContain("Did they get there?");
     expect(gps).toContain(FAMILY_GPS_ASSETS.home[1]);
-    expect([...gps.matchAll(/class="fgps-step-num">(\d{2})<\/span>/g)].map((match) => match[1])).toEqual(["01", "02", "03"]);
+    expect(gps).not.toContain("fgps-steps");
+    expect(text(gps)).toContain("Later detected crossings of active zones generate app alerts");
     expect(gps).toMatch(/class="fgps-cta" href="\/features\/family-gps">Explore Family GPS/);
     expect(gps).not.toMatch(/class="fgps-(?:detail|permissions|emergency|limits)"|class="mysentry-pricing-offer"/);
     expect(gps).not.toContain("Phone permissions, operating-system controls, connectivity and privacy obligations still apply.");
@@ -174,8 +177,8 @@ describe("approved website plan, phase three", () => {
     const cards = [...plans.matchAll(/<article class="approved-pricing-card"[\s\S]*?<\/article>/g)].map((match) => match[0]);
     expect(cards).toHaveLength(2);
     const expectations = [
-      { id: "individual", description: "For you", prices: ["$15", "$10", "$144", "$120"], included: ["Critical health readings on supported devices", "Up to 5 trusted contacts", "Supported safety and wellness features", "24/7 professional monitoring"] },
-      { id: "family", description: "For the whole family", prices: ["$30", "$20", "$288", "$240"], included: ["You plus up to 5 loved ones, 6 people total", "Personal safety features for the family", "Family GPS and shared zones", "Arrival and departure alerts", "Family admin and parental controls", "24/7 professional monitoring included"] },
+      { id: "individual", description: "For you", prices: ["$10", "$15", "$120", "$144"], included: ["Critical health readings on supported devices", "Up to 5 trusted contacts", "Supported safety and wellness features", "24/7 professional monitoring"] },
+      { id: "family", description: "For the whole family", prices: ["$20", "$30", "$240", "$288"], included: ["You plus up to 5 loved ones, 6 people total", "Personal safety features for the family", "Family GPS and shared zones", "Arrival and departure alerts", "Family admin and parental controls", "24/7 professional monitoring included"] },
     ];
     expectations.forEach((expected, i) => {
       const card = cards[i];
@@ -183,7 +186,7 @@ describe("approved website plan, phase three", () => {
       expect(text(card)).toContain(expected.description);
       expect([...card.matchAll(/<(?:del|strong)\b[^>]*>(\$[\d.]+)<\/(?:del|strong)>/g)].map((match) => match[1])).toEqual(expected.prices);
       expect([...card.matchAll(/<li>([^<]+)<\/li>/g)].map((match) => text(match[1]))).toEqual(expected.included);
-      expect(text(card)).toContain("Monthly: 33% off until December 31");
+      expect(text(card)).toContain("/month until December 31 (regular");
       expect(text(card)).toContain("Discounted yearly price, billed annually.");
       expect(trialActions(card)).toEqual([{ href: "/get", label: trial }]);
     });
@@ -283,7 +286,7 @@ describe("approved website plan, phase three", () => {
       assertLocalMedia(html);
     }
     const features = section(home, "features");
-    for (const id of [1, 2, 3, 6, 7]) {
+    for (const id of [1, 2, 3]) {
       const card = features.match(new RegExp(`<article\\b[^>]*\\bid="safety-feature-${id}"[^>]*>[\\s\\S]*?<\\/article>`))![0];
       expect(card).toContain("approved-copy-only");
       expect(card).not.toMatch(/<img\b|<video\b|<svg\b/);

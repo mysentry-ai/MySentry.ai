@@ -36,7 +36,7 @@ const page: ApprovedPage = {
   heroImage: ringCameraAndLocation,
   heroAlt: "Existing MySentry app screens showing available location and an example compatible Ring camera view during an emergency",
   heroKind: "screen",
-  heroNote: escapeHtml("Ring enrollment and billing are separate from regular MySentry plans."),
+  heroNote: escapeHtml("Ring enrollment and billing are separate from regular MySentry plans. 24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans."),
   cta: ringAction,
   boundaries: BOUNDARIES,
   sections: [
@@ -80,8 +80,8 @@ const page: ApprovedPage = {
             alt: "Existing professional monitoring station photo illustrating professional review",
           },
         ]) +
-        paragraph("A monitoring professional at Rapid Response Monitoring reviews supported details and helps coordinate emergency assistance when appropriate. Included in all paid plans.") +
-        paragraph("24/7 professional monitoring is included in all paid plans. Call emergency services first when safe and able.", "gps-note"),
+        paragraph("A monitoring professional at Rapid Response Monitoring reviews supported details and helps coordinate emergency assistance when appropriate.") +
+        paragraph("Call emergency services first when safe and able.", "gps-note"),
       cta: true,
     },
     {
@@ -112,7 +112,7 @@ const page: ApprovedPage = {
         paragraph("Only Amazon Ring subscribers can share compatible Ring camera footage during a Panic Alarm. Ring and MySentry subscriptions have separate billing and terms. See the Ring App Store for the current offer.", "gps-note") +
         paragraph("Ring's $4.99/month per device offer is separate from these MySentry service plans. Review the Ring listing for that offer's billing, eligibility and subscription terms. Cancelling one subscription does not cancel the other.") +
         `<h3>${escapeHtml("MySentry service plans are separate.")}</h3>` +
-        monthlyPricingSummaryHtml() +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }) +
         paragraph("Features and response remain subject to supported devices, region, settings, permissions and connectivity. Opening the download page does not activate a trial.", "gps-note"),
       image: ringListing,
       imageAlt: "Existing Ring App Store search listing for MySentry showing the separate $4.99/month offer",
@@ -144,7 +144,7 @@ const page: ApprovedPage = {
           },
           {
             question: "How much are the MySentry service plans?",
-            answer: "Individual is $10/month (regular $15/month; 33% off until December 31) or $120/year (regular $144/year). Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime.",
+            answer: "Individual $10/month until December 31 (regular $15). Yearly $120 (regular $144). Family $20/month until December 31 (regular $30). Yearly $240 (regular $288). You plus up to 5 loved ones, 6 people total. A 7-day free trial is available. Cancel anytime.",
           },
           {
             question: "Is the Ring offer the same as a MySentry service plan?",

@@ -9,21 +9,21 @@ export default function LiveVideoResponse() {
       label="FEATURE"
       h1="Review Live Video Context for a Supported Alert"
       h1Sub="Plan the device, permission, connection, and workflow requirements before you rely on it."
-      heroDescription="During a supported safety workflow, permitted live video may add visual context for review. It is not continuous monitoring."
-      problem="During an urgent concern, a location alone may not explain what is happening. Before you need help, decide which supported context could be available, which contacts should be notified, and what backup you will use."
+      heroDescription="During a safety workflow, permitted live video may add visual context for review. It is not continuous monitoring."
+      problem="During an urgent concern, a location alone may not explain what is happening. Before you need help, decide which context could be available, which contacts should be notified, and what backup you will use."
       empathy="A permissions-based plan helps you prepare useful context without treating live video as constant surveillance. Review the device, settings, contacts, and direct emergency options that fit your situation."
       steps={[
         { title: "Confirm Support", description: "Check whether your phone, plan, operating system, permissions, connectivity, and region support the current live-video workflow." },
         { title: "Choose Your Settings", description: "Set the notifications, contacts, permissions, and available alert controls that fit the situations you want to prepare for." },
         { title: "Keep a Backup Plan", description: "Plan for low battery, unavailable connections, or urgent situations where calling 911 or local emergency services directly is appropriate." },
       ]}
-      primaryCta={{ text: "Review Plans and Support", href: "/pricing" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
       secondaryCta={{ text: "See How It Works", href: "/how-it-works" }}
-      directAnswer="During a supported MySentry alert workflow, live video may provide permitted visual context for review when the device, app state, permissions, connectivity, plan, region, and service conditions allow."
+      directAnswer="During a MySentry alert workflow, live video may provide permitted visual context for review when the device, app state, permissions, connectivity, plan, region, and service conditions allow."
       howItWorks={[
         "Confirm whether the current device, app version, plan, permissions, and location support the feature.",
-        "A user starts an available personal alert or a supported workflow begins a supported check-in.",
-        "If the supported feature and permissions are active, available visual context may be included with the alert.",
+        "A user starts an available personal alert or a workflow begins a check-in.",
+        "If the feature and permissions are active, available visual context may be included with the alert.",
         "Professional monitoring may review permitted context and coordinate next steps when appropriate.",
       ]}
       afterAlert={[
@@ -48,7 +48,7 @@ export default function LiveVideoResponse() {
         limitations: "",
       }}
       proofBlocks={[
-        { claim: "Permission-based visual context", detail: "Available video may be part of a supported alert only when the current device, feature, permissions, and workflow support it." },
+        { claim: "Permission-based visual context", detail: "Available video may be part of an alert only when the current device, feature, permissions, and workflow support it." },
         { claim: "User-directed preparation", detail: "Users may review settings, contacts, and backup steps before deciding whether the available workflow fits their safety plan." },
         { claim: "Supplemental alert support", detail: "Professional monitoring may review permitted context and coordinate next steps when appropriate." },
       ]}

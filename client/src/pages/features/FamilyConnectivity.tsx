@@ -9,7 +9,7 @@ export default function FamilyConnectivity() {
       label="Feature"
       h1="Family Safety Without Continuous Surveillance"
       h1Sub="Prepare trusted contacts and share only the alert context you permit."
-      heroDescription="MySentry helps parents, partners, and families supporting an independent loved one prepare for supported safety alerts with up to 5 trusted contacts. Contacts may receive only the alert context allowed by supported features, settings, and permissions. Family members do not receive continuous access to private wellness data."
+      heroDescription="MySentry helps parents, partners, and families supporting an independent loved one prepare for safety alerts with up to 5 trusted contacts. Contacts may receive only the alert context allowed by features, settings, and permissions. Family members do not receive continuous access to private wellness data."
       problem="Families need an agreed plan for a safety concern: who should be notified, what context they may receive, and how they will coordinate without hidden tracking or unrestricted access to private information."
       empathy="Staying connected should support independence and privacy, not replace them."
       steps={[
@@ -17,13 +17,13 @@ export default function FamilyConnectivity() {
         { title: "Set Alert Permissions", description: "Choose which supported alerts and permitted context each contact may receive, so the plan matches the person's privacy preferences." },
         { title: "Use the Configured Workflow", description: "When a supported alert begins, MySentry may notify contacts with the permitted context available at that time." },
       ]}
-      primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
       secondaryCta={{ text: "Review Family Plans", href: "/pricing" }}
-      directAnswer="MySentry Family Connectivity is an alert-based family safety feature for people who want a shared plan without continuous family surveillance. Users prepare up to 5 trusted contacts and control which supported alerts and permitted context each contact may receive. Contacts do not receive unrestricted access to private wellness data."
+      directAnswer="MySentry Family Connectivity is an alert-based family safety feature for people who want a shared plan without continuous family surveillance. Users prepare up to 5 trusted contacts and control which alerts and permitted context each contact may receive. Contacts do not receive unrestricted access to private wellness data."
       howItWorks={[
         "Invite up to 5 trusted contacts and confirm their information.",
         "Review notification and context-sharing settings for each contact.",
-        "When a supported alert begins, MySentry attempts to deliver the configured notification and available permitted context.",
+        "When an alert begins, MySentry attempts to deliver the configured notification and available permitted context.",
         "Contacts may call, check in, or coordinate next steps using the information they receive.",
       ]}
       afterAlert={[

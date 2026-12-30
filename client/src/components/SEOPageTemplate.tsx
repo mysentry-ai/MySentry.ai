@@ -110,6 +110,7 @@ export default function SEOPageTemplate({
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const templateId = useId();
   const showHeroLabel = label.trim().toLowerCase() !== "feature";
+  const isFeaturePage = canonical?.includes("/features/") === true;
   steps = steps.filter(step => step.description.trim());
   howItWorks = howItWorks.filter(item => item.trim());
   afterAlert = afterAlert.filter(item => item.trim());
@@ -118,7 +119,7 @@ export default function SEOPageTemplate({
   keyTakeaways = keyTakeaways.filter(item => item.trim());
   faqs = faqs.filter(faq => faq.question.trim() && faq.answer.trim());
   proofBlocks = proofBlocks?.filter(block => block.detail.trim());
-  const hasSetupRequirements = setupRequirements && Object.values(setupRequirements).some(value => value.trim());
+  const hasSetupRequirements = setupRequirements && Object.entries(setupRequirements).some(([key, value]) => (!isFeaturePage || key !== "devices") && value.trim());
 
   // Build FAQPage schema
   const faqSchema: Record<string, unknown> = {
@@ -187,6 +188,13 @@ export default function SEOPageTemplate({
                 </p>
               )}
               {!heroDescription?.trim() && h1Sub?.trim() && <div className="mb-4" />}
+
+              {isFeaturePage && (
+                <p className="text-sm text-gray-700 mb-4">24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.</p>
+              )}
+              {isFeaturePage && setupRequirements?.devices.trim() && (
+                <p className="text-sm text-gray-600 mb-4" data-feature-compatibility>{setupRequirements.devices}</p>
+              )}
 
               {/* CTAs  -  immediately after subtitle, fully visible above fold */}
               <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap">
@@ -339,7 +347,7 @@ export default function SEOPageTemplate({
                 Setup and Requirements
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {setupRequirements.devices.trim() && (
+                {!isFeaturePage && setupRequirements.devices.trim() && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5">
                   <div className="flex items-center gap-3 mb-2">
                     <Smartphone className="w-5 h-5 text-primary" />
@@ -511,7 +519,7 @@ export default function SEOPageTemplate({
       </section>
 
       {/* Get Started CTA */}
-      <GetStartedSection />
+      <GetStartedSection ctaText={isFeaturePage ? "Start Your 7-Day Free Trial" : undefined} ctaLink={isFeaturePage ? "/get" : undefined} />
     </Layout>
   );
 }

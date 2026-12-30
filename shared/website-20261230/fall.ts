@@ -26,11 +26,11 @@ const page: ApprovedPage = {
   path: "/features/fall-detection-app",
   eyebrow: "FALL DETECTION",
   headline: "What if you fall and can't get up?",
-  intro: "A supported watch may identify a fall-like event and start a check-in, giving the wearer a chance to respond before an alert workflow continues.",
+  intro: "A watch may identify a fall-like event and start a check-in, giving the wearer a chance to respond before an alert workflow continues.",
   heroImage: fallWatch,
   heroAlt: "MySentry smartwatch screen for a supported fall-detection workflow",
   heroKind: "screen",
-  heroNote: "7-day free trial. No credit card needed. Cancel anytime.",
+  heroNote: `7-day free trial. No credit card needed. Cancel anytime.<br>24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.<br>${escapeHtml("Apple Watch Series 7 or newer with watchOS 11 or later. Samsung Galaxy Watch 6 or newer, with a compatible Android phone. Compatible iPhone needed for Apple Watch.")}`,
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: BOUNDARIES,
@@ -41,7 +41,7 @@ const page: ApprovedPage = {
       body:
         paragraph("A fall may make it difficult to reach a phone, explain what happened, or contact someone you trust.") +
         paragraph("Prepare for a fall check-in that supports independence while giving family members a defined next step when the wearer does not confirm their status.", "gps-empathy") +
-        paragraph("For an older adult living alone, a person working out solo, or a family preparing a safety plan, MySentry connects a supported watch and phone to a fall check-in. If a fall-like event is identified, the wearer may respond when able; permitted context may then follow configured contact and response steps. Setup, connectivity, and detection limits still apply.") +
+        paragraph("For an older adult living alone, a person working out solo, or a family preparing a safety plan, MySentry connects a watch and phone to a fall check-in. If a fall-like event is identified, the wearer may respond when able; permitted context may then follow configured contact and response steps. Setup, connectivity, and detection limits still apply.") +
         paragraph("More backup when you may not be able to ask.") +
         paragraph("No detection system identifies every fall.", "gps-note"),
       image: seniorWatch,
@@ -65,7 +65,7 @@ const page: ApprovedPage = {
         steps([
           {
             title: "A possible fall may begin a safety check.",
-            text: "A supported watch evaluates available motion data while the required settings and app state are active. A possible fall may begin a Safety Check Alert on the connected devices.",
+            text: "A watch evaluates available motion data while the required settings and app state are active. A possible fall may begin a Safety Check Alert on the connected devices.",
             image: fallWatch,
             alt: "Existing MySentry watch screen for a supported fall-detection workflow",
           },
@@ -98,8 +98,7 @@ const page: ApprovedPage = {
       tone: "soft",
       body:
         paragraph("Your trusted people are notified. Your configured contacts receive the alert and available incident details.") +
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
-        paragraph("MySentry fall detection is a supported-device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and a professional response workflow.") +
+        paragraph("MySentry fall detection is a device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and a professional response workflow.") +
         list([
           "A professional review agent may review available context for an alert.",
           "The agent may attempt contact through supported account or device channels.",
@@ -116,22 +115,17 @@ const page: ApprovedPage = {
       id: "fall-setup",
       heading: "Use a supported watch. Check the setup together.",
       body:
-        list([
-          "Apple Watch Series 7 or newer with watchOS 11 or later.",
-          "Samsung Galaxy Watch 6 or newer, with a compatible Android phone.",
-          "Compatible iPhone needed for Apple Watch.",
-        ]) +
         paragraph("Check feature availability and required connectivity before setup.") +
         steps([
           {
             title: "Confirm Compatibility",
-            text: "Verify the current supported watch, phone, software, region, permissions, and connectivity requirements.",
+            text: "Verify the current watch, phone, software, region, permissions, and connectivity requirements.",
             image: fallWatch,
             alt: "Existing MySentry smartwatch screen; confirm the supported model and software before setup",
           },
           {
             title: "Keep the Required Setup Active",
-            text: "Wear the supported watch and maintain the app state, sensor permissions, notifications, and connection needed for the feature.",
+            text: "Wear the watch and maintain the app state, sensor permissions, notifications, and connection needed for the feature.",
             image: seniorWatch,
             alt: "Older man checking his watch outdoors",
           },
@@ -147,11 +141,10 @@ const page: ApprovedPage = {
     },
     {
       id: "fall-pricing",
-      eyebrow: "MONITORING INCLUDED IN ALL PAID PLANS",
       heading: "Choose a plan for your people.",
       tone: "soft",
       body:
-        monthlyPricingSummaryHtml() +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }) +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
         '<p><a class="gps-link" href="/pricing">Compare plan details ↗</a></p>',
       cta: true,
@@ -163,7 +156,7 @@ const page: ApprovedPage = {
         faqs([
           {
             question: "Does fall detection require a smartwatch?",
-            answer: "Yes. MySentry fall detection requires a currently supported watch and phone configuration. Confirm exact models and software before enrollment.",
+            answer: "Yes. Confirm exact models and software before enrollment.",
           },
           {
             question: "Does MySentry detect every fall?",
@@ -188,7 +181,7 @@ const page: ApprovedPage = {
         ]) +
         '<p><a class="gps-link" href="/guides/wearable-fall-detection-limitations">Wearable Fall Detection Limitations ↗</a> · <a class="gps-link" href="/integrations/apple-watch">Apple Watch Integration ↗</a> · <a class="gps-link" href="/integrations/samsung-galaxy-watch">Samsung Galaxy Watch Integration ↗</a> · <a class="gps-link" href="/seniors">Senior Safety ↗</a></p>' +
         `<h3>${escapeHtml("Keep living your life. Have a plan for help.")}</h3>` +
-        paragraph("Start the 7-day free trial, then set up supported health alerts and a safety plan together. Cancel anytime.") +
+        paragraph("Start the 7-day free trial, then set up health alerts and a safety plan together. Cancel anytime.") +
         action(TRIAL_CTA),
     },
   ],

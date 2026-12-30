@@ -39,11 +39,11 @@ describe("approved website plan, phase two", () => {
     const html = text(renderApprovedPage(health));
     for (const sentence of [
       "Start with your usual readings.",
-      "A supported watch helps MySentry establish your usual resting heart-rate pattern.",
+      "A watch helps MySentry establish your usual resting heart-rate pattern.",
       "Check unusual changes.",
-      "MySentry checks again when supported readings move far from your usual pattern.",
+      "MySentry checks again when readings move far from your usual pattern.",
       "Critical readings can start an alert.",
-      "If supported readings remain critical, an alert can start a safety check, notify trusted contacts and reach professional monitoring.",
+      "If readings remain critical, an alert can start a safety check, notify trusted contacts and reach professional monitoring.",
     ]) expect(html).toContain(sentence);
     expect(html).not.toContain("wellness awareness, not diagnosis");
   });
@@ -85,6 +85,6 @@ describe("approved website plan, phase two", () => {
   });
   it("keeps all six core doors in their approved global order", () => {
     expect(features.sections.filter(s => ["critical-health", "family-gps", "panic", "fall", "crash", "monitoring"].includes(s.id)).map(s => s.id)).toEqual(["critical-health", "family-gps", "panic", "fall", "crash", "monitoring"]);
-    expect(text(renderApprovedPage(features))).toContain("Critical Health Readings & Alerts is the primary entry point to MySentry.");
+    expect(text(renderApprovedPage(features))).not.toContain("Critical Health Readings & Alerts is the primary entry point to MySentry.");
   });
 });
