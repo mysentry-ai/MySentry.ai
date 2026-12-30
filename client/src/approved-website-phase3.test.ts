@@ -294,6 +294,11 @@ describe("approved website plan, phase three", () => {
     expect(NURSES_V15_HTML).toContain("mysentry-emergency-contacts-interface-ac72569d.webp");
   });
 
+  it("uses the exact direct trial action on every nurses decision point", () => {
+    assertTrialActions(NURSES_V15_HTML, 6);
+    expect(NURSES_V15_HTML).not.toMatch(/<a\b[^>]*href="\/download"/);
+  });
+
   it("regenerates the authoritative public shell without unrelated deployment or dependency changes", () => {
     for (const [markup, pattern] of [
       [PUBLIC_HEADER_HTML, /<header class="site-header"[\s\S]*?<\/header>/],
