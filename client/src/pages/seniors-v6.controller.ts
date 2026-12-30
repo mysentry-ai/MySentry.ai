@@ -17,7 +17,7 @@ export function initializeSeniorsV6(root: HTMLElement): () => void {
   const sticky = query('#sticky');
   const video = query<HTMLVideoElement>('#response video');
   const health = query('#health');
-  const localButtons = main ? Array.from(main.querySelectorAll<HTMLElement>('[data-download]')) : [];
+  const localButtons = main ? Array.from(main.querySelectorAll<HTMLElement>('[data-download], a.btn[href="/get"]')) : [];
   const originals = new Map<Element, Map<string, string | null>>();
   const observers: { disconnect(): void }[] = [];
   const frameTasks = new Set<() => void>();

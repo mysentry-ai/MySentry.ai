@@ -31,6 +31,7 @@ export const SMART_GET_HTML = `<!doctype html>
 <a id="get-app-store" class="get-store" href="${GET_STORES.ios}" aria-label="Download MySentry on the App Store"><img src="/assets/app-store-badge.webp" alt="Download on the App Store" width="144" height="43" decoding="async"></a>
 <a id="get-google-play" class="get-store" href="${GET_STORES.android}" aria-label="Get MySentry on Google Play"><img src="/assets/google-play-badge.webp" alt="Get it on Google Play" width="144" height="43" decoding="async"></a>
 </div>
+<p>7-day free trial. No credit card needed. Cancel anytime.</p>
 <a class="get-pricing" href="https://mysentry.ai/pricing">View plans and pricing</a>
 <noscript><p class="get-note">Choose a store above to install MySentry.</p></noscript>
 </div>
