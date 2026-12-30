@@ -254,10 +254,10 @@ describe("approved website plan, phase three", () => {
     expect(ids[ids.indexOf("plans") + 1]).toBe("ikarya");
     const ikarya = section(SENIORS_V6_HTML, "ikarya");
     expect(ikarya).toContain('<span class="watch-tag">Coming soon</span>');
-    expect(text(ikarya)).toContain("Coming soon. Send a booking inquiry. Requires a nearby connected phone; feature availability depends on region, connectivity and permissions.");
+    expect(text(ikarya)).toContain("Coming soon. Send a booking inquiry. Requires a nearby connected phone.");
     const baseline = execFileSync("git", ["show", "7e7f7f5:shared/seniors-v6.ts"], { cwd: root, encoding: "utf8" });
     const previousHtml = JSON.parse(baseline.match(/export const SENIORS_V6_HTML = (".*");/)![1]) as string;
-    expect(ikarya.replace("08 / Choose a supported watch", "05 / Choose a supported watch")).toBe(section(previousHtml, "ikarya").replace("; not every fall is detected", ""));
+    expect(ikarya.replace("08 / Choose a supported watch", "05 / Choose a supported watch")).toBe(section(previousHtml, "ikarya").replace("; not every fall is detected", "").replace("; feature availability depends on region, connectivity and permissions", ""));
   });
 
   it("holds the alternate GPS departure/home visual while retaining GPS maps, setup and trial links", () => {

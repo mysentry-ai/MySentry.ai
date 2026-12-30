@@ -87,7 +87,7 @@ const agingInPlace: GuideContent = {
   faqs: [
     { question: "Who should complete the checklist?", answer: "The older adult should participate whenever possible. Family, caregivers, clinicians, pharmacists, therapists, home-safety professionals, and local support organizations may contribute within their roles." },
     { question: "What rooms should we review?", answer: "Review entrances, hallways, bedrooms, bathrooms, kitchen, stairs, outdoor paths, and any area used regularly. Consider lighting, floors, reach, access, communication, and routine." },
-    { question: "Does an app prevent falls?", answer: "No. MySentry does not prevent falls. Supported devices may identify some fall-like events and begin a supported check, but no system detects every event." },
+    { question: "Does an app prevent falls?", answer: "No. Supported devices may identify some fall-like events and begin a supported check." },
     { question: "How should family support respect privacy?", answer: "Agree on contacts, situations, permissions, information sharing, and review dates with the older adult. MySentry does not describe unrestricted continuous access to private wellness data." },
   ],
   setupRequirements: sharedSetup,
