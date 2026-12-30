@@ -5,17 +5,17 @@ import { GuidePage } from "../Guides";
 type PageConfig = ComponentProps<typeof SEOPageTemplate>;
 
 const sharedSetup = {
-  devices: "MySentry starts with a supported smartphone. Wearable controls and device-detected events depend on supported models and configuration.",
+  devices: "MySentry starts with a supported smartphone.",
   permissions: "Choose the permissions that fit the workflow. Notifications, location, motion, background activity, microphone, camera, and contacts are used only by supported features you enable.",
-  connectivity: "Alerts and shared context need an available supported network connection. Keep a local backup for disconnected locations.",
-  limitations: "Check supported devices, app state, permissions, connectivity, plan, region, and service availability before relying on a workflow.",
+  connectivity: "Keep a local backup for disconnected locations.",
+  limitations: "",
 };
 
 const sharedAfterAlert = [
   "The user may cancel or close a supported alert when safe and able to respond.",
   "Configured contacts may receive supported notifications and permitted context for that workflow.",
   "Professional monitoring may attempt contact and coordinate appropriate next steps when available for the configured workflow.",
-  "Call local emergency services directly whenever it is safe and appropriate. Timing, response, and arrival are not guaranteed.",
+  "Call local emergency services directly whenever it is safe and appropriate.",
 ];
 
 const peopleLivingAlone: PageConfig = {
@@ -36,21 +36,21 @@ const peopleLivingAlone: PageConfig = {
   ],
   primaryCta: { text: "Review Individual Plans", href: "/pricing#pricing-plans" },
   secondaryCta: { text: "See How MySentry Works", href: "/how-it-works" },
-  directAnswer: "A personal safety service for someone living alone supplements an agreed routine with a user-activated Panic Alarm, scheduled Safety Checks, trusted contacts, supported device-detected events, and 24/7 professional monitoring included with all paid plans. MySentry depends on the active plan, supported device, settings, permissions, app state, connectivity, region, and service availability. It does not provide continuous supervision or guarantee an emergency outcome.",
+  directAnswer: "A personal safety service for someone living alone supplements an agreed routine with a user-activated Panic Alarm, scheduled Safety Checks, trusted contacts, supported device-detected events, and 24/7 professional monitoring included with all paid plans.",
   howItWorks: [
     "Install MySentry on a supported phone and confirm current plan and regional eligibility.",
     "Choose trusted contacts and supported permissions based on the context you want available during a supported alert.",
     "Schedule a Safety Check before a planned activity or use the Panic Alarm during an urgent concern when safe and able.",
-    "Supported device detected events may begin a safety check, but no phone or wearable detects every event.",
+    "Supported device detected events may begin a safety check.",
   ],
   afterAlert: sharedAfterAlert,
   bestFor: ["Adults who live alone and want a prepared check-in routine", "People who walk, exercise, travel, or run errands independently", "Households coordinating support without constant tracking"],
-  notIdealFor: ["Replacing direct calls to local emergency services", "Continuous supervision or guaranteed detection", "Use without a supported phone, permissions, battery, or connection"],
-  keyTakeaways: ["Start with the routine and people involved, then choose technology that fits.", "Safety Checks and a Panic Alarm support different moments.", "MySentry supplements an independent-living plan and does not replace emergency services."],
+  notIdealFor: ["Replacing direct calls to local emergency services", "", "Use without a supported phone, permissions, battery, or connection"],
+  keyTakeaways: ["Start with the routine and people involved, then choose technology that fits.", "Safety Checks and a Panic Alarm support different moments.", ""],
   faqs: [
     { question: "Does MySentry track someone who lives alone all the time?", answer: "MySentry does not describe unrestricted continuous contact access to private location or wellness data. Sharing depends on supported features, settings, permissions, and active alert workflows." },
-    { question: "What is a scheduled Safety Check?", answer: "A user may schedule a supported check-in before a planned activity. A missed response may continue the configured supported workflow, subject to device, app, permission, connection, plan, and service requirements." },
-    { question: "Will MySentry detect every fall or crash?", answer: "No. Supported detection depends on the device, how it is carried or worn, settings, permissions, app state, connectivity, and event conditions." },
+    { question: "What is a scheduled Safety Check?", answer: "A user may schedule a supported check-in before a planned activity. A missed response may continue the configured supported workflow." },
+    { question: "Will MySentry detect every fall or crash?", answer: "No." },
     { question: "When should I call 911 directly?", answer: "Call 911 or local emergency services whenever you are able to do so safely during an immediate emergency. MySentry adds configured alerts, context, contacts, and monitoring for supported situations." },
   ],
   setupRequirements: sharedSetup,
@@ -91,17 +91,17 @@ const renters: PageConfig = {
   ],
   primaryCta: { text: "Review Individual Plans", href: "/pricing#pricing-plans" },
   secondaryCta: { text: "Explore the Ring Integration", href: "/integrations/ring" },
-  directAnswer: "A personal safety service travels with a renter beyond the apartment and adds supported alerts, scheduled check-ins, trusted contacts, permitted context, and 24/7 professional monitoring included with all paid plans to the property's existing safety measures. MySentry does not replace locks, lighting, cameras, alarms, building security, landlord responsibilities, emergency services, or situational judgment.",
+  directAnswer: "A personal safety service travels with a renter beyond the apartment and adds supported alerts, scheduled check-ins, trusted contacts, permitted context, and 24/7 professional monitoring included with all paid plans to the property's existing safety measures.",
   howItWorks: ["Review the apartment, common areas, access, parking, transit, and neighborhood routines separately.", "Use property and home-security measures appropriate to the residence.", "Configure supported contacts, permissions, Safety Checks, and Panic Alarm access.", "Keep a backup for a lost phone, low battery, unavailable app, or disconnected network."],
   afterAlert: sharedAfterAlert,
   bestFor: ["Renters who want a portable personal-safety routine", "People moving through shared entrances, parking, transit, and neighborhoods", "Ring users comparing home and personal safety layers"],
   notIdealFor: ["Replacing locks, alarms, cameras, building security, or property procedures", "Secret monitoring of roommates or household members", "Use without an available supported phone and connection"],
   keyTakeaways: ["Home security protects a place; a personal safety routine follows the person.", "Use appropriate property measures alongside personal tools.", "MySentry connects supported personal alerts, trusted contacts, and permitted context in a routine that moves beyond the residence."],
   faqs: [
-    { question: "Does MySentry replace apartment security?", answer: "No. MySentry does not replace locks, lighting, cameras, alarms, access control, building security, landlord responsibilities, or emergency services." },
-    { question: "Does MySentry work outside my apartment?", answer: "Supported features may be used in supported locations, subject to device, permissions, app state, network, plan, region, and service availability." },
+    { question: "Does MySentry replace apartment security?", answer: "No." },
+    { question: "Does MySentry work outside my apartment?", answer: "Supported features may be used in supported locations." },
     { question: "How does Ring relate to renter safety?", answer: "The verified Ring page explains the current integration and eligibility. Home-security measures address the property, while MySentry is designed around supported personal alert workflows." },
-    { question: "What if my building has poor mobile service?", answer: "Alert delivery requires an available supported connection. Keep direct emergency numbers, building procedures, nearby contacts, and another backup." },
+    { question: "What if my building has poor mobile service?", answer: "Keep direct emergency numbers, building procedures, nearby contacts, and another backup." },
   ],
   setupRequirements: sharedSetup,
   proofBlocks: [
@@ -137,7 +137,7 @@ const utilityWorkers: PageConfig = {
   ],
   primaryCta: { text: "Discuss Employer Fit", href: "/contact" },
   secondaryCta: { text: "Review Lone Worker Safety", href: "/use-cases/lone-worker-safety-app" },
-  directAnswer: "For utility and field-worker programs, MySentry is a supplemental safety service with user-activated alerts, scheduled Safety Checks, configured contacts, and 24/7 professional monitoring included with all paid plans. The workflow must fit the employer's hazard assessment, training, supervision, communication, security, reporting, and emergency procedures. MySentry does not guarantee legal compliance, universal coverage, detection, delivery, response, or outcome.",
+  directAnswer: "For utility and field-worker programs, MySentry is a supplemental safety service with user-activated alerts, scheduled Safety Checks, configured contacts, and 24/7 professional monitoring included with all paid plans. The workflow must fit the employer's hazard assessment, training, supervision, communication, security, reporting, and emergency procedures.",
   howItWorks: ["The employer assesses hazards by role, task, location, travel, schedule, and communication coverage.", "The team defines check-ins, internal contacts, direct emergency steps, and a disconnected backup.", "Workers who meet the service requirements configure the supported device, app, permissions, contacts, and plan.", "The employer reviews incidents, worker feedback, device limits, and changing conditions."],
   afterAlert: ["Workers follow employer and site procedures, including direct calls when appropriate.", ...sharedAfterAlert.slice(1)],
   bestFor: ["Utility and field teams evaluating a supplemental layer", "Programs with defined contacts, escalation, and disconnected backups", "Employers prepared to verify eligibility and responsibilities"],
@@ -145,15 +145,15 @@ const utilityWorkers: PageConfig = {
   keyTakeaways: ["Start with work, hazards, locations, and employer responsibilities.", "Define the human response and disconnected backup before choosing an app.", "Connect MySentry alerts to documented contacts, escalation roles, training, and backup procedures."],
   faqs: [
     { question: "Does MySentry make a program legally compliant?", answer: "No. Requirements vary by jurisdiction, industry, role, hazard, and employer obligations. Obtain qualified legal and safety guidance." },
-    { question: "Does MySentry work in every remote location?", answer: "No. Alert delivery and shared context require an available supported connection. Employers need a separate process for disconnected work." },
+    { question: "Does MySentry work in every remote location?", answer: "No. Employers need a separate process for disconnected work." },
     { question: "Do supervisors continuously track workers?", answer: "This page does not claim unrestricted continuous tracking. Access depends on supported roles, settings, permissions, plan, and active workflows, subject to policy and law." },
-    { question: "Does MySentry replace radios or dispatch?", answer: "No. MySentry does not replace site communication, radios, dispatch, supervision, security, work procedures, or direct emergency calls." },
+    { question: "Does MySentry replace radios or dispatch?", answer: "No." },
   ],
   setupRequirements: {
     devices: "Currently supported worker phones and any supported optional wearable configuration approved by the employer.",
     permissions: "Permissions depend on enabled features, account roles, employer policy, applicable law, and worker notice or consent requirements.",
-    connectivity: "Alert delivery and shared context require an available supported connection. Maintain an employer-defined disconnected backup.",
-    limitations: "MySentry does not replace hazard controls, training, supervision, dispatch, radios, security, reporting, emergency procedures, or legal guidance.",
+    connectivity: "Maintain an employer-defined disconnected backup.",
+    limitations: "",
   },
   proofBlocks: [
     { claim: "Program fit comes first", detail: "The employer defines hazards, controls, training, check-ins, escalation, and backups before adding technology." },

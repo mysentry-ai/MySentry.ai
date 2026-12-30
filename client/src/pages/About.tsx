@@ -79,7 +79,7 @@ export const About = () => {
               <div className="space-y-10">
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">Support depends on your setup.</h3>
-                  <p className="text-lg opacity-90 leading-relaxed">Response options depend on your device, settings, permissions, connectivity, region, and service availability. Review the current service details to understand what applies to your setup.</p>
+                  <p className="text-lg opacity-90 leading-relaxed">Review the current service details to understand what applies to your setup.</p>
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">Privacy is part of setup.</h3>
@@ -87,7 +87,7 @@ export const About = () => {
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3 text-[#d6f4ff] font-barlow uppercase">We document what is available.</h3>
-                  <p className="text-lg opacity-90 leading-relaxed">Features and guidance are updated as support details are confirmed. MySentry does not guarantee detection, contact, escalation, response, or outcome.</p>
+                  <p className="text-lg opacity-90 leading-relaxed">Features and guidance are updated as support details are confirmed.</p>
                 </div>
               </div>
             </div>

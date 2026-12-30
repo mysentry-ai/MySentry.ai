@@ -100,7 +100,7 @@ const page: CampaignPageData = {
       "layout": "split",
       "demo": "setup",
       "tone": "soft",
-      "note": "Screen visits and arrange escorts and training first. MySentry does not replace workplace controls or certify compliance."
+      "note": "Screen visits and arrange escorts and training first."
     },
     {
       "id": "one-owner",
@@ -111,7 +111,7 @@ const page: CampaignPageData = {
       "layout": "steps",
       "demo": "response-flow",
       "tone": "light",
-      "note": "Detection, contact and rescue are not guaranteed. Call emergency services first when safe and able."
+      "note": "Call emergency services first when safe and able."
     },
     {
       "id": "supplemental-layer",
@@ -125,7 +125,7 @@ const page: CampaignPageData = {
         {
           "title": "Schedule a MeetSafe check",
           "text": "Set a MeetSafe check for the end of a solo visit or shift. Name who follows up if confirmation is missing, alongside your workplace procedure.",
-          "note": "A missed check does not guarantee emergency response.",
+          "note": "",
           "image": {
             "src": "/assets/meetsafe-mockup.svg",
             "alt": "Genuine MySentry MeetSafe scheduled check composition",
@@ -189,7 +189,7 @@ const page: CampaignPageData = {
         },
         {
           "title": "A lone driver cannot call",
-          "text": "A crash leaves a lone driver unable to call. Confirm supported crash checks alongside your post-crash plan; not every crash is detected.",
+          "text": "A crash leaves a lone driver unable to call. Confirm supported crash checks alongside your post-crash plan.",
           "problemId": "08-06",
           "image": {
             "src": "/images/cdn/hero-employers-WnPSZ2hE3S9vMko2bCkbw7.webp",
@@ -222,15 +222,15 @@ const page: CampaignPageData = {
         },
         {
           "question": "What does a worker need?",
-          "answer": "Confirm supported devices, permissions, connectivity and worker consent. Native Apple and Galaxy SOS remain independent options; MySentry does not replace them."
+          "answer": "Confirm supported devices, permissions, connectivity and worker consent."
         },
         {
           "question": "Is response guaranteed?",
-          "answer": "No. Paid-plan monitoring reviews supported incidents. Detection, delivery, contact, dispatch, arrival, rescue and outcomes are not guaranteed. MySentry does not replace emergency services."
+          "answer": "No. Paid-plan monitoring reviews supported incidents."
         },
         {
           "question": "Is Family GPS workforce tracking?",
-          "answer": "No. Family Plan GPS shows last reported location, update time and recognized zone crossings. Only the Family Admin manages zones, assignments and event types. Assigned children share available location without in-app acceptance; adult account permissions, OS permissions, connectivity and privacy apply. Zone notifications never trigger Panic, emergency services, professional monitoring or Ring."
+          "answer": "No. Family Plan GPS shows last reported location, update time and recognized zone crossings. Only the Family Admin manages zones, assignments and event types. Assigned children share available location without in-app acceptance. Zone notifications never trigger Panic, emergency services, professional monitoring or Ring."
         },
         {
           "question": "When is Ring context shared?",

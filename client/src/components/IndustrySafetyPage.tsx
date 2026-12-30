@@ -36,7 +36,7 @@ export default function IndustrySafetyPage({
       ]}
       primaryCta={{ text: "Book a Demo", href: "/contact" }}
       secondaryCta={{ text: "Review How MySentry Works", href: "/how-it-works" }}
-      directAnswer={`MySentry is a workforce safety and health monitoring service that gives ${industry.toLowerCase()} teams one configured workflow for worker alerts and Safety Checks, supported-device signals, permitted context, and agreed contacts. Agents review permitted alert context through 24/7 professional monitoring included with all paid plans, subject to service availability. Emergency escalation follows verification and the applicable response process; dispatch and arrival are not guaranteed.`}
+      directAnswer={`MySentry is a workforce safety and health monitoring service that gives ${industry.toLowerCase()}teams one configured workflow for worker alerts and Safety Checks, supported-device signals, permitted context, and agreed contacts. Agents review permitted alert context through 24/7 professional monitoring included with all paid plans, subject to service availability. Emergency escalation follows verification and the applicable response process.`}
       howItWorks={[
         "Each worker installs MySentry on a currently supported device and completes the required setup.",
         "The organization documents the intended alert, contact, and escalation workflow for each covered role.",
@@ -47,7 +47,7 @@ export default function IndustrySafetyPage({
         "The worker may cancel or close the alert if safe and able to respond.",
         "Agents review the permitted context received through the active professional monitoring workflow.",
         "Designated organizational contacts may be notified according to the configured workflow.",
-        "Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed.",
+        "Any escalation to emergency services, including 911, follows verification and the applicable response process.",
       ]}
       bestFor={audienceExamples}
       notIdealFor={[
@@ -61,22 +61,22 @@ export default function IndustrySafetyPage({
         "Connect MySentry alerts to the organization's documented contacts, escalation steps, training, and emergency procedures.",
       ]}
       faqs={[
-        { question: `How does MySentry support ${industry.toLowerCase()} workers?`, answer: "On a supported, configured setup, workers use Panic Alarm and Safety Checks to start an alert plan. Supported fall or crash signals follow configured event checks. Location, audio, video or account context depends on device support, permissions and connectivity." },
+        { question: `How does MySentry support ${industry.toLowerCase()} workers?`, answer: "On a supported, configured setup, workers use Panic Alarm and Safety Checks to start an alert plan. Supported fall or crash signals follow configured event checks." },
         { question: "Does MySentry guarantee regulatory compliance?", answer: "No. MySentry does not certify OSHA, HIPAA, labor, privacy, school, hospitality, or other regulatory compliance. Review applicable requirements with qualified counsel and safety professionals." },
         { question: "What privacy boundaries apply to workforce use?", answer: "MySentry should not be described or deployed as covert tracking. Workforce use requires clear policy, appropriate consent, defined permissions, and review of applicable laws and agreements." },
-        { question: "What happens when connectivity is unavailable?", answer: "Alert delivery and shared context require an available supported connection. Organizations should confirm coverage and maintain a separate procedure for disconnected areas." },
+        { question: "What happens when connectivity is unavailable?", answer: "Organizations should confirm coverage and maintain a separate procedure for disconnected areas." },
         { question: "When should a worker call emergency services directly?", answer: "During an immediate emergency, call 911 or local emergency services directly when safe and able, following the organization's approved procedure. MySentry supports that plan through configured alerts, permitted context, contacts and monitoring options." },
       ]}
       setupRequirements={{
         devices: "Currently supported phones and, for optional wearable features, a supported watch-phone configuration. Confirm exact compatibility before rollout.",
-        permissions: "Notification, location, motion, background, microphone, camera, and contact permissions depend on the approved workflow and device support.",
-        connectivity: "Alert delivery and shared context require an available supported network connection. Confirm coverage across intended work areas.",
-        limitations: "Feature operation depends on supported devices, app state, permissions, connectivity, plan, region, and service availability. Employers remain responsible for applicable safety, privacy, labor, and emergency procedures.",
+        permissions: "",
+        connectivity: "Confirm coverage across intended work areas.",
+        limitations: "Employers remain responsible for applicable safety, privacy, labor, and emergency procedures.",
       }}
       proofBlocks={[
         { claim: "User-activated safety controls", detail: "Start a Panic Alarm through supported phone, watch or configured voice controls, with the required device setup, permissions and connectivity." },
         { claim: "Permission-based alert context", detail: "Available location, audio, video, contact, or account context depends on feature support and enabled permissions." },
-        { claim: "Configurable organizational workflow", detail: "Agree designated contacts and internal response procedures around configured MySentry alerts. The service does not guarantee compliance." },
+        { claim: "Configurable organizational workflow", detail: "Agree designated contacts and internal response procedures around configured MySentry alerts." },
       ]}
       relatedLinks={[
         { text: "Lone Worker Safety Service", href: "/use-cases/lone-worker-safety-app" },

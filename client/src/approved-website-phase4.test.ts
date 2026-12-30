@@ -134,13 +134,14 @@ describe("approved website phase four static capture integration", () => {
     expect(CANONICAL_REDIRECTS["/guides/professional-monitoring"]).toBe("/features/24-7-professional-monitoring");
   });
 
-  it.each(guidePaths)("keeps one exact checklist at the end of %s, with related guide context and final boundaries intact", route => {
+  it.each(guidePaths)("keeps one exact checklist at the end of %s without the removed service-information block", route => {
     const html = GUIDE_PAGE_HTML[route];
     const id = `guide-${route.split("/").pop()}-checklist`;
     assertChecklist(html, id, route, GUIDE_CONTENT[route].h1);
     expect(html.indexOf('id="guide-close"')).toBeLessThan(html.indexOf(`id="${id}"`));
-    expect(html).toContain(agingChecklistCaptureHtml(id, route, GUIDE_CONTENT[route].h1) + '</div></div></section><section class="gps-section gps-soft"><div class="gps-wrap"><h2>Important service information</h2>');
-    expect(html).toContain(BOUNDARIES);
+    expect(html).toContain(agingChecklistCaptureHtml(id, route, GUIDE_CONTENT[route].h1) + '</div></div></section>');
+    expect(BOUNDARIES).toBe("");
+    expect(html).not.toContain("Important service information");
     expect(html).not.toMatch(/<footer\b/);
     expect(html).not.toContain("/approved-plan-assets/");
     if (route === "/guides/lone-worker-safety") {

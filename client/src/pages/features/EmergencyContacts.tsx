@@ -9,7 +9,7 @@ export default function EmergencyContacts() {
       label="Feature"
       h1="Keep Trusted Contacts Informed During an Alert"
       h1Sub="Prepare up to 5 people before you need to reach them."
-      heroDescription="MySentry lets you configure up to 5 trusted contacts for supported safety alerts. The information they receive depends on feature support, your settings and permissions, connectivity, and the active workflow."
+      heroDescription="MySentry lets you configure up to 5 trusted contacts for supported safety alerts."
       problem="In a stressful moment, contacting several people and explaining your location or status may be difficult."
       empathy="A prepared contact list may make communication simpler without giving anyone continuous access to your private information."
       steps={[
@@ -30,7 +30,7 @@ export default function EmergencyContacts() {
         "Configured contacts may receive an alert through supported channels.",
         "Available location or status context may be included according to your permissions.",
         "An applicable professional monitoring workflow may run separately from contact notifications.",
-        "Notification delivery, response, escalation, and arrival are not guaranteed.",
+        "",
       ]}
       bestFor={["Individuals who want a prepared contact plan", "Families supporting a loved one", "People who work, exercise, travel, or commute alone"]}
       notIdealFor={["Secret or non-consensual tracking", "Replacing a direct call to 911 or local emergency services", "Use without accurate contact details or an available connection"]}
@@ -47,9 +47,9 @@ export default function EmergencyContacts() {
       ]}
       setupRequirements={{
         devices: "A supported smartphone with the MySentry app and accurate contact information.",
-        permissions: "Notifications, contacts, location, and other context permissions depend on the features you enable.",
-        connectivity: "Notification delivery and shared context require an available supported network connection.",
-        limitations: "MySentry does not guarantee message delivery, contact response, monitoring escalation, emergency-service response, or arrival.",
+        permissions: "",
+        connectivity: "",
+        limitations: "",
       }}
       proofBlocks={[
         { claim: "Up to 5 trusted contacts", detail: "A user may prepare a small, focused contact network inside MySentry." },

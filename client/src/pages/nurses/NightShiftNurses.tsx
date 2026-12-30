@@ -37,17 +37,17 @@ export default function NightShiftNurses() {
         { title: "Plan for fatigue without making a diagnosis", description: "Use rest, a ride, public transit, a hotel, a family pickup, or employer resources when needed. MySentry does not decide whether it is safe to drive." },
       ]}
       limitations={[
-        "MySentry does not diagnose fatigue, impairment, illness, sleep deprivation, or fitness to work or drive.",
-        "Supported-device crash or fall detection may miss events or activate when no emergency exists, and it does not guarantee alert delivery or response.",
+        "",
+        "",
         "Parking structures, elevators, basements, rural routes, app state, battery, permissions, and network conditions may affect available features and context.",
-        "MySentry does not replace a security escort, safe transportation, employer policy, workplace reporting, clinical judgment, or direct emergency contact.",
+        "",
       ]}
       evidenceText="CDC and NIOSH identify fatigue, schedule changes, procedures, training, and workplace violence as relevant healthcare-worker safety concerns. A responsible night-shift page should therefore focus on preparation and approved resources rather than claiming that an app measures readiness or prevents an incident."
       faqs={[
-        { question: "Does MySentry determine whether I am too tired to drive?", answer: "No. MySentry does not diagnose fatigue, impairment, or fitness to drive. Use rest, alternate transportation, employer resources, and professional guidance when needed." },
+        { question: "Does MySentry determine whether I am too tired to drive?", answer: "No. Use rest, alternate transportation, employer resources, and professional guidance when needed." },
         { question: "Is a Safety Check available for the walk to my car?", answer: "A supported Safety Check may support a planned transition. Confirm the timer, contacts, permissions, connectivity, and configured follow-up, and use a security escort when available." },
-        { question: "Does crash detection guarantee help after a collision?", answer: "No. Supported-device detection depends on the device, how it is carried or worn, settings, permissions, app state, connectivity, and event conditions. Delivery and response are not guaranteed." },
-        { question: "Will MySentry work in a parking garage?", answer: "Operation is not guaranteed. Structures and underground areas may limit network and location availability, so keep an alternative call or escort plan." },
+        { question: "Does crash detection guarantee help after a collision?", answer: "No." },
+        { question: "Will MySentry work in a parking garage?", answer: "Structures and underground areas may limit network and location availability, so keep an alternative call or escort plan." },
         { question: "Does my family have access to my full commute?", answer: "MySentry does not describe unrestricted continuous family tracking. Supported location or alert context follows the selected feature, permissions, settings, and active workflow." },
         { question: "Do I need a smartwatch on night shift?", answer: "No wearable is required for every feature. Supported controls, detection, and wellness context require a supported watch and current compatibility." },
         { question: "How does MySentry fit with the hospital's after-hours security process?", answer: "Follow employer entrance, escort, security, reporting, and emergency procedures. MySentry may add approved personal alerts, Safety Checks, contacts, context, and professional monitoring as a supplemental option." },

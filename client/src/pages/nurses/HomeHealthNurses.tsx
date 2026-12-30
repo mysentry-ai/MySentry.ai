@@ -38,19 +38,19 @@ export default function HomeHealthNurses() {
       ]}
       limitations={[
         "Private homes and community locations may have weak or unavailable connectivity, which may prevent or delay alert delivery and shared context.",
-        "Supported-device detection may miss an event or activate when no emergency exists. It is not a substitute for a user-initiated call when one is possible.",
+        "Supported-device detection may miss an event or activate when no emergency exists.",
         "MySentry does not screen a residence, authorize a visit, provide a security escort, enforce an agency policy, or complete required workplace reporting.",
-        "Detection, delivery, contact, escalation, emergency-service response, arrival, and outcomes are not guaranteed.",
+        "",
       ]}
       evidenceText="NIOSH and OSHA describe healthcare workplace-violence prevention as a comprehensive employer responsibility involving assessment, controls, training, reporting, and response planning. A personal app may be one supplemental layer, but it should never be presented as the workplace program itself."
       faqs={[
         { question: "How does MySentry fit with my agency's home-visit safety policy?", answer: "Follow the agency's visit screening, supervisor, check-in, withdrawal, incident-reporting, and emergency procedures. MySentry connects approved personal alerts, Safety Checks, contacts, and permitted context to that plan." },
         { question: "Are scheduled check-ins available for home visits?", answer: "A Safety Check may be available with the selected configuration. Confirm the duration, contacts, permissions, connectivity, and configured follow-up before relying on it." },
         { question: "Will MySentry work inside every home?", answer: "No service works in every setting. Building materials, device condition, app state, permissions, battery, and network availability may affect operation." },
-        { question: "Does MySentry automatically send emergency services to the home?", answer: "No automatic dispatch or arrival is guaranteed. A configured professional-review workflow may review permitted context, attempt contact, and coordinate next steps when appropriate. Call 911 directly whenever it is safe and possible." },
+        { question: "Does MySentry automatically send emergency services to the home?", answer: "A configured professional-review workflow may review permitted context, attempt contact, and coordinate next steps when appropriate. Call 911 directly whenever it is safe and possible." },
         { question: "Does my agency or family have continuous access to my location?", answer: "MySentry does not describe unrestricted continuous access to private wellness information. Any supported alert or location context follows the selected feature, permissions, settings, and policy." },
         { question: "Is a smartwatch required?", answer: "No smartwatch is required for every MySentry feature. Wearable controls, supported-device detection, and wellness context require a supported device and current compatibility." },
-        { question: "What should I do when a visit has no reliable signal?", answer: "Use the agency's disconnected-location procedure. Alert delivery and shared context require an available supported connection, so a separate check-in or escalation method is essential." },
+        { question: "What should I do when a visit has no reliable signal?", answer: "Use the agency's disconnected-location procedure." },
         { question: "Is MySentry available for an employer-provided home health team?", answer: "Employers may review workforce options, but device eligibility, employee consent, policy alignment, permissions, regions, and service terms must be confirmed before rollout." },
       ]}
       relatedLinks={[

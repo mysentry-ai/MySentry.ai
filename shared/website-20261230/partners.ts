@@ -44,8 +44,7 @@ const page: ApprovedPage = {
       id: "partner-story",
       eyebrow: "Illustrative customer story",
       heading: "Her house is protected. She is not.",
-      body: paragraph("Meet Margaret, 74. She is one of your monitored customers. Her alarm is set and her house is covered. Then she walks out of her front door, and the coverage stops. One afternoon she falls and cannot respond. Her watch detects the fall. MySentry starts a safety check, then sends a Panic Alarm to Rapid Response and her chosen contacts at the same time, with her location, her phone battery level and, when she allows it, live audio and video. Rapid Response reviews the alarm and contacts local emergency services when appropriate. Margaret never had to say a word. Your customers already trust you with their homes. MySentry lets you protect the people inside them, everywhere they go.")
-        + `<p class="gps-note">${escapeHtml("Features need compatible devices, permissions and a connection. Wellness readings are not a diagnosis. Detection and emergency response are not guaranteed.")}</p>`,
+      body: paragraph("Meet Margaret, 74. She is one of your monitored customers. Her alarm is set and her house is covered. Then she walks out of her front door, and the coverage stops. One afternoon she falls and cannot respond. Her watch detects the fall. MySentry starts a safety check, then sends a Panic Alarm to Rapid Response and her chosen contacts at the same time, with her location, her phone battery level and, when she allows it, live audio and video. Rapid Response reviews the alarm and contacts local emergency services when appropriate. Margaret never had to say a word. Your customers already trust you with their homes. MySentry lets you protect the people inside them, everywhere they go."),
       // The private v2 webinar animation could not be retrieved. No substitute.
       cta: true,
     },
@@ -53,7 +52,7 @@ const page: ApprovedPage = {
       id: "partner-service",
       heading: "One service. Hardware your customers already own.",
       body: paragraph("MySentry is personal safety, health monitoring and Family GPS on a phone and smartwatch: critical health readings and alerts first, a panic alarm by voice, watch tap or phone, supported fall and crash detection, and 24/7 professional monitoring provided by Rapid Response Monitoring. No new panel to install. No truck roll for the core service.")
-        + `<p class="gps-note">${escapeHtml("Illustrative regular-price scenario: the $15 Individual plan, $30 Family plan and $8 employer price below are the example's regular-price basis, not the current public sale offers.")}</p>`
+        + `<p class="gps-note">${escapeHtml("the $15 Individual plan, $30 Family plan and $8 employer price below are the example's regular-price basis, not the current public sale offers.")}</p>`
         + `<div class="gps-setup">`
         + `<article>${heading("For households")}${paragraph("A Family plan covers up to six people. An Individual plan, $15 a month, fits customers who live alone, like Margaret.")}</article>`
         + `<article>${heading("For employers")}${paragraph("A license for each participating worker. Employers pay per worker per month, $8 in the example below. Lone workers get MeetSafe check-ins and a panic alarm that reaches the monitoring team.")}</article>`
@@ -89,14 +88,11 @@ const page: ApprovedPage = {
     },
     {
       id: "partner-money",
-      eyebrow: "Illustrative regular-price scenario",
       heading: "The simple money picture.",
       body: paragraph("Every Family plan pays you $7.50 a month, 25 percent of $30. Every paid worker license pays you $2 a month, 25 percent of the $8 employer price.")
-        + `<table class="gps-table"><caption>${escapeHtml("Illustrative regular-price scenario")}</caption><thead><tr><th scope="col">${escapeHtml("Scenario")}</th></tr></thead><tbody>`
+        + `<table class="gps-table"><thead><tr><th scope="col">${escapeHtml("Scenario")}</th></tr></thead><tbody>`
         + moneyStatements.map(text => `<tr><td>${escapeHtml(text)}</td></tr>`).join("")
-        + `</tbody></table>`
-        + `<p class="gps-note">${escapeHtml("Illustrative gross commissions before costs. Your agreement sets the rates.")}</p>`
-        + `<p class="gps-note">${escapeHtml("Commissions are paid monthly. Check how discounts, annual plans and cancellations, including refunds, affect the amount before you quote a margin.")}</p>`,
+        + `</tbody></table>`        + `<p class="gps-note">${escapeHtml("Commissions are paid monthly. Check how discounts, annual plans and cancellations, including refunds, affect the amount before you quote a margin.")}</p>`,
       tone: "soft",
     },
     {

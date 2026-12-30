@@ -24,8 +24,7 @@ export default function SecureRoute() {
               MySentry is reviewing platform, plan, permission, connectivity, and regional requirements for route-based journey support. This page will be updated only after current production availability and limitations are confirmed.
             </p>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#475569]">
-              For safety tools available on supported devices today, review Panic Alarm, MeetSafe check-ins, Family Connectivity, and professional monitoring options. Feature behavior can vary by device, operating system, permissions, plan, connectivity, and region.
-            </p>
+              For safety tools available on supported devices today, review Panic Alarm, MeetSafe check-ins, Family Connectivity, and professional monitoring options.</p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <Link href="/features" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#004F7B] px-7 py-3 font-bold text-white transition-colors hover:bg-[#003A5B]">
                 Explore Current Features <ArrowRight className="h-4 w-4" aria-hidden="true" />

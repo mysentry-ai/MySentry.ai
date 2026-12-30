@@ -129,7 +129,7 @@ const page: CampaignPageData = {
       kicker: "After an alert",
       title: "Agree who acts before the next walk or drive",
       text: "Before a walk or drive, agree which contact checks an alert and who follows up if that person is unavailable. Head out with named roles, rather than assuming someone else will act.",
-      note: "Detection, alert delivery, contact, emergency dispatch and rescue are not guaranteed.",
+      note: "",
       layout: "steps",
       demo: "response-flow",
       tone: "light"
@@ -168,11 +168,11 @@ const page: CampaignPageData = {
         },
         {
           question: "Is professional monitoring always watching?",
-          answer: "No. Paid-plan monitoring reviews supported incidents and alerts, not continuous surveillance. Detection, delivery, response timing and safety are not guaranteed. MySentry does not diagnose or predict medical emergencies."
+          answer: "No. Paid-plan monitoring reviews supported incidents and alerts, not continuous surveillance."
         },
         {
           question: "Who manages Family GPS zones?",
-          answer: "Only the Family Admin manages zones, assignments and event types. New members need assignment. Available child sharing is automatic after assignment, without separate in-app acceptance. OS permissions, connectivity and adult account permissions apply."
+          answer: "Only the Family Admin manages zones, assignments and event types. New members need assignment. Available child sharing is automatic after assignment, without separate in-app acceptance."
         },
         {
           question: "What does Ring add?",

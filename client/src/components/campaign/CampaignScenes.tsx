@@ -11,7 +11,7 @@ export function ServiceVisual({ mode }: { mode: "response-flow" | "setup" }) {
     { title: "Your settings", text: "Check connection, device permissions and the controls you plan to use.", icon: Settings },
     { title: "Your people", text: "Choose trusted contacts. Agree what they should do alongside your local emergency plan.", icon: Users },
   ] : [
-    { title: "Start an alert", text: "Use a configured Panic control, or a supported safety check. Detection and delivery are not guaranteed.", icon: Bell },
+    { title: "Start an alert", text: "Use a configured Panic control, or a supported safety check.", icon: Bell },
     { title: "Add context", text: "Available location and other permitted context help explain the supported incident.", icon: MapPin },
     { title: "Coordinate next steps", text: "Chosen contacts and paid-plan professional monitoring form your response plan. Emergency escalation follows verification.", icon: ShieldCheck },
   ];

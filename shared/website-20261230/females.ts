@@ -68,7 +68,7 @@ const page: ApprovedPage = {
           ),
           card(
             "The drive home",
-            "The route is unfamiliar. Plan a Safety Check for an unfamiliar route and keep supported Panic Alarm controls within reach. Share only the trip context you permit. Features depend on your device, settings, region, and connection.",
+            "The route is unfamiliar. Plan a Safety Check for an unfamiliar route and keep supported Panic Alarm controls within reach. Share only the trip context you permit.",
             "/images/challenge-female-rideshare-800w.jpg",
             "Woman in a car looking at her smartwatch",
           ),
@@ -86,8 +86,7 @@ const page: ApprovedPage = {
         paragraph("Start with supported critical health readings and wellness awareness.") +
         paragraph("MySentry brings supported critical health readings, personal alerts, trusted contacts and 24/7 professional monitoring into one connected service. Start with your wellbeing before your next run, shift, or ride home.") +
         paragraph("MySentry learns your usual resting heart rate from a supported watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.") +
-        paragraph("Available readings depend on your device, region, settings, permissions, and connection. Private wellness information remains restricted. MySentry does not diagnose conditions or replace medical advice. If you feel unwell, seek appropriate care rather than relying on an app reading.", "gps-note") +
-        paragraph("Health readings support wellness awareness, not diagnosis.", "gps-note") +
+        paragraph("Private wellness information remains restricted. If you feel unwell, seek appropriate care rather than relying on an app reading.", "gps-note") +
         link("See supported health features", "/features/health-monitoring"),
       image: wellness,
       imageAlt: "MySentry wellness readings on a phone and compatible watch",
@@ -112,7 +111,6 @@ const page: ApprovedPage = {
             undefined,
             undefined,
             paragraph("An Automated Call may help you create a reason to leave. It is not an emergency service, does not contact others automatically, and should not replace calling local emergency services when needed.", "gps-note") +
-            paragraph("Do not rely on a guaranteed time. Availability and behavior can depend on device support, app state, notification settings, operating system behavior, plan, and other conditions.", "gps-note") +
             link("Explore Automated Call", "/features/automated-call"),
           ),
           card(
@@ -121,12 +119,12 @@ const page: ApprovedPage = {
             panicTrigger,
             "MySentry app home screen with the big red PANIC button",
             paragraph("You have 10 seconds to cancel an accidental in-app alarm.") +
-            paragraph("Use a supported, configured control to start an alert if a situation feels wrong. Delivery depends on permissions and connectivity.", "gps-note") +
+            paragraph("Use a supported, configured control to start an alert if a situation feels wrong.", "gps-note") +
             link("Explore Panic Alarm", "/features/panic-button-app"),
           ),
           card(
             "Safety Check: when someone is not answering",
-            "Send a Safety Check to a chosen contact when a call goes unanswered. Both people need active registered accounts. Sound and delivery depend on recipient settings and connection. An unanswered contact check does not automatically call professional monitoring.",
+            "Send a Safety Check to a chosen contact when a call goes unanswered. Both people need active registered accounts. An unanswered contact check does not automatically call professional monitoring.",
             undefined,
             undefined,
             link("Review contact setup", "/features/emergency-contacts"),
@@ -162,7 +160,7 @@ const page: ApprovedPage = {
             alt: "Illustrative professional monitoring agent at a monitoring station",
           },
         ]) +
-        paragraph("An alert does not guarantee detection, delivery, contact, dispatch, or arrival. MySentry does not replace emergency services or medical advice. In an emergency, call 911 or local emergency services directly if safe and able.", "gps-note"),
+        paragraph("In an emergency, call 911 or local emergency services directly if safe and able.", "gps-note"),
       cta: true,
     },
     {
@@ -191,7 +189,7 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("Your readings in view. Your contacts chosen. A check-in planned before you go.") +
-        paragraph("Support for your safety plan, not a guarantee of safety.", "gps-note") +
+        paragraph("Support for your safety plan.", "gps-note") +
         link("Read the setup guide", "/how-it-works"),
       cta: true,
     },
@@ -203,7 +201,6 @@ const page: ApprovedPage = {
       body:
         monthlyPricingSummaryHtml() +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
-        paragraph("Feature availability depends on supported devices, region, connectivity, and permissions.", "gps-note") +
         link("Compare plan details", "/pricing#pricing-plans"),
       cta: true,
     },
@@ -218,7 +215,7 @@ const page: ApprovedPage = {
           },
           {
             question: "What if I can’t reach my phone?",
-            answer: "Set up a voice command or use a compatible watch to start a Panic Alarm. With enabled fall or crash detection on supported devices, or a missed MeetSafe check-in, an alert may move forward when you cannot answer. Not every event is detected; connectivity and permissions are required. MySentry does not detect aggression automatically.",
+            answer: "Set up a voice command or use a compatible watch to start a Panic Alarm. With enabled fall or crash detection on supported devices, or a missed MeetSafe check-in, an alert may move forward when you cannot answer. MySentry does not detect aggression automatically.",
           },
           {
             question: "Who gets my alert?",
@@ -230,11 +227,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Does a missed check-in guarantee emergency services?",
-            answer: "No. Alert delivery, monitoring contact, escalation, emergency-service response, and arrival depend on the circumstances and are not guaranteed.",
+            answer: "No.",
           },
           {
             question: "Do I need to buy a watch?",
-            answer: "No. Get started with your compatible phone. A supported device is required for available wellness readings and fall detection. Check device and region support, connectivity, settings and permissions; not every event is detected.",
+            answer: "No. Get started with your compatible phone. A supported device is required for available wellness readings and fall detection. Check device and region support, connectivity, settings and permissions.",
           },
           {
             question: "What does Family GPS show?",

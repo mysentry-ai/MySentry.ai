@@ -19,7 +19,7 @@ export default function AutomatedCall() {
       ]}
       primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
       secondaryCta={{ text: "Explore Safety Check-Ins", href: "/features/safety-check-in-app" }}
-      directAnswer="An available Automated Call feature can support a planned, discreet exit from an uncomfortable situation by scheduling a call on a supported device. It does not guarantee a particular appearance, delivery time, result, or safe outcome, and it does not replace emergency services or a personal safety plan."
+      directAnswer="An available Automated Call feature can support a planned, discreet exit from an uncomfortable situation by scheduling a call on a supported device."
       howItWorks={[
         "Confirm that the current feature is available for your supported device, plan, app version, and notification settings.",
         "Schedule the call according to the available feature controls and keep your own transport, contact, and exit plan in mind.",
@@ -27,14 +27,14 @@ export default function AutomatedCall() {
       ]}
       afterAlert={[
         "A scheduled call is separate from emergency response and may not include contact, monitoring, or escalation.",
-        "If you use another MySentry safety feature, available behavior depends on the selected feature, settings, permissions, connectivity, plan, region, and service availability.",
+        "",
         "An emergency requires your judgment and a direct call to 911 or local emergency services when it is safe and appropriate.",
       ]}
       bestFor={["People who want a planned exit from an uncomfortable meeting or date", "Users who prefer to prepare a simple departure plan before a social situation", "People who will keep their own transport, contacts, and emergency options available"]}
-      notIdealFor={["An active emergency", "A replacement for calling emergency services or seeking local help", "A guarantee that a call will be delivered, look a certain way, or resolve a situation"]}
+      notIdealFor={["An active emergency", "A replacement for calling emergency services or seeking local help", ""]}
       keyTakeaways={["Plan an exit before a situation becomes difficult.", "Confirm whether the available feature supports your device, app version, plan, and settings.", "Use a scheduled call as one small tool, not as an emergency-response service.", "Keep trusted contacts, transport choices, and local emergency options in your plan."]}
       faqs={[
-        { question: "Is Automated Call an emergency service?", answer: "No. A scheduled call is not an emergency service and does not guarantee alert delivery, contact, monitoring, escalation, response, or outcome." },
+        { question: "Is Automated Call an emergency service?", answer: "No. A scheduled call is not an emergency service." },
         { question: "Can I rely on it in an emergency?", answer: "No. Call 911 or local emergency services directly whenever it is safe and appropriate. Keep a separate plan for an urgent or disconnected situation." },
         { question: "Will the call always arrive at the exact time I choose?", answer: "Do not rely on a guaranteed time. Availability and behavior can depend on device support, app state, notification settings, operating system behavior, plan, and other conditions." },
         { question: "How should I decide whether it fits my plan?", answer: "Review current eligibility and feature behavior, then decide whether a planned call, a Safety Check, trusted contacts, or a direct emergency call is appropriate for the situation." },
@@ -42,8 +42,8 @@ export default function AutomatedCall() {
       setupRequirements={{
         devices: "A currently supported smartphone and an eligible app configuration. Confirm exact support before use.",
         permissions: "Notification permissions and other settings can affect available feature behavior. Review the current app guidance before scheduling a call.",
-        connectivity: "Availability can vary with device state, notifications, and supported connectivity. Maintain a separate backup plan.",
-        limitations: "Automated Call is a supplemental planning feature. It is not an emergency service and does not guarantee delivery, contact, response, or outcome.",
+        connectivity: "Maintain a separate backup plan.",
+        limitations: "Automated Call is a supplemental planning feature. It is not an emergency service.",
       }}
       proofBlocks={[
         { claim: "A planned exit tool", detail: "A scheduled call can be one practical cue to leave an uncomfortable situation without treating it as an emergency response system." },

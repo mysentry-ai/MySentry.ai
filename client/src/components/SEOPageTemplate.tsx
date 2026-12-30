@@ -110,6 +110,15 @@ export default function SEOPageTemplate({
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const templateId = useId();
   const showHeroLabel = label.trim().toLowerCase() !== "feature";
+  steps = steps.filter(step => step.description.trim());
+  howItWorks = howItWorks.filter(item => item.trim());
+  afterAlert = afterAlert.filter(item => item.trim());
+  bestFor = bestFor.filter(item => item.trim());
+  notIdealFor = notIdealFor.filter(item => item.trim());
+  keyTakeaways = keyTakeaways.filter(item => item.trim());
+  faqs = faqs.filter(faq => faq.question.trim() && faq.answer.trim());
+  proofBlocks = proofBlocks?.filter(block => block.detail.trim());
+  const hasSetupRequirements = setupRequirements && Object.values(setupRequirements).some(value => value.trim());
 
   // Build FAQPage schema
   const faqSchema: Record<string, unknown> = {
@@ -139,9 +148,13 @@ export default function SEOPageTemplate({
     }))
   };
 
+  const templateSchemas = [
+    ...(faqs.length ? [faqSchema] : []),
+    ...(steps.length ? [howToSchema] : []),
+  ];
   const allSchemas = schema 
-    ? (Array.isArray(schema) ? [faqSchema, howToSchema, ...schema] : [faqSchema, howToSchema, schema]) 
-    : [faqSchema, howToSchema];
+    ? (Array.isArray(schema) ? [...templateSchemas, ...schema] : [...templateSchemas, schema])
+    : templateSchemas;
 
   return (
     <Layout>
@@ -163,17 +176,17 @@ export default function SEOPageTemplate({
               <h1 className="text-4xl md:text-[55px] leading-tight font-heading font-bold text-[#1a1a1a] mb-3 uppercase tracking-tighter">
                 {h1}
               </h1>
-              {h1Sub && (
+              {h1Sub?.trim() && (
                 <p className="text-lg md:text-xl font-sans font-medium text-gray-600 mb-4 leading-snug">
                   {h1Sub}
                 </p>
               )}
-              {heroDescription && (
+              {heroDescription?.trim() && (
                 <p className="text-base text-gray-500 mb-8 leading-relaxed max-w-lg">
                   {heroDescription}
                 </p>
               )}
-              {!heroDescription && h1Sub && <div className="mb-4" />}
+              {!heroDescription?.trim() && h1Sub?.trim() && <div className="mb-4" />}
 
               {/* CTAs  -  immediately after subtitle, fully visible above fold */}
               <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap">
@@ -223,12 +236,14 @@ export default function SEOPageTemplate({
       </section>
 
       {/* Problem + Empathy + Steps  -  first section below the fold */}
+      {(problem.trim() || empathy.trim() || steps.length > 0) && (
       <section className="py-16 bg-white">
         <div className="container max-w-4xl mx-auto px-4">
-          <p className="text-lg text-gray-700 mb-4 leading-relaxed">{problem}</p>
-          <p className="text-lg text-gray-600 mb-10 leading-relaxed italic">{empathy}</p>
+          {problem.trim() && <p className="text-lg text-gray-700 mb-4 leading-relaxed">{problem}</p>}
+          {empathy.trim() && <p className="text-lg text-gray-600 mb-10 leading-relaxed italic">{empathy}</p>}
 
           {/* 3-Step Plan */}
+          {steps.length > 0 && (
           <div className="space-y-6">
             {steps.map((step, i) => (
               <div key={i} className="flex items-start gap-4">
@@ -236,24 +251,28 @@ export default function SEOPageTemplate({
                   {i + 1}
                 </div>
                 <div>
-                  <p className="font-bold text-[#1a1a1a] text-lg">{step.title}</p>
+                  {step.title.trim() && <p className="font-bold text-[#1a1a1a] text-lg">{step.title}</p>}
                   <p className="text-gray-600">{step.description}</p>
                 </div>
               </div>
             ))}
           </div>
+          )}
         </div>
       </section>
+      )}
 
       {/* GEO Direct Answer Block */}
       <section className="py-16 bg-white">
         <div className="container max-w-4xl mx-auto px-4">
+          {directAnswer.trim() && (
           <div className="bg-[#f0f9f4] border border-primary/20 rounded-2xl p-8 mb-12">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-4">
               Quick Answer
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed">{directAnswer}</p>
           </div>
+          )}
 
           {/* Cite-Ready Proof Blocks (GEO) */}
           {proofBlocks && proofBlocks.length > 0 && (
@@ -267,7 +286,7 @@ export default function SEOPageTemplate({
                     <div className="flex items-start gap-3">
                       <Info className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                       <div>
-                        <p className="font-bold text-[#1a1a1a] mb-1">{block.claim}</p>
+                        {block.claim.trim() && <p className="font-bold text-[#1a1a1a] mb-1">{block.claim}</p>}
                         <p className="text-sm text-gray-600">{block.detail}</p>
                       </div>
                     </div>
@@ -278,6 +297,7 @@ export default function SEOPageTemplate({
           )}
 
           {/* How It Works */}
+          {howItWorks.length > 0 && (
           <div className="mb-12">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-6">
               How It Works
@@ -291,8 +311,10 @@ export default function SEOPageTemplate({
               ))}
             </ul>
           </div>
+          )}
 
           {/* What Happens After an Alert */}
+          {afterAlert.length > 0 && (
           <div className="mb-12">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-6">
               What Happens After an Alert
@@ -308,14 +330,16 @@ export default function SEOPageTemplate({
               ))}
             </div>
           </div>
+          )}
 
           {/* Setup / Requirements Section (AEO) */}
-          {setupRequirements && (
+          {setupRequirements && hasSetupRequirements && (
             <div className="mb-12">
               <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-6">
                 Setup and Requirements
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {setupRequirements.devices.trim() && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5">
                   <div className="flex items-center gap-3 mb-2">
                     <Smartphone className="w-5 h-5 text-primary" />
@@ -323,6 +347,8 @@ export default function SEOPageTemplate({
                   </div>
                   <p className="text-gray-600 text-sm">{setupRequirements.devices}</p>
                 </div>
+                )}
+                {setupRequirements.permissions.trim() && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5">
                   <div className="flex items-center gap-3 mb-2">
                     <Watch className="w-5 h-5 text-primary" />
@@ -330,6 +356,8 @@ export default function SEOPageTemplate({
                   </div>
                   <p className="text-gray-600 text-sm">{setupRequirements.permissions}</p>
                 </div>
+                )}
+                {setupRequirements.connectivity.trim() && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5">
                   <div className="flex items-center gap-3 mb-2">
                     <Wifi className="w-5 h-5 text-primary" />
@@ -337,6 +365,8 @@ export default function SEOPageTemplate({
                   </div>
                   <p className="text-gray-600 text-sm">{setupRequirements.connectivity}</p>
                 </div>
+                )}
+                {setupRequirements.limitations.trim() && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5">
                   <div className="flex items-center gap-3 mb-2">
                     <Battery className="w-5 h-5 text-primary" />
@@ -344,12 +374,15 @@ export default function SEOPageTemplate({
                   </div>
                   <p className="text-gray-600 text-sm">{setupRequirements.limitations}</p>
                 </div>
+                )}
               </div>
             </div>
           )}
 
           {/* Best For / Not Ideal For */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+          {(bestFor.length > 0 || notIdealFor.length > 0) && (
+          <div className={`grid grid-cols-1 ${bestFor.length > 0 && notIdealFor.length > 0 ? "md:grid-cols-2 " : ""}gap-8 mb-12`}>
+            {bestFor.length > 0 && (
             <div className="bg-[#f0f9f4] rounded-2xl p-6">
               <h2 className="text-xl font-heading font-bold text-[#1a1a1a] mb-4">Best For</h2>
               <ul className="space-y-2">
@@ -361,6 +394,8 @@ export default function SEOPageTemplate({
                 ))}
               </ul>
             </div>
+            )}
+            {notIdealFor.length > 0 && (
             <div className="bg-gray-50 rounded-2xl p-6">
               <h2 className="text-xl font-heading font-bold text-[#1a1a1a] mb-4">Not Ideal For</h2>
               <ul className="space-y-2">
@@ -372,9 +407,12 @@ export default function SEOPageTemplate({
                 ))}
               </ul>
             </div>
+            )}
           </div>
+          )}
 
           {/* Key Takeaways */}
+          {keyTakeaways.length > 0 && (
           <div className="mb-12">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-6">
               Key Takeaways
@@ -390,8 +428,10 @@ export default function SEOPageTemplate({
               </ul>
             </div>
           </div>
+          )}
 
           {/* FAQs */}
+          {faqs.length > 0 && (
           <div className="mb-12">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[#1a1a1a] mb-6">
               Frequently Asked Questions
@@ -419,6 +459,7 @@ export default function SEOPageTemplate({
               ))}
             </div>
           </div>
+          )}
 
 
           {/* Comparison Table (AEO/GEO) */}

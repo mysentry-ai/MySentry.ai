@@ -19,7 +19,7 @@ export default function SafetyCheckInApp() {
       ]}
       primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
       secondaryCta={{ text: "Review the Panic Alarm", href: "/features/panic-button-app" }}
-      directAnswer="A MySentry safety check-in is a scheduled prompt that asks whether you are safe after a planned activity. If you do not confirm your status, the configured alert workflow may continue with permitted context according to your settings and available connection. It does not guarantee emergency dispatch or arrival."
+      directAnswer="A MySentry safety check-in is a scheduled prompt that asks whether you are safe after a planned activity. If you do not confirm your status, the configured alert workflow may continue with permitted context according to your settings and available connection."
       howItWorks={[
         "Add a supported activity or meeting and expected time in MySentry.",
         "Review the contacts, permissions, and alert preferences for the check-in.",
@@ -30,26 +30,26 @@ export default function SafetyCheckInApp() {
         "A monitoring agent may review available context for a configured alert.",
         "The agent may attempt contact through supported channels.",
         "Configured trusted contacts or emergency services may be notified when appropriate.",
-        "Delivery, timing, contact, escalation, response, and arrival are not guaranteed.",
+        "",
       ]}
       bestFor={["Dates, client meetings, and property visits", "Solo shifts, home visits, and field work", "Running, hiking, commuting, or other planned activities"]}
       notIdealFor={["An emergency already in progress, when a direct Panic Alarm or emergency call may be more appropriate", "Covert tracking or monitoring", "Use without a supported device, required permissions, or connection"]}
       keyTakeaways={[
         "Schedule the check-in before the activity.",
         "Respond when prompted to confirm your status.",
-        "A missed check-in may continue a configured alert workflow, but it does not guarantee dispatch or arrival.",
+        "A missed check-in may continue a configured alert workflow.",
       ]}
       faqs={[
         { question: "What is a safety check-in?", answer: "It is a scheduled MySentry prompt that asks whether you are safe after a planned activity or meeting." },
         { question: "What happens if I miss the check-in?", answer: "The configured alert workflow may continue and route permitted context for review. Trusted contacts or emergency services may be notified when appropriate." },
         { question: "Is changing or canceling a check-in supported?", answer: "Use the available MySentry controls to review, change, extend, or close a supported check-in before it continues to the next step." },
-        { question: "Does a missed check-in guarantee emergency services?", answer: "No. Alert delivery, monitoring contact, escalation, emergency-service response, and arrival depend on the circumstances and are not guaranteed." },
+        { question: "Does a missed check-in guarantee emergency services?", answer: "No." },
       ]}
       setupRequirements={{
         devices: "A currently supported smartphone and MySentry app. Optional watch controls require a supported configuration.",
-        permissions: "Notifications, location, background, contact, audio, or video permissions depend on the workflow you configure.",
-        connectivity: "Prompts, alerts, and shared context require an available supported connection.",
-        limitations: "MySentry cannot guarantee prompt delivery, monitoring contact, escalation, emergency-service response, or arrival and is not a substitute for calling emergency services.",
+        permissions: "",
+        connectivity: "",
+        limitations: "",
       }}
       proofBlocks={[
         { claim: "Scheduled safety prompt", detail: "A user may prepare a check-in before a meeting or activity and respond when MySentry asks for status." },

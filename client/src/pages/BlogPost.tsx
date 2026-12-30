@@ -1,6 +1,7 @@
 import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import { withCurrentMonthlyArticlePrices } from "@shared/monthly-pricing-html";
 import { optimizePublicImageHtml } from "@shared/performance-image-html";
+import { blogDisplayWordCount, removeBlogDisplayDisclaimers } from "@shared/blog-display-disclaimers";
 import PerformanceImage from "@/components/PerformanceImage";
 import { useEffect, useMemo } from 'react';
 import { useRoute, useLocation } from 'wouter';
@@ -169,6 +170,9 @@ const BlogPost = () => {
   const categoryName = post.categoryId ? categoryMap[post.categoryId] : null;
   const postUpdatedAt = post.updatedAt;
   const postHeroImageCaption = post.heroImageCaption;
+  const displayContentHtml = isExactRingPressRelease
+    ? post.contentHtml || ''
+    : removeBlogDisplayDisclaimers(post.contentHtml || '', slug);
 
   return (
     <div className="min-h-screen bg-[#fcfbf9] font-sans text-gray-900">
@@ -212,7 +216,9 @@ const BlogPost = () => {
               "@type": "WebPage",
               "@id": `https://mysentry.ai/blog/${slug}`
             },
-            wordCount: post.contentHtml ? post.contentHtml.replace(/<[^>]*>/g, '').split(/\s+/).length : undefined,
+            wordCount: isExactRingPressRelease
+              ? post.contentHtml ? post.contentHtml.replace(/<[^>]*>/g, '').split(/\s+/).length : undefined
+              : displayContentHtml ? blogDisplayWordCount(displayContentHtml) : undefined,
             articleSection: categoryName || undefined,
             keywords: Array.isArray(post.tags) ? (post.tags as string[]).join(', ') : undefined
           })
@@ -359,7 +365,7 @@ const BlogPost = () => {
             dangerouslySetInnerHTML={{
               __html: isExactRingPressRelease
                 ? optimizePublicImageHtml(post.contentHtml || '')
-                : optimizePublicImageHtml(canonicalizeBlogContentLinks(withCurrentMonthlyArticlePrices(post.contentHtml || ''))),
+                : optimizePublicImageHtml(canonicalizeBlogContentLinks(withCurrentMonthlyArticlePrices(displayContentHtml))),
             }}
           />
 
@@ -367,7 +373,7 @@ const BlogPost = () => {
             <aside aria-label="Current service terms" className="mt-8 rounded-2xl border border-[#004F7B] bg-[#F3F8FA] p-6 text-[#004F7B]">
               <h2 className="text-xl font-bold mb-2">Current service terms</h2>
               <p>The announcement above is preserved as originally published. 24/7 professional monitoring is included in all paid MySentry plans. Individual: <MonthlyPrice plan="individual" />/month or <AnnualPrice plan="individual" />/year. Family: <MonthlyPrice plan="family" />/month or <AnnualPrice plan="family" />/year for you plus up to 5 loved ones, 6 people total. <OfferLabel />. 7-day free trial, cancel anytime.</p>
-              <p className="mt-2">The Ring offer is separate: $4.99/month per device. Features depend on supported devices, permissions and connection. MySentry does not replace emergency services or medical advice.</p>
+              <p className="mt-2">The Ring offer is separate: $4.99/month per device.</p>
               <a href="/pricing" className="inline-block mt-3 underline font-bold">Review current pricing</a>
             </aside>
           )}

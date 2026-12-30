@@ -54,7 +54,7 @@ const page: ApprovedPage = {
       tone: "soft",
       body:
         paragraph("An alert can start a safety check, notify trusted contacts and reach a monitoring professional.") +
-        paragraph("Alerts, contact and emergency response are not guaranteed. Keep devices charged and connected, with required permissions enabled. MySentry does not replace emergency services or medical advice. Call 911 or your local emergency number directly if you can.", "gps-note"),
+        paragraph("Keep devices charged and connected, with required permissions enabled. Call 911 or your local emergency number directly if you can.", "gps-note"),
     },
     {
       id: "fall-steps",
@@ -89,7 +89,7 @@ const page: ApprovedPage = {
           "No response. An alarm can start automatically.",
         ]) +
         paragraph("If the alert continues, permitted context may be routed according to your settings, connection, and region.") +
-        paragraph("Other safety checks may have different timers. Alerts need supported devices, settings and a connection.", "gps-note"),
+        paragraph("Other safety checks may have different timers.", "gps-note"),
       cta: true,
     },
     {
@@ -99,15 +99,15 @@ const page: ApprovedPage = {
       body:
         paragraph("Your trusted people are notified. Your configured contacts receive the alert and available incident details.") +
         paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
-        paragraph("MySentry fall detection is a supported-device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and a professional response workflow, depending on settings, connection, and region. Detection, contact, escalation, and outcomes are not guaranteed.") +
+        paragraph("MySentry fall detection is a supported-device safety feature. Compatible watch sensors may identify a fall-like event and begin a Safety Check Alert. If the alert continues, permitted context may be routed to trusted contacts and a professional response workflow.") +
         list([
           "A professional review agent may review available context for an alert.",
           "The agent may attempt contact through supported account or device channels.",
           "Trusted contacts or emergency services may be notified when appropriate.",
-          "Timing, response, escalation, and arrival are not guaranteed.",
+          "",
         ]) +
         paragraph("Available context can include location and phone battery level. Live audio and video are shared only when enabled and permitted.") +
-        paragraph("A possible event begins a check-in or alert workflow rather than guaranteeing emergency dispatch.", "gps-note") +
+        paragraph("A possible event begins a check-in or alert workflow.", "gps-note") +
         '<p><a class="gps-link" href="/features/24-7-professional-monitoring">Professional Monitoring ↗</a></p>',
       image: safetyCheck,
       imageAlt: "Actual MySentry Safety Check alert-follow-up screen used on the homepage",
@@ -142,10 +142,7 @@ const page: ApprovedPage = {
             alt: "Actual MySentry Safety Check screen illustrating alert follow-up",
           },
         ]) +
-        paragraph("Required motion, fitness, notification, location, background, audio, or video permissions depend on the configured workflow.") +
-        paragraph("Alert delivery and shared context require an available supported device and network connection.") +
-        paragraph("Slow, gradual, or otherwise atypical falls may not be detected. Detection, contact, escalation, response, and arrival are not guaranteed.", "gps-note") +
-        paragraph("Fall detection is not for use without a supported watch and phone, detecting every slow, gradual, or low-impact fall, or replacing a direct call to emergency services or medical care.", "gps-note"),
+        "",
       cta: true,
     },
     {
@@ -170,7 +167,7 @@ const page: ApprovedPage = {
           },
           {
             question: "Does MySentry detect every fall?",
-            answer: "No. Detection depends on the device, how it is worn, sensor data, app state, settings, permissions, connectivity, and the circumstances of the event.",
+            answer: "No.",
           },
           {
             question: "What happens after a possible fall?",
@@ -182,11 +179,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Will it work if I fall and pass out?",
-            answer: "A connected watch with fall detection turned on starts a safety check after a detected hard fall. If you cannot answer, an alarm may be sent. Not every fall is detected.",
+            answer: "A connected watch with fall detection turned on starts a safety check after a detected hard fall. If you cannot answer, an alarm may be sent.",
           },
           {
             question: "Does MySentry replace 911?",
-            answer: "No. MySentry does not replace emergency services or medical advice, and cannot guarantee detection, contact or rescue. Call 911 or your local emergency number directly if you are able.",
+            answer: "No. Call 911 or your local emergency number directly if you are able.",
           },
         ]) +
         '<p><a class="gps-link" href="/guides/wearable-fall-detection-limitations">Wearable Fall Detection Limitations ↗</a> · <a class="gps-link" href="/integrations/apple-watch">Apple Watch Integration ↗</a> · <a class="gps-link" href="/integrations/samsung-galaxy-watch">Samsung Galaxy Watch Integration ↗</a> · <a class="gps-link" href="/seniors">Senior Safety ↗</a></p>' +
