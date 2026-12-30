@@ -10,6 +10,8 @@ import { FAMILY_V4_HTML } from "../../shared/family-v4";
 import { FAMILY_GPS_FEATURE_HTML, FAMILY_GPS_FAQS } from "../../shared/family-gps";
 import { monthlyPricingSummaryHtml, withCurrentMonthlyArticlePrices } from "../../shared/monthly-pricing-html";
 import { APPROVED_PAGE_HTML } from "../../shared/website-20261230/pages";
+import { GUIDE_PAGE_HTML } from "../../shared/website-20261230/guides";
+import { APPROVED_CAPTURE_CSS, APPROVED_CAPTURE_JS, APPROVED_CAPTURE_STYLESHEET, APPROVED_CAPTURE_SCRIPT } from "../../shared/website-20261230/capture";
 import { PUBLIC_HEADER_HTML, PUBLIC_FOOTER_HTML } from "../../client/src/components/public-shell/publicShellMarkup";
 
 const SITE_ORIGIN = "https://mysentry.ai";
@@ -179,6 +181,9 @@ function buildFallback(meta: ResolvedMeta): string {
   if (APPROVED_PAGE_HTML[meta.canonicalPath]) {
     return `<div class="public-shell public-shell-header">${PUBLIC_HEADER_HTML}</div><main id="ssr-content" data-ssr-fallback="true">${APPROVED_PAGE_HTML[meta.canonicalPath]}</main><div class="public-shell public-shell-footer">${PUBLIC_FOOTER_HTML}</div>`;
   }
+  if (GUIDE_PAGE_HTML[meta.canonicalPath]) {
+    return `<main id="ssr-content" data-ssr-fallback="true">${GUIDE_PAGE_HTML[meta.canonicalPath]}</main>`;
+  }
   if (meta.canonicalPath === "/features/family-gps") {
     return `<main id="ssr-content" data-ssr-fallback="true">${FAMILY_GPS_FEATURE_HTML}</main>`;
   }
@@ -219,6 +224,7 @@ function buildFallback(meta: ResolvedMeta): string {
 
 export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   const canonicalUrl = `${SITE_ORIGIN}${meta.canonicalPath}`;
+  const isGuidePage = meta.canonicalPath === "/guides" || Boolean(GUIDE_PAGE_HTML[meta.canonicalPath]);
   const pageTitle = ["/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath) ? meta.title.replace(/\s*\|\s*MySentry$/, "") : meta.title;
   let html = replaceTitle(template, pageTitle);
   html = replaceMeta(html, "name", "description", meta.description);
@@ -232,10 +238,10 @@ export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   html = replaceMeta(html, "name", "twitter:description", meta.description);
   html = replaceMeta(html, "name", "twitter:image", meta.ogImage || DEFAULT_OG_IMAGE);
   html = replaceCanonical(html, canonicalUrl);
-  if (["/nurses", "/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) {
+  if (isGuidePage || ["/nurses", "/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) {
     html = replaceMeta(html, "name", "viewport", "width=device-width,initial-scale=1,viewport-fit=cover");
   }
-  if (["/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) html = replaceMeta(html, "name", "theme-color", "#004F7B");
+  if (isGuidePage || ["/seniors", "/families", "/use-cases/family-safety-app"].includes(meta.canonicalPath)) html = replaceMeta(html, "name", "theme-color", "#004F7B");
 
   const schemaMarkup = buildSchemas(meta, canonicalUrl)
     .map((schema, index) => `<script data-rh="true" id="ssr-schema-${index}" type="application/ld+json">${escapeJson(schema)}</script>`)
@@ -243,9 +249,13 @@ export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   if (schemaMarkup) {
     html = html.replace("</head>", `    ${schemaMarkup}\n  </head>`);
   }
-  if (APPROVED_PAGE_HTML[meta.canonicalPath]) {
+  if (isGuidePage || APPROVED_PAGE_HTML[meta.canonicalPath]) {
     html = html.replace("</head>", `<link rel="stylesheet" href="/approved-page-polish.20261230.css"></head>`);
   }
+  // Every shared footer saves subscribers only. Global delegation also supports
+  // navigation into a guide or audience capture from any public entry route.
+  if (!html.includes(APPROVED_CAPTURE_CSS)) html = html.replace("</head>", `${APPROVED_CAPTURE_STYLESHEET}</head>`);
+  if (!html.includes(APPROVED_CAPTURE_JS)) html = html.replace("</head>", `${APPROVED_CAPTURE_SCRIPT}</head>`);
   html = html.replace("</head>", `<link rel="stylesheet" href="/approved-public-shell.20261230.css"></head>`);
   const fallback = buildFallback(meta);
   const completePage = APPROVED_PAGE_HTML[meta.canonicalPath]
