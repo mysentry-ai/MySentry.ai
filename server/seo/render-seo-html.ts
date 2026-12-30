@@ -9,6 +9,8 @@ import { SENIORS_V6_HTML } from "../../shared/seniors-v6";
 import { FAMILY_V4_HTML } from "../../shared/family-v4";
 import { FAMILY_GPS_FEATURE_HTML, FAMILY_GPS_FAQS } from "../../shared/family-gps";
 import { monthlyPricingSummaryHtml, withCurrentMonthlyArticlePrices } from "../../shared/monthly-pricing-html";
+import { APPROVED_PAGE_HTML } from "../../shared/website-20261230/pages";
+import { PUBLIC_HEADER_HTML, PUBLIC_FOOTER_HTML } from "../../client/src/components/public-shell/publicShellMarkup";
 
 const SITE_ORIGIN = "https://mysentry.ai";
 
@@ -174,6 +176,9 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
 }
 
 function buildFallback(meta: ResolvedMeta): string {
+  if (APPROVED_PAGE_HTML[meta.canonicalPath]) {
+    return `<div class="public-shell public-shell-header">${PUBLIC_HEADER_HTML}</div><main id="ssr-content" data-ssr-fallback="true">${APPROVED_PAGE_HTML[meta.canonicalPath]}</main><div class="public-shell public-shell-footer">${PUBLIC_FOOTER_HTML}</div>`;
+  }
   if (meta.canonicalPath === "/features/family-gps") {
     return `<main id="ssr-content" data-ssr-fallback="true">${FAMILY_GPS_FEATURE_HTML}</main>`;
   }
@@ -202,15 +207,6 @@ function buildFallback(meta: ResolvedMeta): string {
       : "";
 
   return `<main id="ssr-content" data-ssr-fallback="true" aria-label="${label}">
-    <header>
-      <a href="/" aria-label="MySentry home">MySentry</a>
-      <nav aria-label="Primary">
-        <a href="/how-it-works">How It Works</a>
-        <a href="/features">Features</a>
-        <a href="/pricing">Pricing</a>
-        <a href="/blogs">Resources</a>
-      </nav>
-    </header>
     <article>
       <h1>${heading}</h1>
       <p>${summary}</p>
@@ -247,7 +243,15 @@ export function renderSeoHtml(template: string, meta: ResolvedMeta): string {
   if (schemaMarkup) {
     html = html.replace("</head>", `    ${schemaMarkup}\n  </head>`);
   }
-  html = html.replace(/<div id="root"><\/div>/i, `<div id="root">${buildFallback(meta)}</div>`);
+  if (APPROVED_PAGE_HTML[meta.canonicalPath]) {
+    html = html.replace("</head>", `<link rel="stylesheet" href="/approved-page-polish.20261230.css"></head>`);
+  }
+  html = html.replace("</head>", `<link rel="stylesheet" href="/approved-public-shell.20261230.css"></head>`);
+  const fallback = buildFallback(meta);
+  const completePage = APPROVED_PAGE_HTML[meta.canonicalPath]
+    ? fallback
+    : `<div class="public-shell public-shell-header">${PUBLIC_HEADER_HTML}</div>${fallback}<div class="public-shell public-shell-footer">${PUBLIC_FOOTER_HTML}</div>`;
+  html = html.replace(/<div id="root"><\/div>/i, `<div id="root">${completePage}</div>`);
   if (meta.canonicalPath === "/download") {
     // Run before the application bundle and before rendering the fallback body.
     html = html.replace(/<head(?:\s[^>]*)?>/i, match => `${match}\n<script id="mysentry-smart-download">${buildEarlyDownloadScript()}</script><style>${DOWNLOAD_PAGE_CSS}</style>`);
