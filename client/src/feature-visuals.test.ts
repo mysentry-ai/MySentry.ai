@@ -33,9 +33,21 @@ describe("feature-page header and visual refresh", () => {
   });
 
   it("gives every active detailed feature page a visual", () => {
+    const approvedSpecs: Record<string, string> = {
+      "ProfessionalMonitoring.tsx": "monitoring",
+      "HealthMonitoring.tsx": "health",
+      "PanicButtonApp.tsx": "panic",
+      "FallDetectionApp.tsx": "fall",
+      "CrashDetection.tsx": "crash",
+    };
     for (const page of featurePages) {
       const source = read("client", "src", "pages", "features", page);
-      expect(source, page).toContain("heroImage=");
+      if (source.includes("ApprovedPublicPage") && approvedSpecs[page]) {
+        const spec = read("shared", "website-20261230", `${approvedSpecs[page]}.ts`);
+        expect(spec, page).toContain("heroImage:");
+      } else {
+        expect(source, page).toContain("heroImage=");
+      }
     }
   });
 
