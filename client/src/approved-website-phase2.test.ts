@@ -51,7 +51,7 @@ describe("approved website plan, phase two", () => {
     for (const page of [fall, crash]) {
       const html = text(renderApprovedPage(page));
       expect(html).toContain("Are you safe?");
-      expect(html).toContain("Apple Watch Series 7 or newer with watchOS 11 or later");
+      expect(html).toMatch(/Apple Watch Series 7 or newer,? with watchOS 11 or later/);
       expect(html).toContain("Samsung Galaxy Watch 6 or newer");
     }
   });
