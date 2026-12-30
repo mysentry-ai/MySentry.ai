@@ -9,12 +9,8 @@ const heading = (text: string) => `<h3>${escapeHtml(text)}</h3>`;
 
 const assets = {
   monitoring: "/how-it-works-v14.20261204/monitoring-station-v8.webp",
-  fall: "/seniors-v6/fall-response-7s.348e027a7f24.mp4",
-  fallPoster: "/seniors-v6/fall-response-poster.0d7d0961cfa1.png",
   wellness: "/nurses-v15.20261207/mysentry-wellness-monitoring-interface-0f562b90.webp",
   portal: "/how-it-works-v14.20261204/partner-portal-v8.webp",
-  familyGps: "/family-gps-homezone-960.cd859cea37e9.webp",
-  meetSafe: "/how-it-works-v14.20261204/visual-7f7041c10f1a.webp",
 };
 
 // Keep the current shared sale figures, without promoting the unrelated Ring offer.
@@ -50,9 +46,7 @@ const page: ApprovedPage = {
       heading: "Her house is protected. She is not.",
       body: paragraph("Meet Margaret, 74. She is one of your monitored customers. Her alarm is set and her house is covered. Then she walks out of her front door, and the coverage stops. One afternoon she falls and cannot respond. Her watch detects the fall. MySentry starts a safety check, then sends a Panic Alarm to Rapid Response and her chosen contacts at the same time, with her location, her phone battery level and, when she allows it, live audio and video. Rapid Response reviews the alarm and contacts local emergency services when appropriate. Margaret never had to say a word. Your customers already trust you with their homes. MySentry lets you protect the people inside them, everywhere they go.")
         + `<p class="gps-note">${escapeHtml("Features need compatible devices, permissions and a connection. Wellness readings are not a diagnosis. Detection and emergency response are not guaranteed.")}</p>`,
-      video: assets.fall,
-      poster: assets.fallPoster,
-      imageAlt: "Existing illustrated fall-alert sequence from the seniors page",
+      // The private v2 webinar animation could not be retrieved. No substitute.
       cta: true,
     },
     {
@@ -89,8 +83,6 @@ const page: ApprovedPage = {
         {
           title: "Earn every month.",
           text: "You earn 25 percent of qualifying payments, paid monthly, for as long as your customers stay.",
-          image: assets.familyGps,
-          alt: "MySentry Family GPS Home zone screen, a service for household customers",
         },
       ]),
       cta: true,
@@ -121,14 +113,10 @@ const page: ApprovedPage = {
           {
             title: "Call five families with teens",
             text: "and show them the Family GPS alert that lands when their teen arrives home.",
-            image: assets.familyGps,
-            alt: "Existing MySentry Family GPS Home zone screen",
           },
           {
             title: "Call five businesses with lone workers",
             text: "and show them what happens when a worker misses a MeetSafe check-in.",
-            image: assets.meetSafe,
-            alt: "Existing MySentry MeetSafe scheduling and safety confirmation screens",
           },
           {
             title: "Offer each one a 7-day trial with your dealer QR code,",
