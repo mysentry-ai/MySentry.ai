@@ -142,6 +142,11 @@ describe("approved website phase four static capture integration", () => {
     expect(html).toContain(agingChecklistCaptureHtml(id, route, GUIDE_CONTENT[route].h1) + '</div></div></section><section class="gps-section gps-soft"><div class="gps-wrap"><h2>Important service information</h2>');
     expect(html).toContain(BOUNDARIES);
     expect(html).not.toMatch(/<footer\b/);
+    expect(html).not.toContain("/approved-plan-assets/");
+    if (route === "/guides/lone-worker-safety") {
+      expect(html).not.toContain("approved-hero-art");
+      expect(html).toContain("approved-no-hero-art");
+    }
     expect(new Set(ids(html + PUBLIC_FOOTER_HTML)).size).toBe(ids(html + PUBLIC_FOOTER_HTML).length);
   });
 

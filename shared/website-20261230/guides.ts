@@ -381,11 +381,10 @@ const links = (items: { text: string; href: string }[]): string =>
   `<nav class="gps-related-links" aria-label="Related guides and services">${items.map(item => `<p><a class="gps-link" href="${escapeHtml(item.href)}">${escapeHtml(item.text)}</a></p>`).join("")}</nav>`;
 
 const wellnessScreen = "/nurses-v15.20261207/mysentry-wellness-monitoring-interface-0f562b90.webp";
-const meetSafeScreen = "/approved-plan-assets/meetsafe-schedule.webp";
 
 function guidePage(path: string, content: GuideContent): ApprovedPage {
   const originalActions = [content.primaryCta, ...(content.secondaryCta ? [content.secondaryCta] : [])];
-  const heroImage = content.heroImage || (path === "/guides/lone-worker-safety" ? meetSafeScreen : wellnessScreen);
+  const heroImage = content.heroImage || (path === "/guides/lone-worker-safety" ? "" : wellnessScreen);
   const setup = content.setupRequirements;
   return {
     path,
@@ -393,7 +392,7 @@ function guidePage(path: string, content: GuideContent): ApprovedPage {
     headline: content.h1,
     intro: content.h1Sub || content.heroDescription || content.directAnswer,
     heroImage,
-    heroAlt: content.heroImage ? content.h1 : path === "/guides/lone-worker-safety" ? "Existing MySentry MeetSafe scheduling screen" : "Existing MySentry wellness monitoring interface",
+    heroAlt: content.heroImage ? content.h1 : path === "/guides/lone-worker-safety" ? "" : "Existing MySentry wellness monitoring interface",
     heroKind: content.heroImage ? "photo" : "screen",
     heroNote: `${content.heroDescription && content.h1Sub ? `${escapeHtml(content.heroDescription)}<br>` : ""}${originalActions.map(item => `<a class="gps-link" href="${escapeHtml(item.href)}">${escapeHtml(item.text)}</a>`).join(" · ")}`,
     cta: TRIAL_CTA,
