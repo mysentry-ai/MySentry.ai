@@ -41,7 +41,7 @@ const page: CampaignPageData = {
       kicker: "Everyday moments",
       title: "Three moments to plan for",
       text: "Mom falls while you are in a meeting. Dad needs help while his phone charges elsewhere. You and a sibling each think the other checked in.",
-      note: "Illustrative situations. Not every fall is detected; contacts may not respond.",
+      note: "Illustrative situations.",
       layout: "stories",
       interaction: "stories",
       tone: "soft",
@@ -96,7 +96,7 @@ const page: CampaignPageData = {
       cards: [
         {
           title: "A supported fall check",
-          text: "Certain falls may start a safety check on a configured supported device. Review its requirements together; not every fall is detected.",
+          text: "Certain falls may start a safety check on a configured supported device. Review its requirements together.",
           image: {
             src: "/performance-art/hero-mysentry-app-composite-960.02571e4f2f2d21b3.webp",
             alt: "Current MySentry device composition with an illustrative fall alert",
@@ -137,7 +137,7 @@ const page: CampaignPageData = {
       kicker: "Family GPS",
       title: "See the last update",
       text: "On the Family Plan, Family GPS shows last reported location and update time. Familiar zones send push and in-app notifications for subsequent recognized crossings after activation. Adults participate within account permissions.",
-      note: "Zone events never trigger Panic, 911, professional monitoring or Ring. Permissions and connectivity apply.",
+      note: "Zone events never trigger Panic, 911, professional monitoring or Ring.",
       layout: "split",
       demo: "family-gps",
       tone: "soft",
@@ -169,7 +169,7 @@ const page: CampaignPageData = {
       kicker: "Response",
       title: "Who is involved next?",
       text: "A supported Panic or fall/crash check starts the configured response. Contacts or paid-plan monitoring may review permitted context, with potential emergency escalation after verification.",
-      note: "Detection, delivery, response, dispatch and arrival are not guaranteed.",
+      note: "",
       layout: "split",
       demo: "response-flow",
       tone: "deep",
@@ -191,7 +191,7 @@ const page: CampaignPageData = {
       faqs: [
         {
           question: "Who manages Family GPS zones?",
-          answer: "Only the Family Admin manages zones, assignments and Arrival, Departure or Both events. New members need assignment. Assigned children share available location without in-app acceptance; OS permissions and connectivity apply. Adults participate within account permissions. Initial position, disabled zones and empty zones create no new events.",
+          answer: "Only the Family Admin manages zones, assignments and Arrival, Departure or Both events. New members need assignment. Adults participate within account permissions. Initial position, disabled zones and empty zones create no new events.",
         },
         {
           question: "What about Apple or Galaxy SOS?",
@@ -199,7 +199,7 @@ const page: CampaignPageData = {
         },
         {
           question: "Is this medical or continuous monitoring?",
-          answer: "No. MySentry reviews supported incidents and alerts. It does not diagnose, prevent falls or replace clinical monitoring, discharge care, family coordination or local support.",
+          answer: "No. MySentry reviews supported incidents and alerts.",
         },
         {
           question: "Does Ring watch my parent's day?",

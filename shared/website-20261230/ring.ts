@@ -36,7 +36,7 @@ const page: ApprovedPage = {
   heroImage: ringCameraAndLocation,
   heroAlt: "Existing MySentry app screens showing available location and an example compatible Ring camera view during an emergency",
   heroKind: "screen",
-  heroNote: escapeHtml("Ring enrollment and billing are separate from regular MySentry plans. Camera context requires a compatible camera and permission."),
+  heroNote: escapeHtml("Ring enrollment and billing are separate from regular MySentry plans."),
   cta: ringAction,
   boundaries: BOUNDARIES,
   sections: [
@@ -49,7 +49,7 @@ const page: ApprovedPage = {
         paragraph("A camera cannot show how you feel on a walk or during an afternoon at home. You want to keep your routines without asking family to watch every move.", "gps-empathy") +
         paragraph("Start with supported critical health readings and wellness awareness. Add Panic, supported fall and crash detection, Family GPS and a plan for who follows up after an alert.") +
         paragraph("MySentry connects supported alerts, chosen contacts and paid-plan professional monitoring. Review is incident-based, not continuous surveillance.") +
-        paragraph("Available readings depend on the device and permissions. Wellness context is not diagnosis or medical advice, and it cannot identify every health concern. Keep your usual care and emergency plans.", "gps-note"),
+        paragraph("Keep your usual care and emergency plans.", "gps-note"),
       image: "/images/happy-senior-watch-800w.jpg",
       imageAlt: "An older man checking his watch outdoors, illustrating everyday routines rather than a customer testimonial",
       cta: true,
@@ -81,14 +81,14 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("A monitoring professional at Rapid Response Monitoring reviews supported details and helps coordinate emergency assistance when appropriate. Included in all paid plans.") +
-        paragraph("24/7 professional monitoring is included in all paid plans. Device, region, connectivity and permission limits apply. MySentry does not replace emergency services or medical advice. Call emergency services first when safe and able.", "gps-note"),
+        paragraph("24/7 professional monitoring is included in all paid plans. Call emergency services first when safe and able.", "gps-note"),
       cta: true,
     },
     {
       id: "ring-permitted-camera-context",
       heading: "Ring adds context, not detection",
       body:
-        paragraph("Compatible linked Ring cameras may add permitted context for authorized responders during a supported active Panic. No off-camera footage or camera-event escalation. Detection, contact and rescue are not guaranteed.") +
+        paragraph("Compatible linked Ring cameras may add permitted context for authorized responders during a supported active Panic. No off-camera footage or camera-event escalation.") +
         list([
           "Location.",
           "Phone battery level.",
@@ -124,7 +124,7 @@ const page: ApprovedPage = {
         faqs([
           {
             question: "What does health and wellness awareness mean?",
-            answer: "MySentry uses supported critical health readings for informational wellness context on compatible setups. A concern may continue a configured alert workflow when confirmation conditions are met. Readings and availability depend on the device, settings and permissions. This is not diagnosis, medical advice or a guarantee that a health concern will be detected.",
+            answer: "MySentry uses supported critical health readings for informational wellness context on compatible setups. A concern may continue a configured alert workflow when confirmation conditions are met.",
           },
           {
             question: "Does Ring detect falls or crashes?",
@@ -132,11 +132,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Does this replace emergency services or native SOS?",
-            answer: "No. Call emergency services first when safe and able. Supported native Apple and Galaxy SOS remain independent of MySentry. Alert delivery, contact, dispatch and arrival are not guaranteed.",
+            answer: "No. Call emergency services first when safe and able. Supported native Apple and Galaxy SOS remain independent of MySentry.",
           },
           {
             question: "Is Family GPS available?",
-            answer: "Family Plan GPS shows last reported location and update time, not proof of safety. Family Admin manages zones, assignments and events. Recognized crossings after activation send non-emergency notifications. Assigned children share without in-app acceptance; adult account permissions, OS permissions and connectivity apply. GPS never triggers Panic, 911, monitoring or Ring.",
+            answer: "Family Plan GPS shows last reported location and update time, not proof of safety. Family Admin manages zones, assignments and events. Recognized crossings after activation send non-emergency notifications. Assigned children share without in-app acceptance. GPS never triggers Panic, 911, monitoring or Ring.",
           },
           {
             question: "What setup does my household need?",
@@ -144,7 +144,7 @@ const page: ApprovedPage = {
           },
           {
             question: "How much are the MySentry service plans?",
-            answer: "Individual is $10/month (regular $15/month; 33% off until December 31) or $120/year (regular $144/year). Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime. Device, region, connectivity and permission limits apply.",
+            answer: "Individual is $10/month (regular $15/month; 33% off until December 31) or $120/year (regular $144/year). Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total. 24/7 professional monitoring is included in all paid plans. A 7-day free trial is available. Cancel anytime.",
           },
           {
             question: "Is the Ring offer the same as a MySentry service plan?",

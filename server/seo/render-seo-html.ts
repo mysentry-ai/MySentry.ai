@@ -153,7 +153,8 @@ function buildSchemas(meta: ResolvedMeta, canonicalUrl: string): Record<string, 
   }
 
   if (meta.canonicalPath === "/features/family-gps") {
-    schemas.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAMILY_GPS_FAQS.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) });
+    const faqs = FAMILY_GPS_FAQS.filter(faq => faq.question.trim() && faq.answer.trim());
+    if (faqs.length) schemas.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) });
   }
 
   if (meta.routeType === "article") {
@@ -207,14 +208,14 @@ function buildFallback(meta: ResolvedMeta): string {
   const summary = escapeHtml(meta.summary);
   const label = meta.routeType === "article" ? "MySentry article" : "MySentry";
   const articleBody =
-    meta.routeType === "article" && meta.articleHtml
+    meta.routeType === "article" && meta.articleHtml?.trim()
       ? `<div class="blog-content">${canonicalizeBlogContentLinks(meta.canonicalPath === "/blog/mysentry-now-available-ring-appstore" ? meta.articleHtml : withCurrentMonthlyArticlePrices(meta.articleHtml))}</div>`
       : "";
 
   return `<main id="ssr-content" data-ssr-fallback="true" aria-label="${label}">
     <article>
       <h1>${heading}</h1>
-      <p>${summary}</p>
+      ${summary.trim() ? `<p>${summary}</p>` : ""}
       ${["/pricing", "/pricing-legacy", "/females", "/use-cases/safety-app-for-women", "/integrations/ring"].includes(meta.canonicalPath) || (meta.routeType === "article" && meta.found) ? monthlyPricingSummaryHtml() : ""}
       ${articleBody}
       ${meta.found ? '<a href="/pricing">Review Plans</a>' : '<a href="/">Return to MySentry</a>'}

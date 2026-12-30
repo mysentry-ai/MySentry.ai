@@ -24,7 +24,7 @@ export default function ErTraumaNurses() {
       fitIntro="Facility controls remain primary. Consider MySentry for permitted personal situations only when the nurse, employer policy, device, permissions, and connectivity support a separate or supplemental workflow."
       tools={[
         { icon: Smartphone, title: "User-activated personal alert", description: "A supported phone or control may let the nurse begin the configured MySentry workflow when the nurse is able and its use aligns with policy." },
-        { icon: Radio, title: "Permitted alert context", description: "Available location, audio, video, or account context depends on feature support, permissions, app state, connectivity, plan, and the situation." },
+        { icon: Radio, title: "Permitted alert context", description: "" },
         { icon: Users, title: "Trusted-contact roles", description: "Selected contacts should understand whether they are a personal support contact, employer contact, or neither, and should not be confused with facility security." },
         { icon: ClipboardCheck, title: "Planned transitions", description: "Safety Checks may support a permitted parking walk, commute, or other planned activity outside the immediate clinical response system." },
       ]}
@@ -40,18 +40,18 @@ export default function ErTraumaNurses() {
         "MySentry does not prevent workplace violence, de-escalate a person, summon facility security, enforce staffing, replace a duress system, or complete required reporting.",
         "Indoor location and connectivity may be limited by building materials, restricted areas, device state, permissions, or network conditions.",
         "Wellness signals are informational and must not be used to diagnose fatigue, illness, impairment, or fitness for clinical duty.",
-        "Detection, delivery, contact, escalation, emergency-service response, arrival, and outcomes are not guaranteed.",
+        "",
       ]}
       evidenceText="NIOSH and OSHA recommend comprehensive workplace-violence prevention programs that include leadership, worker participation, hazard assessment, controls, training, reporting, and program review. Personal alert technology may support a program, but it cannot stand in for those organizational responsibilities."
       faqs={[
         { question: "How does MySentry fit with the hospital duress alarm?", answer: "Use the facility's approved duress, security, emergency, and reporting procedures. MySentry may add approved personal alerts, Safety Checks, permitted context, and contacts to the wider plan." },
-        { question: "Does MySentry guarantee that security or emergency services will respond?", answer: "No. Delivery, contact, escalation, security response, emergency-service response, and arrival depend on people, systems, connectivity, policies, and local conditions." },
+        { question: "Does MySentry guarantee that security or emergency services will respond?", answer: "No." },
         { question: "Will location context be accurate inside every hospital?", answer: "No. Indoor location may be limited by device hardware, permissions, app state, building materials, network conditions, and feature support." },
         { question: "When may I trigger an alert without opening the app?", answer: "Available phone, watch, or configured voice controls depend on the current supported device, software, permissions, settings, app state, and connectivity. Confirm the setup before relying on it." },
         { question: "Does MySentry record patient information?", answer: "MySentry should not be used to intentionally collect protected patient information. Any permitted alert context must follow law, employer policy, privacy requirements, and the current feature configuration." },
-        { question: "Does the app determine whether I am too fatigued to work?", answer: "No. MySentry is not a medical device and does not diagnose fatigue, impairment, illness, or fitness for duty. Follow clinical and employer guidance." },
+        { question: "Does the app determine whether I am too fatigued to work?", answer: "No. Follow clinical and employer guidance." },
         { question: "What must a hospital establish before offering MySentry to staff?", answer: "An employer may review workforce options, but policy alignment, privacy, employee consent, supported devices, permissions, regions, service terms, and incident procedures must be established first." },
-        { question: "Where might a Safety Check fit the nurse's plan?", answer: "A nurse may consider a Safety Check for a planned transition such as a parking walk or commute when employer policy permits and the setup is supported. It does not replace a live security escort or urgent facility response." },
+        { question: "Where might a Safety Check fit the nurse's plan?", answer: "A nurse may consider a Safety Check for a planned transition such as a parking walk or commute when employer policy permits and the setup is supported." },
       ]}
       relatedLinks={[
         { text: "Nurse Safety Hub", href: "/nurses" },

@@ -36,7 +36,7 @@ const page: ApprovedPage = {
   heroImage: "/images/challenge-senior-crash-800w.jpg",
   heroAlt: "Older adult driving, illustrating travel-safety planning",
   heroKind: "photo",
-  heroNote: "7-day free trial. No credit card needed. Cancel anytime. Detection and emergency response are not guaranteed.",
+  heroNote: "7-day free trial. No credit card needed. Cancel anytime.",
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: BOUNDARIES,
@@ -47,7 +47,7 @@ const page: ApprovedPage = {
       body:
         paragraph("After a serious vehicle incident, you may be unable to unlock a phone, explain where you are, or contact a trusted person.") +
         paragraph("Preparing an alert workflow before a drive may reduce uncertainty, but no app identifies or resolves every crash.", "gps-empathy") +
-        paragraph("MySentry crash detection is a supported-device safety feature, not a guarantee that every vehicle incident will be detected. A compatible phone may identify crash-like motion and begin a safety check. If the alert continues, permitted location or other available context may be shared with trusted contacts and a qualifying monitoring workflow."),
+        paragraph("MySentry crash detection is a supported-device safety feature. A compatible phone may identify crash-like motion and begin a safety check. If the alert continues, permitted location or other available context may be shared with trusted contacts and a qualifying monitoring workflow."),
       image: crashCheck,
       imageAlt: "Existing MySentry crash-detected safety check screen with I Need Help and I Am Safe options",
       cta: true,
@@ -79,8 +79,7 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("If the alert continues, permitted context may be routed according to your plan, settings, connectivity, and region.") +
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
-        paragraph("Response, escalation, emergency-service availability, and arrival are not guaranteed.", "gps-note"),
+        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans."),
       cta: true,
     },
     {
@@ -103,7 +102,7 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("Review or cancel the alert if you are safe and able to respond.") +
-        paragraph("Alerts need supported devices, settings and a connection.", "gps-note"),
+        "",
       image: crashCheck,
       imageAlt: "Existing MySentry crash safety check with safe and help response choices; example screen, not a guaranteed timer",
     },
@@ -118,7 +117,7 @@ const page: ApprovedPage = {
           "A monitoring agent may attempt contact or coordinate with trusted contacts or emergency services when appropriate.",
         ]) +
         paragraph("Available location, audio, video, and contact context follows feature support and the permissions you enable.") +
-        paragraph("A possible event begins a check-in or alert workflow rather than guaranteeing emergency dispatch.") +
+        paragraph("A possible event begins a check-in or alert workflow.") +
         paragraph("Call 911 or local emergency services directly whenever you are able to do so safely.", "gps-note") +
         paragraph("Go about your life. Have a plan for help."),
       image: safetyCheck,
@@ -149,13 +148,11 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("A currently supported smartphone and software version. Confirm eligibility before relying on crash detection.") +
-        paragraph("Required motion, notification, location, background, audio, or video permissions depend on the configured workflow.") +
-        paragraph("Alert delivery and shared context require an available supported network connection.") +
         `<h3>${escapeHtml("Optional watches for supported wearable features")}</h3>` +
         paragraph("No watch is needed to start using phone safety tools.") +
         list([
-          "Apple Watch Series 7 or newer, with watchOS 11 or later. Check feature availability and required connectivity before setup.",
-          "Samsung Galaxy Watch 6 or newer, with a compatible Android phone. Check feature availability and required connectivity before setup.",
+          "Apple Watch Series 7 or newer, with watchOS 11 or later.",
+          "Samsung Galaxy Watch 6 or newer, with a compatible Android phone.",
         ]) +
         `<h3>${escapeHtml("Who this is for")}</h3>` +
         list([
@@ -168,9 +165,7 @@ const page: ApprovedPage = {
           "Use without a supported phone, permissions, or network connection",
           "Motorcycle or bicycle incidents unless explicitly supported",
           "Replacing a direct call to 911 or local emergency services",
-        ]) +
-        paragraph("Crash detection depends on supported hardware, software, settings, permissions, connectivity, and event conditions.", "gps-note") +
-        paragraph("MySentry is not a replacement for emergency services and is not a medical device. Detection, contact, escalation, response, and arrival are not guaranteed.", "gps-note"),
+        ]),
       cta: true,
     },
     {
@@ -192,7 +187,7 @@ const page: ApprovedPage = {
         faqs([
           {
             question: "Does MySentry detect every car crash?",
-            answer: "No. Detection depends on the supported phone, sensor data, app state, settings, permissions, connectivity, and the circumstances of the event.",
+            answer: "No.",
           },
           {
             question: "What happens after a possible crash is identified?",
@@ -204,11 +199,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Will crash detection work without connectivity?",
-            answer: "Some device actions may still be available, but sending an alert or sharing context requires an available supported connection. Delivery is not guaranteed.",
+            answer: "Some device actions may still be available.",
           },
           {
             question: "What if my family misses the alert?",
-            answer: "24/7 professional monitoring is included in all paid plans. A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate. Contact and response are not guaranteed.",
+            answer: "24/7 professional monitoring is included in all paid plans. A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
           },
         ]) +
         '<p><a class="gps-link" href="/features/panic-button-app">Panic Alarm ↗</a> · <a class="gps-link" href="/features/24-7-professional-monitoring">Professional Monitoring ↗</a> · <a class="gps-link" href="/use-cases/teen-driver-safety">Teen Driver Safety ↗</a> · <a class="gps-link" href="/how-it-works">How MySentry Works ↗</a></p>' +

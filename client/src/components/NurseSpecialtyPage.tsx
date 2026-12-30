@@ -93,6 +93,7 @@ export default function NurseSpecialtyPage({
   faqs,
   relatedLinks,
 }: NurseSpecialtyPageProps) {
+  limitations = limitations.filter(limitation => limitation.trim());
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -213,7 +214,7 @@ export default function NurseSpecialtyPage({
                     </div>
                     <div>
                       <h3 className="text-xl font-bold text-white">{title}</h3>
-                      <p className="mt-3 leading-relaxed text-[#d8e9e3]">{description}</p>
+                      {description.trim() && <p className="mt-3 leading-relaxed text-[#d8e9e3]">{description}</p>}
                     </div>
                   </div>
                 </article>

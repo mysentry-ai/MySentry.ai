@@ -12,7 +12,7 @@ export default function TravelNurses() {
       heroDescription="A new contract changes your facility, housing, parking, commute, local contacts, and escalation procedures at the same time. MySentry provides a personal-safety layer to review while you learn the rules and resources in each location."
       heroImage="/images/cdn/rUMdMJIpZDvPYyBm.jpg"
       heroAlt="Travel nurse reviewing a new assignment route and facility information"
-      directAnswer="MySentry supports a travel nurse with the required setup for user-activated alerts, Safety Checks, trusted contacts, permitted incident context, and configured monitoring during a new assignment. That setup remains usable only when the phone, supported device, plan, permissions, connectivity, region, and service meet current requirements. It does not replace facility onboarding, local security, employer procedures, housing judgment, or emergency services."
+      directAnswer="MySentry supports a travel nurse with the required setup for user-activated alerts, Safety Checks, trusted contacts, permitted incident context, and configured monitoring during a new assignment. That setup remains usable only when the phone, supported device, plan, permissions, connectivity, region, and service meet current requirements."
       problemsHeading="A new assignment changes more than the unit."
       problemsIntro="The first days of a contract require practical safety decisions across work, housing, and travel. Three transitions deserve a deliberate plan."
       problems={[
@@ -37,20 +37,20 @@ export default function TravelNurses() {
         { title: "Practice before a stressful moment", description: "Test the selected alert or Safety Check workflow and keep facility and local emergency options accessible as the primary approved resources." },
       ]}
       limitations={[
-        "Availability changes by device, software, plan, permission, connection, region, and service terms, so a past setup does not guarantee future access.",
+        "",
         "Indoor location, temporary housing Wi-Fi, parking structures, and rural routes may reduce or interrupt connectivity and available context.",
         "MySentry does not verify housing safety, screen a neighborhood, approve a commute, replace facility orientation, or override employer procedures.",
-        "Detection, delivery, monitoring contact, escalation, emergency-service response, arrival, and outcomes are not guaranteed.",
+        "",
       ]}
       evidenceText="CDC and NIOSH healthcare-worker guidance recognizes offsite work, schedule changes, fatigue, procedures, and training as relevant parts of healthcare safety. For a travel nurse, that supports a repeatable personal checklist that is updated for each employer and location."
       faqs={[
         { question: "Does the same MySentry setup work in every assignment?", answer: "Not without review. Confirm device, plan, permissions, connectivity, regional availability, monitoring eligibility, facility policy, and trusted contacts for each contract." },
         { question: "Does MySentry replace facility security or a staff duress system?", answer: "No. Learn and follow the facility's approved security, duress, reporting, and emergency procedures. MySentry is only a supplemental personal layer." },
         { question: "May I use a Safety Check for a new commute?", answer: "A Safety Check may be useful for a planned activity that meets current requirements. Set a realistic duration, confirm who may receive the configured follow-up, and maintain a direct emergency option." },
-        { question: "Will it work in parking garages or temporary housing?", answer: "Operation is not guaranteed in any location. Building materials, app state, battery, permissions, and network availability may affect delivery and context." },
+        { question: "Will it work in parking garages or temporary housing?", answer: "Building materials, app state, battery, permissions, and network availability may affect delivery and context." },
         { question: "Do contacts see my location all the time?", answer: "MySentry does not describe unrestricted continuous access. Supported location sharing follows the selected feature, permissions, settings, and active workflow." },
         { question: "Do I need to change trusted contacts when I change time zones?", answer: "Review them. A useful contact should understand the assignment, know the current address, be reachable during the relevant hours, and know what action is expected." },
-        { question: "Does supported-device detection guarantee an alert after a fall or crash?", answer: "No. Detection depends on supported hardware, how it is carried or worn, settings, permissions, app state, connectivity, and event conditions." },
+        { question: "Does supported-device detection guarantee an alert after a fall or crash?", answer: "No." },
         { question: "May my staffing agency or facility provide coverage?", answer: "Employers may review workforce options. Current requirements, employee consent, policy alignment, devices, permissions, regions, and service terms must be confirmed before any rollout." },
       ]}
       relatedLinks={[

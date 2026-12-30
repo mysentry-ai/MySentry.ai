@@ -17,6 +17,7 @@ import {
 import { getHeldBlogTitle, isHeldBlogSlug } from "../../shared/seo/content-governance";
 import { absoluteBlogImageUrl } from "../../shared/seo/blog-assets";
 import { isNoindexPath } from "../../shared/seo/indexability";
+import { removeBlogDisplayDisclaimers } from "../../shared/blog-display-disclaimers";
 import { resolvePublicBlogBySlug } from "../publicBlogResolver";
 
 // ─── Blog meta cache ──────────────────────────────────────────────────────────
@@ -92,7 +93,7 @@ async function resolveBlogMeta(slug: string): Promise<BlogMeta | null> {
       updatedAt: post.updatedAt,
       isIndexed: post.isIndexed,
       isFollowed: post.isFollowed,
-      articleHtml: post.contentHtml,
+      articleHtml: post.contentHtml == null ? post.contentHtml : removeBlogDisplayDisclaimers(post.contentHtml, slug),
     };
 
     cacheBlogMeta(cacheKey, meta);

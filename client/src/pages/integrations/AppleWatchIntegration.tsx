@@ -10,7 +10,7 @@ export default function AppleWatchIntegrationPage() {
       h1="Connect Your Apple Watch to Your Family's Response Plan"
       h1Sub="Keep Apple's Fall Detection and Emergency SOS. Add configured voice panic, family alerts, wellness context, and supplemental professional review."
       problem="Apple Watch supports some hard-fall detection and emergency calls when Apple's setup and connectivity requirements are met. MySentry gives the wearer additional configured ways to ask for help and gives family members on supported iOS or Android phones one place to follow the alert and its permitted context."
-      empathy="When an alert starts, the people around you need the same context and a clear next step. MySentry connects supported Apple events and your configured triggers to family alerts and professional review in one response workflow. What happens depends on the event, permissions, connectivity, account setup, region, and service availability."
+      empathy="When an alert starts, the people around you need the same context and a clear next step. MySentry connects supported Apple events and your configured triggers to family alerts and professional review in one response workflow."
       steps={[
         { title: "Keep Apple Safety Features On", description: "Follow Apple's current instructions for Fall Detection, Emergency SOS, Medical ID, emergency contacts, and connectivity." },
         { title: "Connect MySentry", description: "Install MySentry on the supported iPhone and Apple Watch, then enable the safety and wellness features you want to use." },
@@ -18,7 +18,7 @@ export default function AppleWatchIntegrationPage() {
       ]}
       primaryCta={{ text: "Review Plans and Setup", href: "/pricing#pricing-plans" }}
       secondaryCta={{ text: "Compare Apple Watch and MySentry", href: "/compare/apple-watch-fall-detection-vs-mysentry" }}
-      directAnswer="Apple Watch supplies native Fall Detection and Emergency SOS. MySentry adds configured hands-free voice panic, supported non-medical wellness analysis, permitted live location and phone audio or video, and family alerts for supported iOS and Android phones. When professional monitoring is active, the 24/7 team reviews permitted alert context and coordinates next steps. Contacting emergency services, including 911, follows verification and the applicable response process."
+      directAnswer="Apple Watch supplies native Fall Detection and Emergency SOS. MySentry adds configured hands-free voice panic, supported wellness analysis, permitted live location and phone audio or video, and family alerts for supported iOS and Android phones. When professional monitoring is active, the 24/7 team reviews permitted alert context and coordinates next steps. Contacting emergency services, including 911, follows verification and the applicable response process."
       howItWorks={[
         "Apple supplies a fall outcome on a supported configuration, supported wellness readings meet the configured confirmation conditions, or the wearer starts MySentry from the watch, phone, phone shake, supported button action, or configured voice command.",
         "MySentry opens the configured Panic Alarm or Safety Check workflow and gives the wearer a chance to confirm safety or ask for help when the event supports it.",
@@ -41,7 +41,7 @@ export default function AppleWatchIntegrationPage() {
       notIdealFor={[
         "Unsupported Apple Watch, iPhone, watchOS, plan, or regional configurations.",
         "Use without the required permissions, app state, device connection, or network availability.",
-        "Medical diagnosis or a guarantee that every event will be detected or every alert will be delivered.",
+        "",
       ]}
       keyTakeaways={[
         "Keep Apple's Fall Detection and Emergency SOS enabled because MySentry works alongside them.",
@@ -52,11 +52,11 @@ export default function AppleWatchIntegrationPage() {
       faqs={[
         {
           question: "Why do I need MySentry if Apple Watch already has Fall Detection and Emergency SOS?",
-          answer: "Apple Watch supplies the native fall signal and direct Apple emergency actions. MySentry connects configured voice panic on supported setups, supported non-medical wellness analysis, mixed-device family alerts, permitted live location, and phone context in one service. When professional monitoring is active, the 24/7 team reviews permitted context and coordinates next steps. Escalation follows verification and the applicable response process.",
+          answer: "Apple Watch supplies the native fall signal and direct Apple emergency actions. MySentry connects configured voice panic on supported setups, supported wellness analysis, mixed-device family alerts, permitted live location, and phone context in one service. When professional monitoring is active, the 24/7 team reviews permitted context and coordinates next steps. Escalation follows verification and the applicable response process.",
         },
         {
           question: "How do I trigger MySentry when I cannot reach my phone or watch?",
-          answer: "A configured voice command triggers the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.",
+          answer: "A configured voice command triggers the MySentry Panic Alarm on a supported setup.",
         },
         {
           question: "How do my Android family members receive MySentry alerts?",
@@ -68,18 +68,18 @@ export default function AppleWatchIntegrationPage() {
         },
         {
           question: "Does professional monitoring contact 911?",
-          answer: "When professional monitoring is active, a supported Panic Alarm alerts MySentry's professional monitoring team. Contacting emergency services, including 911, follows verification and the applicable response process. Actual contact and response depend on the event, permitted context, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
+          answer: "When professional monitoring is active, a supported Panic Alarm alerts MySentry's professional monitoring team. Contacting emergency services, including 911, follows verification and the applicable response process.",
         },
       ]}
       setupRequirements={{
         devices: "A currently supported Apple Watch, watchOS version, and supported iPhone. Confirm exact requirements before enrollment.",
         permissions: "Enable the watch, phone, location, notification, audio, video, wellness, and contact permissions required for the features you choose.",
-        connectivity: "Check charging and watch-phone connections. Fall events, alerts, monitoring, and live context require supported app state and available network connections.",
-        limitations: "Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal. For immediate danger, contact local emergency services directly.",
+        connectivity: "Check charging and watch-phone connections.",
+        limitations: "Keep a backup plan for low battery, disconnected devices, or missing signal. For immediate danger, contact local emergency services directly.",
       }}
       proofBlocks={[
         { claim: "Voice-enabled Panic Alarm", detail: "Use a configured voice command on a supported setup when the wearer cannot reach the phone or watch." },
-        { claim: "Supported wellness analysis", detail: "MySentry compares supported readings with a personal baseline for informational context. Available signals depend on device and permissions; this is not diagnosis." },
+        { claim: "Supported wellness analysis", detail: "MySentry compares supported readings with a personal baseline for informational context. Available signals depend on device and permissions." },
         { claim: "One connected response", detail: "With required permissions and connectivity, MySentry connects configured family and permitted phone context in the same event. The 24/7 monitoring team joins that response when professional monitoring is active." },
       ]}
       relatedLinks={[

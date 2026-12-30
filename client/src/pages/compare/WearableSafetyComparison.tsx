@@ -92,7 +92,7 @@ const appleConfig: ComparisonConfig = {
     {
       topic: "Wellness signals",
       watch: "Apple Health records supported watch health information for permitted apps and services.",
-      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met. This is informational wellness context, not diagnosis.",
+      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met.",
     },
     {
       topic: "Family network",
@@ -107,7 +107,7 @@ const appleConfig: ComparisonConfig = {
     {
       topic: "Professional response",
       watch: "Apple's native features call emergency services directly under Apple's documented conditions.",
-      mysentry: "When professional monitoring is active, the 24/7 team reviews permitted context from online Panic Alarms. Any emergency-service escalation follows verification and the applicable response process. Delivery and response are not guaranteed.",
+      mysentry: "When professional monitoring is active, the 24/7 team reviews permitted context from online Panic Alarms. Any emergency-service escalation follows verification and the applicable response process.",
     },
   ],
   faqs: [
@@ -129,7 +129,7 @@ const appleConfig: ComparisonConfig = {
     {
       question: "Does MySentry professional monitoring contact 911?",
       answer:
-        "Online Panic Alarms may reach MySentry's 24/7 professional monitoring team through the configured workflow. Any escalation to emergency services, including 911, follows verification and the applicable response process. Contact and response depend on the event, context received, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
+        "Online Panic Alarms may reach MySentry's 24/7 professional monitoring team through the configured workflow. Any escalation to emergency services, including 911, follows verification and the applicable response process.",
     },
     {
       question: "Does Apple Watch detect every fall?",
@@ -190,7 +190,7 @@ const samsungConfig: ComparisonConfig = {
     {
       topic: "Wellness signals",
       watch: "Samsung Health and supported watch sensors collect available wellness readings.",
-      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met. This is informational wellness context, not diagnosis.",
+      mysentry: "MySentry analyzes supported wellness readings against a personal baseline. A concern may continue a configured alert workflow when confirmation conditions are met.",
     },
     {
       topic: "Family network",
@@ -205,7 +205,7 @@ const samsungConfig: ComparisonConfig = {
     {
       topic: "Professional response",
       watch: "Samsung's native settings place a configured emergency call or contact assigned people under the model's documented setup and connection requirements.",
-      mysentry: "The 24/7 team reviews permitted context from online Panic Alarms under the applicable service setup. Any emergency-service escalation follows verification and the applicable response process. Delivery and response are not guaranteed.",
+      mysentry: "The 24/7 team reviews permitted context from online Panic Alarms under the applicable service setup. Any emergency-service escalation follows verification and the applicable response process.",
     },
   ],
   faqs: [
@@ -227,7 +227,7 @@ const samsungConfig: ComparisonConfig = {
     {
       question: "Does MySentry professional monitoring contact 911?",
       answer:
-        "Online Panic Alarms may be reviewed by MySentry's 24/7 team under the applicable service setup. Any escalation to emergency services, including 911, follows verification and the applicable response process. Contact and response depend on the event, context received, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
+        "Online Panic Alarms may be reviewed by MySentry's 24/7 team under the applicable service setup. Any escalation to emergency services, including 911, follows verification and the applicable response process.",
     },
     {
       question: "Does Samsung Galaxy Watch detect every fall?",
@@ -242,7 +242,7 @@ const responseSteps = [
   { icon: ShieldCheck, title: "MySentry opens the Panic Alarm workflow", detail: "Choose to confirm safety or ask for help through the supported controls, or let the configured no-response workflow continue." },
   { icon: MapPin, title: "The event carries useful context", detail: "During an online Panic Alarm on a supported setup, MySentry shares live location, phone battery level, and permitted phone audio or video when enabled." },
   { icon: Users, title: "Who receives configured alerts", detail: "Configured contacts receive alerts with the required permissions and connectivity. The 24/7 team reviews permitted context received through the active professional monitoring workflow." },
-  { icon: Radio, title: "Emergency escalation follows verification", detail: "Any escalation to emergency services, including 911, follows verification and the applicable response process. Dispatch and arrival are not guaranteed." },
+  { icon: Radio, title: "Emergency escalation follows verification", detail: "Any escalation to emergency services, including 911, follows verification and the applicable response process." },
 ];
 
 function BulletList({ items }: { items: string[] }) {
@@ -388,7 +388,7 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
               <div className="mt-6 grid gap-5 sm:grid-cols-2">
                 {[
                   { icon: Mic2, title: "Voice-enabled panic", text: "Use a configured voice command when the phone or watch is out of reach." },
-                  { icon: HeartPulse, title: "Wellness analysis", text: "Supported readings provide informational context. A concern may continue an alert workflow when confirmation conditions are met; this is not diagnosis." },
+                  { icon: HeartPulse, title: "Wellness analysis", text: "Supported readings provide informational context. A concern may continue an alert workflow when confirmation conditions are met." },
                   { icon: Video, title: "Permitted live context", text: "Share live location and permitted phone audio or video during an active online Panic Alarm when enabled on the supported setup." },
                   { icon: Activity, title: "Professional monitoring", text: "When an alert reaches professional monitoring, the 24/7 team reviews permitted context. Any emergency escalation follows verification and the applicable response process." },
                 ].map(({ icon: Icon, title, text }) => (
@@ -423,7 +423,7 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
                 </li>
               ))}
             </ol>
-            <p className="mt-7 border-l-4 border-[#007bc2] pl-5 text-sm leading-relaxed text-[#475569]">Features depend on supported devices, app state, permissions, battery, connections, plan, region, and service availability. Detection, delivery, and response are not guaranteed. Call 911 or local emergency services directly when safe and able.</p>
+            <p className="mt-7 border-l-4 border-[#007bc2] pl-5 text-sm leading-relaxed text-[#475569]">Call 911 or local emergency services directly when safe and able.</p>
           </div>
         </section>
 
@@ -445,7 +445,7 @@ export default function WearableSafetyComparison({ kind }: { kind: WearableKind 
         <section className="container mt-12 max-w-6xl">
           <div className="rounded-3xl border border-[#007bc2]/20 bg-[#e8f5fb] p-7 md:p-8">
             <h2 className="text-xl font-bold text-[#0b2f4f]">Sources and setup checks</h2>
-            <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[#334155]">Watch features and MySentry compatibility depend on current device and software support. Read the current manufacturer instructions and confirm your MySentry device, region, and service setup before enrolling.</p>
+            <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[#334155]">Read the current manufacturer instructions and confirm your MySentry device, region, and service setup before enrolling.</p>
             <div className="mt-5 flex flex-col gap-3 text-sm sm:flex-row sm:flex-wrap sm:gap-x-6">
               <a href={config.nativeSourceHref} target="_blank" rel="noreferrer" className="font-bold text-[#005f91] underline decoration-2 underline-offset-4 hover:text-[#0b6848]">[1] {config.nativeSourceLabel}</a>
               <a href={config.setupSourceHref} target="_blank" rel="noreferrer" className="font-bold text-[#005f91] underline decoration-2 underline-offset-4 hover:text-[#0b6848]">[2] {config.setupSourceLabel}</a>

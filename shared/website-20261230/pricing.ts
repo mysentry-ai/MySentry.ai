@@ -101,7 +101,7 @@ const page: ApprovedPage = {
   cta: TRIAL_CTA,
   boundaries:
     BOUNDARIES +
-    " Features depend on supported devices, setup, permissions, connectivity, region, and third-party services. Escalation to 911 follows verification and the applicable response process. Delivery, escalation, dispatch, and arrival are not guaranteed. In an emergency, call 911 or local emergency services directly.",
+    "Escalation to 911 follows verification and the applicable response process. In an emergency, call 911 or local emergency services directly.",
   sections: [
     {
       id: "pricing-story",
@@ -119,7 +119,7 @@ const page: ApprovedPage = {
           "MySentry learns your usual resting heart rate from a supported watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.",
         ) +
         paragraph(
-          "Health readings support wellness awareness, not diagnosis. Detection, delivery, contact, escalation, response and arrival are not guaranteed. Supported devices, settings, permissions, power, connectivity, region and service availability apply.",
+          "",
           "gps-note",
         ),
       image:
@@ -138,7 +138,7 @@ const page: ApprovedPage = {
         planCards() +
         paragraph(TRIAL_TERMS, "gps-trial") +
         paragraph(
-          "Watch hardware is sold separately. Supported features depend on devices, region, connectivity and permissions.",
+          "Watch hardware is sold separately.",
           "gps-note",
         ) +
         paragraph(
@@ -179,7 +179,7 @@ const page: ApprovedPage = {
           "Start the 7-day free trial, then set up supported health alerts and a safety plan together. Cancel anytime.",
         ) +
         paragraph(
-          "MySentry is supplemental and does not replace 911, emergency services or medical advice. Detection, delivery, contact, escalation, response and arrival are not guaranteed.",
+          "",
           "gps-note",
         ),
       image: "/family-v4/safety-check-mockup.d77e070d7c15.webp",

@@ -51,7 +51,7 @@ const coreFeatures: FeatureDoor[] = [
     href: "/features/health-monitoring",
     image: wellness,
     alt: "Existing MySentry wellness readings interface on a phone and compatible watch",
-    note: "Review supported readings and configured alerts from compatible wearables. Availability depends on device support, settings, permissions and connectivity. Informational wellness awareness, not diagnosis.",
+    note: "Review supported readings and configured alerts from compatible wearables.",
   },
   {
     id: "family-gps",
@@ -71,27 +71,27 @@ const coreFeatures: FeatureDoor[] = [
     href: "/features/panic-button-app",
     image: panicTrigger,
     alt: "Approved MySentry app home screen with the big red PANIC button",
-    note: "You have 10 seconds to cancel an accidental in-app alarm. Available triggers and alert delivery depend on setup, permissions and connectivity.",
+    note: "You have 10 seconds to cancel an accidental in-app alarm.",
   },
   {
     id: "fall",
     title: "Fall Detection",
     problem: "What if you fall and can’t get up?",
-    description: "Supported devices may identify a fall-like event and begin a Safety Check. Detection depends on device configuration and conditions; not every fall is detected.",
+    description: "Supported devices may identify a fall-like event and begin a Safety Check.",
     href: "/features/fall-detection-app",
     image: fallWatch,
     alt: "Existing MySentry smartwatch screen showing a Fall Detected notification",
-    note: "Apple Watch Series 7 or newer with watchOS 11 or later; Samsung Galaxy Watch 6 or newer. Supported devices, settings, permissions, power and connectivity apply.",
+    note: "Apple Watch Series 7 or newer with watchOS 11 or later; Samsung Galaxy Watch 6 or newer.",
   },
   {
     id: "crash",
     title: "Crash Detection",
     problem: "What if a crash leaves you unable to respond?",
-    description: "Supported phone or wearable signals may begin a crash-alert workflow. Available location and alert context depend on the device, permissions and connectivity; not every crash is detected.",
+    description: "Supported phone or wearable signals may begin a crash-alert workflow.",
     href: "/features/crash-detection",
     image: crashScreen,
     alt: "Existing MySentry app screens showing the Crash Detected safety check and permitted Live video alert context",
-    note: "Call 911 or local emergency services directly whenever it is safe and appropriate. MySentry does not guarantee alert delivery, contact, escalation, response, or arrival.",
+    note: "Call 911 or local emergency services directly whenever it is safe and appropriate.",
   },
   {
     id: "monitoring",
@@ -101,7 +101,7 @@ const coreFeatures: FeatureDoor[] = [
     href: "/features/24-7-professional-monitoring",
     image: safetyCheck,
     alt: "Existing MySentry Safety Check screen illustrating alert follow-up, not a monitoring dashboard",
-    note: "Contact, dispatch and arrival are not guaranteed. Available location, audio, video, and account context depend on supported features, selected settings, permissions, and the active workflow.",
+    note: "",
   },
 ];
 
@@ -111,17 +111,17 @@ const supportingFeatures: FeatureDoor[] = [
     id: "alert-video-context",
     title: "Alert Video Context",
     problem: "Give the alert more context.",
-    description: "During a supported safety workflow, permitted live video may add visual context for review. It is not continuous monitoring and cannot guarantee agent contact or emergency response.",
+    description: "During a supported safety workflow, permitted live video may add visual context for review. It is not continuous monitoring.",
     href: "/features/live-video-response",
     image: crashScreen,
     alt: "Existing MySentry phone alert screens showing Live video context during a supported alert",
-    note: "Live video and other shared context require an available supported connection. Keep a separate plan for a low-signal, disconnected, low-battery, or unavailable-device situation.",
+    note: "Keep a separate plan for a low-signal, disconnected, low-battery, or unavailable-device situation.",
   },
   {
     id: "safety-checks",
     title: "Safety Checks",
     problem: "What if someone you love isn’t answering?",
-    description: "Send a Safety Check to a chosen contact when a call goes unanswered. Both people need active registered accounts. Sound and delivery depend on recipient settings and connection. An unanswered contact check does not automatically call professional monitoring.",
+    description: "Send a Safety Check to a chosen contact when a call goes unanswered. Both people need active registered accounts. An unanswered contact check does not automatically call professional monitoring.",
     href: "/features/safety-check-in-app",
     image: safetyCheck,
     alt: "MySentry contact Safety Check screen and the recipient’s Call or Reply options",
@@ -134,7 +134,7 @@ const supportingFeatures: FeatureDoor[] = [
     href: "/features/meetsafe-check-ins",
     image: meetSafe,
     alt: "Existing MySentry MeetSafe scheduling screen and Are you safe confirmation screen",
-    note: "Timing, delivery, contact, escalation, emergency-service response, and arrival are not guaranteed.",
+    note: "",
   },
   {
     id: "automated-call",
@@ -144,7 +144,7 @@ const supportingFeatures: FeatureDoor[] = [
     href: "/features/automated-call",
     image: automatedCall,
     alt: "Existing MySentry Automated Call settings screen alongside a scheduled incoming call example",
-    note: "Automated Call is a supplemental planning feature. It is not an emergency service and does not guarantee delivery, contact, response, or outcome.",
+    note: "Automated Call is a supplemental planning feature. It is not an emergency service.",
   },
   {
     id: "emergency-contacts",
@@ -154,7 +154,7 @@ const supportingFeatures: FeatureDoor[] = [
     href: "/features/emergency-contacts",
     image: emergencyContacts,
     alt: "Existing MySentry emergency contact interface showing an Emergency Alert with Respond and Not now options",
-    note: "Contact response is not guaranteed.",
+    note: "",
   },
 ];
 
@@ -196,8 +196,8 @@ const page: ApprovedPage = {
         paragraph("Mom feels unwell, and she is home alone. Who knows when she needs support?") +
         paragraph("You deserve to live independently, with a way to reach help when it matters.", "gps-empathy") +
         paragraph("An alert matters. So does what follows. MySentry connects supported phone and watch alerts, your trusted people and professional monitoring in one safety plan.") +
-        paragraph("Start with Critical Health Readings & Alerts. Choose MySentry alerts, check-ins, wellness context, and family updates. Each needs supported devices, permissions, connectivity, and service.") +
-        paragraph("When a supported alert starts, MySentry organizes the context you permit, trusted-contact notifications, and professional review in one workflow. Each step depends on your settings, permissions, device, connection, and service conditions.") +
+        paragraph("Start with Critical Health Readings & Alerts. Choose MySentry alerts, check-ins, wellness context, and family updates.") +
+        paragraph("When a supported alert starts, MySentry organizes the context you permit, trusted-contact notifications, and professional review in one workflow.") +
         paragraph("Go about your life. Have a plan for help."),
       image: "/images/happy-senior-watch-800w.jpg",
       imageAlt: "Older adult checking a watch",
@@ -238,7 +238,6 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
-        paragraph("Timing, delivery, contact, escalation, emergency-service response, and arrival are not guaranteed.", "gps-note") +
         paragraph("Call 911 or local emergency services directly whenever it is safe and appropriate.", "gps-note"),
       cta: true,
     },
@@ -268,11 +267,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Is live video always on?",
-            answer: "No. MySentry should not be described as continuous video monitoring. Any available video context depends on a supported active workflow, supported device, selected settings, and permissions.",
+            answer: "No. MySentry should not be described as continuous video monitoring.",
           },
           {
             question: "Does MySentry replace calling emergency services?",
-            answer: "No. Call 911 or local emergency services directly whenever it is safe and appropriate. MySentry does not guarantee alert delivery, contact, escalation, response, or arrival.",
+            answer: "No. Call 911 or local emergency services directly whenever it is safe and appropriate.",
           },
         ]) +
         `<h3>${escapeHtml("Go about your life. Have a plan for help.")}</h3>` +

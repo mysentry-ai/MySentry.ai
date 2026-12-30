@@ -39,7 +39,7 @@ const page: ApprovedPage = {
       body:
         paragraph("When a safety concern develops, you need a clear plan for who receives an alert, what permitted context may be available, and when to contact emergency services directly.") +
         paragraph("You remain the decision-maker. MySentry adds a supplemental review layer to a plan that includes trusted contacts, local emergency resources, and practical backup steps.", "gps-empathy") +
-        paragraph("MySentry professional monitoring may receive a supported alert, review permitted context, attempt contact, notify trusted contacts, or coordinate with emergency services when appropriate. It is a supplemental service and does not guarantee detection, delivery, contact, escalation, response, or arrival."),
+        paragraph("MySentry professional monitoring may receive a supported alert, review permitted context, attempt contact, notify trusted contacts, or coordinate with emergency services when appropriate. It is a supplemental service."),
       cta: true,
     },
     {
@@ -67,8 +67,7 @@ const page: ApprovedPage = {
             image: monitoringStation,
             alt: "Illustrative professional monitoring agent reviewing information at a monitoring station",
           },
-        ]) +
-        paragraph("Timing, delivery, contact, escalation, emergency-service response, and arrival are not guaranteed.", "gps-note"),
+        ]),
       cta: true,
     },
     {
@@ -78,7 +77,7 @@ const page: ApprovedPage = {
         paragraph("If safe and able, the user may respond to, cancel, or close the alert.") +
         paragraph("Professional monitoring may review permitted context and attempt contact.") +
         paragraph("Trusted contacts may receive information according to the configured feature and permissions.") +
-        paragraph("Call 911 or local emergency services directly whenever it is safe and appropriate. MySentry does not guarantee alert delivery, contact, escalation, response, or arrival.", "gps-note"),
+        paragraph("Call 911 or local emergency services directly whenever it is safe and appropriate.", "gps-note"),
       image: safetyCheck,
       imageAlt: "Existing MySentry Safety Check screen illustrating alert follow-up, not a monitoring dashboard",
     },
@@ -93,9 +92,7 @@ const page: ApprovedPage = {
           "Live audio and video only when enabled and permitted.",
           "Compatible Ring camera footage during a Panic Alarm.",
         ]) +
-        paragraph("Available location, audio, video, and account context depend on supported features, selected settings, permissions, and the active workflow.") +
         paragraph("Only Amazon Ring subscribers can share compatible Ring camera footage during a Panic Alarm.") +
-        paragraph("What happens depends on your device, permissions, app state, connectivity, region, and current service availability.", "gps-note") +
         '<p><a class="gps-link" href="/privacy">Read our privacy policy ↗</a></p>',
     },
     {
@@ -106,9 +103,7 @@ const page: ApprovedPage = {
         paragraph("Review permissions and information-sharing choices before an alert occurs.") +
         paragraph("Keep a separate backup plan for low battery, lost devices, or unavailable connectivity.") +
         paragraph("A currently supported phone and, for optional wearable features, a supported watch configuration. Confirm exact compatibility before enrollment.") +
-        paragraph("Required notification, location, microphone, camera, motion, background, and contact permissions depend on the selected supported workflow.") +
-        paragraph("Alert delivery and context sharing require an available supported network connection. Keep a separate plan for disconnected settings.") +
-        paragraph("MySentry is not a medical device and does not guarantee detection, alert delivery, contact, escalation, emergency-service response, or arrival.", "gps-note"),
+        paragraph("Keep a separate plan for disconnected settings."),
     },
     {
       id: "monitoring-pricing",
@@ -137,11 +132,11 @@ const page: ApprovedPage = {
           },
           {
             question: "Is professional monitoring available for every setup and situation?",
-            answer: "No. Availability depends on supported devices, settings, permissions, connectivity, region, system availability, and incident conditions. Confirm your setup and current service availability before relying on it.",
+            answer: "No. Confirm your setup and current service availability before relying on it.",
           },
           {
             question: "Does MySentry replace calling emergency services?",
-            answer: "No. Call 911 or local emergency services directly whenever it is safe and appropriate. MySentry does not guarantee alert delivery, contact, escalation, response, or arrival.",
+            answer: "No. Call 911 or local emergency services directly whenever it is safe and appropriate.",
           },
           {
             question: "What information may be shared after an alert?",

@@ -115,7 +115,8 @@ describe("approved website plan, phase three", () => {
     for (const n of [1, 2, 3]) expect(health).toContain(`class="health-icon" aria-hidden="true">${n}</div>`);
     const fall = section(SENIORS_V6_HTML, "fall-detection");
     expect(text(fall)).toContain("What if you fall and can't get up?");
-    expect(text(fall)).toContain("A connected watch with fall detection turned on starts a safety check after a detected hard fall. If you cannot answer, an alarm may be sent. Not every fall is detected.");
+    expect(text(fall)).toContain("A connected watch with fall detection turned on starts a safety check after a detected hard fall. If you cannot answer, an alarm may be sent.");
+    expect(text(fall)).not.toContain("Not every fall is detected.");
     expect(fall).toContain("/seniors-v6/hero-fall-alert-watch.253a095f3203.webp");
     expect(text(fall)).toContain("Are you safe? Or do you need help?");
     expect(text(fall)).toContain("Apple Watch Series 7 or newer, with watchOS 11 or later.");
@@ -162,8 +163,9 @@ describe("approved website plan, phase three", () => {
       "Make the plan together.",
       "Keep living your life. Have a plan for help.",
       trialTerms,
-      BOUNDARIES,
     ]) expect(initialText).toContain(sentence);
+    expect(BOUNDARIES).toBe("");
+    expect(initialText).not.toContain("Important service information");
     expect((text(html).match(/24\/7 professional monitoring included in all paid plans\./g) ?? [])).toHaveLength(1);
   });
 
@@ -252,10 +254,10 @@ describe("approved website plan, phase three", () => {
     expect(ids[ids.indexOf("plans") + 1]).toBe("ikarya");
     const ikarya = section(SENIORS_V6_HTML, "ikarya");
     expect(ikarya).toContain('<span class="watch-tag">Coming soon</span>');
-    expect(text(ikarya)).toContain("Coming soon. Send a booking inquiry. Requires a nearby connected phone; feature availability depends on region, connectivity and permissions.");
+    expect(text(ikarya)).toContain("Coming soon. Send a booking inquiry. Requires a nearby connected phone.");
     const baseline = execFileSync("git", ["show", "7e7f7f5:shared/seniors-v6.ts"], { cwd: root, encoding: "utf8" });
     const previousHtml = JSON.parse(baseline.match(/export const SENIORS_V6_HTML = (".*");/)![1]) as string;
-    expect(ikarya.replace("08 / Choose a supported watch", "05 / Choose a supported watch")).toBe(section(previousHtml, "ikarya"));
+    expect(ikarya.replace("08 / Choose a supported watch", "05 / Choose a supported watch")).toBe(section(previousHtml, "ikarya").replace("; not every fall is detected", "").replace("; feature availability depends on region, connectivity and permissions", ""));
   });
 
   it("holds the alternate GPS departure/home visual while retaining GPS maps, setup and trial links", () => {

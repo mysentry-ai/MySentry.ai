@@ -26,15 +26,15 @@ import {
 const heroImage = "/images/cdn/hero-medical-alert-seniors-brbwAEw3QrMxYqBqfMTxKC.webp";
 
 const faqs = [
-  { question: "How does MySentry support an older adult's wider care plan?", answer: "MySentry adds configured alerts, supported wellness context, family contacts, and professional monitoring when available. Wellness information does not diagnose a medical condition, and clinical care keeps its own role." },
+  { question: "How does MySentry support an older adult's wider care plan?", answer: "MySentry adds configured alerts, supported wellness context, family contacts, and professional monitoring when available." },
   { question: "Does MySentry detect every fall?", answer: "No. Supported-device detection may miss an event or activate when no emergency exists. It depends on supported hardware, how it is carried or worn, app state, settings, permissions, connectivity, and event conditions." },
   { question: "Does the family see an older adult's location all the time?", answer: "MySentry does not describe unrestricted continuous family tracking. Supported location or alert context follows the selected feature, permissions, settings, and active workflow." },
   { question: "Do family members see continuous wellness data?", answer: "MySentry does not describe continuous family access to private wellness information. Supported signals remain informational and sharing follows the user's permissions and configured alert workflow." },
   { question: "Is a smartwatch required?", answer: "No wearable is required for every feature. Supported-device detection, watch controls, and wellness context require a supported wearable configuration and current compatibility." },
-  { question: "What is the difference between a trusted contact and professional monitoring?", answer: "A trusted contact is a person the user selects. Professional monitoring, when available, may review permitted alert context, attempt contact, and coordinate next steps. Roles, availability, and outcomes are not guaranteed." },
-  { question: "What happens if there is no network connection?", answer: "Alert delivery and shared context require an available supported connection. Maintain a separate plan for disconnected areas, including direct emergency calls and nearby support when available." },
-  { question: "What if an alert is accidental?", answer: "The user may be able to cancel or close a supported alert when safe and able. Exact behavior depends on the feature, device, settings, app state, plan, and connection, so practice the current workflow after setup." },
-  { question: "Does MySentry replace 911 or in-home care?", answer: "No. Call 911 or local emergency services directly whenever it is safe and possible. MySentry does not replace supervision, professional care, prescribed devices, home modifications, transportation, or community support." },
+  { question: "What is the difference between a trusted contact and professional monitoring?", answer: "A trusted contact is a person the user selects. Professional monitoring, when available, may review permitted alert context, attempt contact, and coordinate next steps." },
+  { question: "What happens if there is no network connection?", answer: "Maintain a separate plan for disconnected areas, including direct emergency calls and nearby support when available." },
+  { question: "What if an alert is accidental?", answer: "The user may be able to cancel or close a supported alert when safe and able." },
+  { question: "Does MySentry replace 911 or in-home care?", answer: "No. Call 911 or local emergency services directly whenever it is safe and possible." },
   { question: "Should we choose an individual or family plan?", answer: "Choose based on who needs a separate license, who will act as a trusted contact, which devices are supported, and how the household wants to coordinate. Review current license totals, billing options, terms, and eligibility on the pricing page." },
 ];
 
@@ -202,7 +202,7 @@ export default function MedicalAlertForSeniors() {
             </div>
             <div className="mt-12 grid gap-5 md:grid-cols-2">
               {[
-                { icon: LockKeyhole, title: "Permission before sharing", description: "Location, camera, microphone, notifications, motion, contacts, background access, and wearable information depend on the selected feature and the user's permissions." },
+                { icon: LockKeyhole, title: "Permission before sharing", description: "" },
                 { icon: Users, title: "Role clarity", description: "A trusted contact is not automatically a caregiver, clinician, monitoring agent, or emergency responder. Each role should be explained before setup." },
                 { icon: Radio, title: "Alert-based coordination", description: "Supported notifications and context should follow the active workflow rather than providing unrestricted continuous visibility." },
                 { icon: ShieldAlert, title: "A wider support plan", description: "Home modifications, healthcare, transportation, community services, neighbors, and direct emergency access remain important." },
@@ -234,7 +234,7 @@ export default function MedicalAlertForSeniors() {
                 ["01", "A supported alert begins", "A supported user action, missed Safety Check, or supported-device event may begin the configured workflow."],
                 ["02", "Available context is prepared", "Supported information depends on the feature, permissions, settings, app state, plan, device, and connection."],
                 ["03", "Contact may be attempted", "An available monitoring service or a trusted contact may attempt to reach the user according to the active workflow."],
-                ["04", "Next steps depend on the situation", "Contacts or monitoring may coordinate with emergency services when appropriate, but delivery, response, and arrival are not guaranteed."],
+                ["04", "Next steps depend on the situation", "Contacts or monitoring may coordinate with emergency services when appropriate."],
               ].map(([number, title, description]) => (
                 <article key={number} className="rounded-3xl border border-slate-200 bg-[#f8fbf9] p-6">
                   <span className="text-2xl font-bold text-[#007bc2]">{number}</span>
@@ -247,20 +247,7 @@ export default function MedicalAlertForSeniors() {
         </section>
 
         <section className="bg-[#e7f2f8] py-20 lg:py-24">
-          <div className="container grid max-w-6xl gap-8 lg:grid-cols-2">
-            <article className="rounded-[2rem] bg-[#004f7b] p-8 text-white shadow-xl sm:p-10">
-              <ShieldAlert className="h-10 w-10 text-[#d9f2fc]" aria-hidden="true" />
-              <h2 className="mt-6 text-3xl font-bold">Important limitations</h2>
-              <div className="mt-6 space-y-4">
-                {["No fall, crash, or other event detection is guaranteed.", "Alert delivery and shared context require an available supported connection.", "Professional monitoring and trusted contacts cannot guarantee contact, escalation, emergency-service response, arrival, or an outcome.", "MySentry does not replace medical care, emergency services, prescribed devices, home modifications, supervision, transportation, or community support."].map((item) => (
-                  <div key={item} className="flex gap-3">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#d9f2fc]" aria-hidden="true" />
-                    <p className="leading-relaxed text-[#d9f2fc]">{item}</p>
-                  </div>
-                ))}
-              </div>
-            </article>
-
+          <div className="container grid max-w-6xl gap-8">
             <article className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xl sm:p-10">
               <Wifi className="h-10 w-10 text-[#0b6848]" aria-hidden="true" />
               <h2 className="mt-6 text-3xl font-bold text-[#0b2f4f]">Setup requirements to confirm</h2>

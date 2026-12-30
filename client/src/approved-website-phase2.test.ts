@@ -29,12 +29,13 @@ describe("approved website plan, phase two", () => {
       const html = renderApprovedPage(page);
       expect(APPROVED_PAGE_HTML[page.path]).toBe(html);
       expect(text(html).split(" ").length, page.path).toBeGreaterThan(300);
-      expect(html).toContain(BOUNDARIES);
+      expect(BOUNDARIES).toBe("");
+      expect(html).not.toContain("Important service information");
       expect(html).not.toContain(String.fromCharCode(0x2014));
       for (const section of page.sections) expect(html).toContain(`id="${section.id}"`);
     }
   });
-  it("preserves critical-reading steps and wellness limitations", () => {
+  it("preserves critical-reading steps without the removed wellness disclaimer", () => {
     const html = text(renderApprovedPage(health));
     for (const sentence of [
       "Start with your usual readings.",
@@ -43,8 +44,8 @@ describe("approved website plan, phase two", () => {
       "MySentry checks again when supported readings move far from your usual pattern.",
       "Critical readings can start an alert.",
       "If supported readings remain critical, an alert can start a safety check, notify trusted contacts and reach professional monitoring.",
-      "wellness awareness, not diagnosis",
     ]) expect(html).toContain(sentence);
+    expect(html).not.toContain("wellness awareness, not diagnosis");
   });
   it("preserves the PANIC cancel window, safety check and supported watch facts", () => {
     expect(text(renderApprovedPage(panic))).toContain("You have 10 seconds to cancel an accidental in-app alarm.");

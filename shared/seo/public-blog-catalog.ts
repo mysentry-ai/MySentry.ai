@@ -57,7 +57,7 @@ export const STATIC_FALLBACK_PUBLIC_BLOGS: StaticFallbackPublicBlog[] = [
       <h3>Start with the person's priorities</h3>
       <p>Ask what the older adult wants help with. One person may want a check-in before an evening walk. Another may want a simple way to signal a trusted contact from an eligible phone or wearable. Consent and clarity matter more than adding every available feature.</p>
       <h3>MySentry's supporting role</h3>
-      <p>MySentry can support an agreed personal-safety plan when eligible features, devices, permissions, contacts, connectivity, regions, plans, and services are configured correctly. It is not a medical device and does not diagnose a condition, guarantee fall detection, provide continuous location tracking, or replace emergency services, clinical judgment, professional care, home modifications, or local support.</p>
+      <p>MySentry can support an agreed personal-safety plan when eligible features, devices, permissions, contacts, connectivity, regions, plans, and services are configured correctly.</p>
       <h3>A practical plan</h3>
       <ol>
         <li>Write down the situations where a check-in or manual alert would be useful.</li>
@@ -83,7 +83,7 @@ export const STATIC_FALLBACK_PUBLIC_BLOGS: StaticFallbackPublicBlog[] = [
       <h3>Decide before the moment</h3>
       <p>Choose a public place, arrange your own transportation, and tell a trusted person when you expect to check in. Decide what a missed check-in means so your contact is not guessing about the next step.</p>
       <h3>MySentry's supporting role</h3>
-      <p>Eligible MySentry check-in or alert features can support that plan when the device, permissions, trusted contacts, connectivity, region, plan, and services are available and configured. MySentry does not prevent harm, guarantee alert delivery, continuously track a person, guarantee contact or response, or replace emergency services and direct local help.</p>
+      <p>Eligible MySentry check-in or alert features can support that plan when the device, permissions, trusted contacts, connectivity, region, plan, and services are available and configured.</p>
       <h3>A practical plan</h3>
       <ol>
         <li>Share the meeting place and expected end time with someone you trust.</li>
@@ -109,7 +109,7 @@ export const STATIC_FALLBACK_PUBLIC_BLOGS: StaticFallbackPublicBlog[] = [
       <h3>Agree on support instead of surveillance</h3>
       <p>Start with specific situations. A college student may want a check-in after an evening class. An older parent may want an agreed contact for a manual alert. A worker may need an employer-approved check-in process. Each person should know the plan and consent to their role.</p>
       <h3>MySentry's supporting role</h3>
-      <p>MySentry can provide eligible safety features within a configured family plan, subject to device compatibility, permissions, connectivity, regions, plans, and service availability. It does not guarantee detection, delivery, contact, escalation, response, location accuracy, or an outcome. It does not replace emergency services, professional care, employer procedures, or direct communication.</p>
+      <p>MySentry can provide eligible safety features within a configured family plan, subject to device compatibility, permissions, connectivity, regions, plans, and service availability.</p>
       <h3>A practical plan</h3>
       <ol>
         <li>List the situations each family member wants the plan to cover.</li>
@@ -133,7 +133,7 @@ export const STATIC_FALLBACK_PUBLIC_BLOGS: StaticFallbackPublicBlog[] = [
     contentHtml: `
       <p class="lead">A worker may be alone in a patient home, rental property, utility site, vehicle, or after-hours workplace. The employer still needs a plan that names the hazard, sets a check-in expectation, and tells people what to do when contact is missed.</p>
       <h3>Technology is one part of the program</h3>
-      <p>MySentry can support eligible check-ins or alerts within an employer-approved safety process. It does not replace a hazard assessment, training, supervision, security procedures, emergency services, or the employer's legal and policy responsibilities.</p>
+      <p>MySentry can support eligible check-ins or alerts within an employer-approved safety process.</p>
       <h3>A practical plan</h3>
       <ol>
         <li>Identify the task, location, travel period, and foreseeable communication gaps.</li>
@@ -160,7 +160,7 @@ export const STATIC_FALLBACK_PUBLIC_BLOGS: StaticFallbackPublicBlog[] = [
       <h3>Agree on the routine together</h3>
       <p>Decide where the young person should go, when they should check in, and who can help nearby. Age, maturity, transportation, school rules, home access, and local conditions should shape the plan.</p>
       <h3>MySentry's supporting role</h3>
-      <p>Eligible MySentry check-in or alert features may support an agreed family plan when the device, permissions, contacts, connectivity, region, plan, and services are available and configured. MySentry does not provide continuous tracking, replace adult supervision, guarantee alert delivery or response, or replace direct contact with local emergency services.</p>
+      <p>Eligible MySentry check-in or alert features may support an agreed family plan when the device, permissions, contacts, connectivity, region, plan, and services are available and configured.</p>
       <h3>A practical plan</h3>
       <ol>
         <li>Write down the normal route, destination, and expected arrival time.</li>

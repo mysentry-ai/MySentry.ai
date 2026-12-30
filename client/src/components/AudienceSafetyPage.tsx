@@ -69,17 +69,17 @@ export default function AudienceSafetyPage({
         "Family and organizational contacts may receive only the alert information permitted by the user's settings and the active workflow.",
       ]}
       faqs={[
-        { question: "How does a user start a MySentry Panic Alarm?", answer: "Available triggers may include the app, phone shake, supported button actions, a supported smartwatch, or a configured voice command. The exact options depend on the phone, watch, operating system, app state, permissions, and connectivity." },
+        { question: "How does a user start a MySentry Panic Alarm?", answer: "Available triggers may include the app, phone shake, supported button actions, a supported smartwatch, or a configured voice command." },
         { question: "What happens after a supported alert?", answer: "Supported 24/7 professional monitoring may review available permitted context, attempt contact, and coordinate with trusted contacts. After verification, monitoring may contact emergency services, including 911, when appropriate." },
         { question: "Do family members or employers see private wellness data continuously?", answer: "No. MySentry does not describe continuous family or employer access to private wellness data. Sharing follows supported features, settings, permissions, and active alert workflows." },
         { question: "When should I call 911 directly?", answer: "If you are able to safely call 911 or local emergency services during an immediate emergency, do so. MySentry adds configured alerts, context, contacts, and monitoring for the situations and devices it supports." },
-        { question: "Does MySentry work without a network connection?", answer: "Alert delivery and shared context require an available supported connection. Maintain an alternative plan for disconnected locations." },
+        { question: "Does MySentry work without a network connection?", answer: "Maintain an alternative plan for disconnected locations." },
       ]}
       setupRequirements={{
-        devices: "A currently supported smartphone. Optional watch controls, detection, and wellness features require a supported wearable configuration.",
-        permissions: "Notification, location, motion, background, microphone, camera, and contact permissions depend on the supported features you enable.",
-        connectivity: "Alert delivery and shared context require an available supported network connection.",
-        limitations: "Feature operation depends on supported devices, app state, permissions, connectivity, plan, region, and service availability. Wellness information does not diagnose a medical condition.",
+        devices: "A currently supported smartphone.",
+        permissions: "",
+        connectivity: "",
+        limitations: "",
       }}
       proofBlocks={[
         { claim: "User-activated Panic Alarm", detail: "Users who meet the service requirements have the option to use available phone, watch, or configured voice controls, subject to the current supported setup." },

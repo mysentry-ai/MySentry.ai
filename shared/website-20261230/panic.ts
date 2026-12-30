@@ -43,8 +43,7 @@ const page: ApprovedPage = {
         paragraph("In an unsafe or uncertain moment, there may be little time to unlock a phone, explain where you are, and contact several people.") +
         paragraph("Setting up an alert path ahead of time gives you a prepared way to signal that you want support, without promising a specific outcome.", "gps-empathy") +
         paragraph("The MySentry Panic Alarm gives a person a direct way to signal for support. A user-activated alert may share permitted location, audio, video, and account context with trusted contacts and the professional monitoring workflow.") +
-        paragraph("In MySentry, a user-activated Panic Alarm may route permitted context to the professional monitoring workflow and up to 5 trusted contacts.") +
-        paragraph("Available controls, delivery, contact, escalation, and outcomes depend on device, permissions, app state, connectivity, region, service configuration, and third parties.", "gps-note"),
+        paragraph("In MySentry, a user-activated Panic Alarm may route permitted context to the professional monitoring workflow and up to 5 trusted contacts."),
       cta: true,
     },
     // The mandatory webinar Panic demo has not been recovered locally. Parent
@@ -76,7 +75,7 @@ const page: ApprovedPage = {
           },
         ]) +
         paragraph("You have 10 seconds to cancel an accidental in-app alarm.") +
-        paragraph("Other safety checks may have different timers. Alerts need supported devices, settings and a connection.", "gps-note"),
+        paragraph("Other safety checks may have different timers.", "gps-note"),
       cta: true,
     },
     {
@@ -90,7 +89,7 @@ const page: ApprovedPage = {
           "Configured contacts may receive the alert information allowed by your settings and connection.",
           "A monitoring agent may attempt contact through supported channels when that service is available for the configured workflow.",
         ]) +
-        paragraph("Call 911 or local emergency services directly whenever it is safe to do so. Response and arrival are not guaranteed.", "gps-note"),
+        paragraph("Call 911 or local emergency services directly whenever it is safe to do so.", "gps-note"),
       image: safetyCheck,
       imageAlt: "Existing MySentry Safety Check screen showing alert follow-up, not a Panic trigger or monitoring dashboard",
     },
@@ -103,11 +102,10 @@ const page: ApprovedPage = {
         paragraph("Location, audio, video, and contact context follows feature support and the permissions you enable.") +
         list([
           "A currently supported smartphone. Watch and voice controls require additional supported devices, software, and setup.",
-          "Notification, location, microphone, camera, background, and contact permissions depend on the controls and context you choose to enable.",
-          "Alert delivery and live context require an available supported network connection.",
+          "",
+          "",
         ]) +
         paragraph("MySentry is not for covert tracking or recording without appropriate knowledge or consent.", "gps-note") +
-        paragraph("MySentry does not guarantee alert delivery, monitoring contact, escalation, emergency-service response, or arrival. It is a supplemental tool, not a replacement for calling emergency services.", "gps-note") +
         '<p><a class="gps-link" href="/privacy">Read our privacy policy ↗</a></p>',
     },
     {
@@ -115,7 +113,6 @@ const page: ApprovedPage = {
       heading: "A prepared way to signal for support.",
       body:
         paragraph("The Panic Alarm is user-activated.") +
-        paragraph("Available phone, watch, and voice controls depend on the supported configuration.") +
         paragraph("Shared context follows feature support and the permissions you enable.") +
         list([
           "People who commute, exercise, travel, or work alone",
@@ -146,15 +143,15 @@ const page: ApprovedPage = {
         faqs([
           {
             question: "How do I activate the Panic Alarm?",
-            answer: "Available controls may include the MySentry app, a supported watch, or a configured voice command. Exact options depend on device, software, plan, settings, permissions, and region.",
+            answer: "Available controls may include the MySentry app, a supported watch, or a configured voice command.",
           },
           {
             question: "Starting a Panic Alarm yourself?",
-            answer: "You have 10 seconds to cancel an accidental in-app alarm. Other safety checks may have different timers. Alerts need supported devices, settings and a connection.",
+            answer: "You have 10 seconds to cancel an accidental in-app alarm. Other safety checks may have different timers.",
           },
           {
             question: "Does the Panic Alarm guarantee emergency dispatch?",
-            answer: "No. A monitoring agent may coordinate with trusted contacts or emergency services when appropriate, but contact, escalation, response, and arrival are not guaranteed.",
+            answer: "No. A monitoring agent may coordinate with trusted contacts or emergency services when appropriate.",
           },
           {
             question: "What information may be shared?",

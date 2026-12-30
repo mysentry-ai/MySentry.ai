@@ -15,7 +15,7 @@ export default function FamilyConnectivity() {
       steps={[
         { title: "Choose Trusted Contacts", description: "Invite up to 5 trusted contacts, confirm their information, and agree on each person's role in the alert plan." },
         { title: "Set Alert Permissions", description: "Choose which supported alerts and permitted context each contact may receive, so the plan matches the person's privacy preferences." },
-        { title: "Use the Configured Workflow", description: "When a supported alert begins, MySentry may notify contacts with the permitted context available at that time; delivery depends on the configured device, app, destination, and connection." },
+        { title: "Use the Configured Workflow", description: "When a supported alert begins, MySentry may notify contacts with the permitted context available at that time." },
       ]}
       primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
       secondaryCta={{ text: "Review Family Plans", href: "/pricing" }}
@@ -28,9 +28,9 @@ export default function FamilyConnectivity() {
       ]}
       afterAlert={[
         "Configured contacts may receive the alert type and available permitted context.",
-        "Location or status availability depends on device, settings, permissions, app state, and connectivity.",
+        "",
         "The configured alert workflow follows the user's settings and the applicable response process.",
-        "Delivery, response, escalation, and arrival are not guaranteed.",
+        "",
       ]}
       bestFor={["Families supporting an independent loved one", "Parents preparing an alert plan for a family member who meets the service requirements", "Couples or relatives who want consent-based safety coordination"]}
       notIdealFor={["Tracking someone without their knowledge or consent", "Continuous access to another person's private wellness data", "Fleet, workforce, or covert location tracking"]}
@@ -43,13 +43,13 @@ export default function FamilyConnectivity() {
         { question: "How many trusted contacts does MySentry support?", answer: "MySentry supports configuring up to 5 trusted contacts." },
         { question: "Do family members see my wellness data all the time?", answer: "No. MySentry does not describe continuous family access to private wellness data. Any sharing follows supported features, settings, permissions, and active workflows." },
         { question: "Does MySentry support secret tracking?", answer: "No. Family safety features should be used with the knowledge and consent of the people involved." },
-        { question: "What happens if an alert cannot be delivered?", answer: "Delivery depends on the supported device, app state, connection, destination, and third-party services. Use direct calls or local emergency services when needed." },
+        { question: "What happens if an alert cannot be delivered?", answer: "Use direct calls or local emergency services when needed." },
       ]}
       setupRequirements={{
         devices: "A currently supported smartphone and MySentry app for the account using the feature.",
-        permissions: "Notification, contact, location, and other context permissions depend on the alerts you choose to enable.",
-        connectivity: "Alert delivery and available context require a supported network connection.",
-        limitations: "MySentry is not a covert tracking service and cannot guarantee notification delivery, contact response, monitoring escalation, or emergency-service arrival.",
+        permissions: "",
+        connectivity: "",
+        limitations: "MySentry is not a covert tracking service.",
       }}
       proofBlocks={[
         { claim: "Up to 5 trusted contacts", detail: "A focused contact network may be prepared inside the app before an alert occurs." },

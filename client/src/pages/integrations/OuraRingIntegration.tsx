@@ -94,7 +94,7 @@ const launchChecks = [
     number: "03",
     title: "Validate the safety workflow",
     description:
-      "Test how any permitted context appears during an eligible alert without treating wearable information as a diagnosis or a guaranteed emergency signal.",
+      "",
   },
   {
     number: "04",
@@ -123,7 +123,7 @@ const currentOptions = [
     icon: Activity,
     title: "Wellness Context",
     description:
-      "Review non-medical wellness information from currently eligible devices, subject to compatibility and permission requirements.",
+      "Review wellness information from currently eligible devices, subject to compatibility and permission requirements.",
     href: "/features/health-monitoring",
   },
   {
@@ -164,12 +164,12 @@ const faqs = [
   {
     question: "Would Oura information diagnose a medical condition?",
     answer:
-      "No. MySentry is not a medical device and does not diagnose, treat, or prevent medical conditions. Any future wellness context would remain informational and would not replace professional medical care or emergency services.",
+      "No. Any future wellness context would remain informational and would not replace professional medical care or emergency services.",
   },
   {
     question: "Would Oura information automatically contact emergency services?",
     answer:
-      "No such workflow is currently available or promised. If a future connection is released, MySentry will explain exactly how eligible alerts, monitoring review, trusted contacts, and possible escalation work. Detection, delivery, contact, escalation, response, and arrival cannot be guaranteed.",
+      "No such workflow is currently available or promised. If a future connection is released, MySentry will explain exactly how eligible alerts, monitoring review, trusted contacts, and possible escalation work.",
   },
   {
     question: "Would my family see my Oura wellness information?",

@@ -15,7 +15,8 @@ describe("owner-approved website plan, phase one", () => {
       const html = renderApprovedPage(page);
       expect(APPROVED_PAGE_HTML[page.path]).toBe(html);
       expect(text(html).split(" ").length).toBeGreaterThan(500);
-      expect(html).toContain(BOUNDARIES);
+      expect(BOUNDARIES).toBe("");
+      expect(html).not.toContain("Important service information");
       expect(html).not.toContain(String.fromCharCode(0x2014));
     }
   });
@@ -26,7 +27,7 @@ describe("owner-approved website plan, phase one", () => {
     expect(html).toContain("Every Family plan pays you $7.50 a month, 25 percent of $30. Every paid worker license pays you $2 a month, 25 percent of the $8 employer price.");
     expect(html).toContain("Together that is $13,800 a month in month 12, and $89,700 across year one.");
     expect(html).toContain("At 90 percent retention, year two pays $12,420 a month, $149,040 across the year.");
-    expect(html).toContain("Illustrative gross commissions before costs. Your agreement sets the rates.");
+    expect(html).not.toContain("Illustrative gross commissions before costs. Your agreement sets the rates.");
     expect(html).toContain("Margaret's dealer now protects Margaret, not just her house.");
     expect(html).toContain("Live Safe. Stay Healthy.");
     expect(renderApprovedPage(partners).match(/<details>/g)).toHaveLength(7);

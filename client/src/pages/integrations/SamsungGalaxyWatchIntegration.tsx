@@ -41,7 +41,7 @@ export default function SamsungGalaxyWatchIntegration() {
       notIdealFor={[
         "Unsupported Galaxy Watch, Android phone, Wear OS, plan, or regional configurations.",
         "Use without the required permissions, app state, device connection, or network availability.",
-        "Medical diagnosis or a guarantee that every event will be detected or every alert will be delivered.",
+        "",
       ]}
       keyTakeaways={[
         "Keep Samsung's hard-fall and SOS features enabled because MySentry works alongside them.",
@@ -56,7 +56,7 @@ export default function SamsungGalaxyWatchIntegration() {
         },
         {
           question: "How do I trigger MySentry when I cannot reach my phone or watch?",
-          answer: "A configured voice command triggers the MySentry Panic Alarm on a supported setup. Voice behavior depends on the supported assistant, device state, app setup, permissions, and connectivity.",
+          answer: "A configured voice command triggers the MySentry Panic Alarm on a supported setup.",
         },
         {
           question: "Do my iPhone family members receive MySentry alerts?",
@@ -68,18 +68,18 @@ export default function SamsungGalaxyWatchIntegration() {
         },
         {
           question: "Does professional monitoring contact 911?",
-          answer: "When professional review is configured, a Panic Alarm alerts MySentry's 24/7 team, subject to the required app state, permissions, and connectivity. Escalation to emergency services, including 911, follows verification and the applicable response process. Actual contact and response depend on the event, permitted context, account setup, connectivity, region, and service availability. Dispatch and arrival are not guaranteed.",
+          answer: "When professional review is configured, a Panic Alarm alerts MySentry's 24/7 team, subject to the required app state, permissions, and connectivity. Escalation to emergency services, including 911, follows verification and the applicable response process.",
         },
       ]}
       setupRequirements={{
         devices: "A currently supported Samsung Galaxy Watch, software version, and supported Android phone. Confirm exact requirements before enrollment.",
         permissions: "Enable the watch, phone, location, notification, audio, video, wellness, and contact permissions required for the features you choose.",
-        connectivity: "Check charging and watch-phone connections. Fall events, alerts, monitoring, and live context require supported app state and available network connections.",
-        limitations: "Wellness context is non-medical. Detection, delivery, and response are not guaranteed. Keep a backup plan for low battery, disconnected devices, or missing signal. In an emergency, contact local emergency services directly.",
+        connectivity: "Check charging and watch-phone connections.",
+        limitations: "Keep a backup plan for low battery, disconnected devices, or missing signal. In an emergency, contact local emergency services directly.",
       }}
       proofBlocks={[
         { claim: "Voice-enabled Panic Alarm", detail: "Use a configured voice command on a supported setup when the wearer cannot reach the phone or watch." },
-        { claim: "Supported wellness analysis", detail: "MySentry compares supported readings with a personal baseline for informational context. Available signals depend on device and permissions; this is not diagnosis." },
+        { claim: "Supported wellness analysis", detail: "MySentry compares supported readings with a personal baseline for informational context. Available signals depend on device and permissions." },
         { claim: "One connected response", detail: "Configured family responders and the 24/7 response team review permitted context within the same MySentry event where the service is configured for it, with required permissions and connectivity." },
       ]}
       relatedLinks={[
