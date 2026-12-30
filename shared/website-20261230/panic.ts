@@ -31,7 +31,7 @@ const page: ApprovedPage = {
   heroImage: panicHome,
   heroAlt: "MySentry app home screen with the big red PANIC button",
   heroKind: "screen",
-  heroNote: escapeHtml("You have 10 seconds to cancel an accidental in-app alarm."),
+  heroNote: `${escapeHtml("You have 10 seconds to cancel an accidental in-app alarm.")}<br>24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.<br>${escapeHtml("A currently supported smartphone. Watch and voice controls require additional supported devices, software, and setup.")}`,
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: BOUNDARIES,
@@ -57,7 +57,7 @@ const page: ApprovedPage = {
         steps([
           {
             title: "Set Up Your Alert Path",
-            text: "Confirm the supported phone, watch, or voice control, plus the settings, permissions, region, and service details for your account.",
+            text: "Confirm the phone, watch, or voice control, plus the settings, permissions, region, and service details for your account.",
             image: panicHome,
             alt: "MySentry app home screen with the PANIC button; configure supported controls and permissions before use",
           },
@@ -82,7 +82,6 @@ const page: ApprovedPage = {
       id: "panic-after-alert",
       heading: "A person can review the details.",
       body:
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
         paragraph("A monitoring agent may review the available context, attempt contact, and coordinate with trusted contacts or emergency services when appropriate.") +
         list([
           "If you are safe, cancel or close the alert when the available controls let you do so.",
@@ -98,13 +97,8 @@ const page: ApprovedPage = {
       heading: "Choose what you enable before an alert.",
       tone: "soft",
       body:
-        paragraph("Depending on the supported workflow and your permissions, available alert type, location, audio, video, contact, or account context may be shared.") +
+        paragraph("Depending on the workflow and your permissions, available alert type, location, audio, video, contact, or account context may be shared.") +
         paragraph("Location, audio, video, and contact context follows feature support and the permissions you enable.") +
-        list([
-          "A currently supported smartphone. Watch and voice controls require additional supported devices, software, and setup.",
-          "",
-          "",
-        ]) +
         paragraph("MySentry is not for covert tracking or recording without appropriate knowledge or consent.", "gps-note") +
         '<p><a class="gps-link" href="/privacy">Read our privacy policy ↗</a></p>',
     },
@@ -119,18 +113,17 @@ const page: ApprovedPage = {
           "Families preparing a trusted contact workflow",
           "Users who want more than one supported way to start an alert",
         ]) +
-        paragraph("If it is safe to call 911 or local emergency services during an immediate emergency, do so. MySentry adds supported panic triggers, permitted context, configured contacts, and a professional monitoring workflow when that service is available.", "gps-note"),
+        paragraph("If it is safe to call 911 or local emergency services during an immediate emergency, do so. MySentry adds panic triggers, permitted context, configured contacts, and a professional monitoring workflow when that service is available.", "gps-note"),
       image: monitoringStation,
       imageAlt: "Existing illustrative professional monitoring agent at a monitoring station",
       cta: true,
     },
     {
       id: "panic-pricing",
-      eyebrow: "MONITORING INCLUDED IN ALL PAID PLANS",
       heading: "Start with your own safety plan.",
       tone: "soft",
       body:
-        monthlyPricingSummaryHtml() +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }) +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
         paragraph("Opening this page or tapping the link does not activate a trial.", "gps-note") +
         '<p><a class="gps-link" href="/pricing">Compare plan details ↗</a></p>',
@@ -164,7 +157,7 @@ const page: ApprovedPage = {
         ]) +
         '<p><a class="gps-link" href="/features/24-7-professional-monitoring">Professional Monitoring ↗</a> · <a class="gps-link" href="/features/emergency-contacts">Emergency Contacts ↗</a> · <a class="gps-link" href="/features/safety-check-in-app">Safety Checks ↗</a> · <a class="gps-link" href="/how-it-works">How MySentry Works ↗</a></p>' +
         `<h3>${escapeHtml("Set up your alert path before you need it.")}</h3>` +
-        paragraph("Set up the supported Panic Alarm controls and permissions you want to use before an unsafe moment.") +
+        paragraph("Set up the Panic Alarm controls and permissions you want to use before an unsafe moment.") +
         action(TRIAL_CTA),
     },
   ],

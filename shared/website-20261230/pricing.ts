@@ -73,11 +73,10 @@ function planCards(): string {
         <p class="gps-kicker">${escapeHtml(plan.description)}</p>
         <h3 id="${plan.id}-plan-title">${escapeHtml(plan.name)}</h3>
         <dl>
-          <dt>Monthly</dt>
-          <dd>Regular <del aria-label="Regular monthly price ${plan.monthlyRegular}">${plan.monthlyRegular}</del>. Sale <strong>${plan.monthlySale}</strong> / month</dd>
-          <dd>Monthly: 33% off until December 31</dd>
+          <dt>${escapeHtml(plan.name)}</dt>
+          <dd><strong>${plan.monthlySale}</strong>/month until December 31 (regular <del aria-label="Regular monthly price ${plan.monthlyRegular}">${plan.monthlyRegular}</del>).</dd>
           <dt>Yearly</dt>
-          <dd>Regular <del aria-label="Regular yearly price ${plan.annualRegular}">${plan.annualRegular}</del>. Sale <strong>${plan.annualSale}</strong> / year</dd>
+          <dd><strong>${plan.annualSale}</strong> (regular <del aria-label="Regular yearly price ${plan.annualRegular}">${plan.annualRegular}</del>).</dd>
           <dd>Discounted yearly price, billed annually.</dd>
         </dl>
         ${list(plan.included)}

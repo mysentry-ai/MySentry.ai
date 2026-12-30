@@ -47,7 +47,7 @@ const coreFeatures: FeatureDoor[] = [
     id: "critical-health",
     title: "Critical Health Readings & Alerts",
     problem: "Keep critical health readings in view.",
-    description: "MySentry learns your usual resting heart rate from a supported watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.",
+    description: "MySentry learns your usual resting heart rate from a watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.",
     href: "/features/health-monitoring",
     image: wellness,
     alt: "Existing MySentry wellness readings interface on a phone and compatible watch",
@@ -77,17 +77,17 @@ const coreFeatures: FeatureDoor[] = [
     id: "fall",
     title: "Fall Detection",
     problem: "What if you fall and can’t get up?",
-    description: "Supported devices may identify a fall-like event and begin a Safety Check.",
+    description: "Devices may identify a fall-like event and begin a Safety Check.",
     href: "/features/fall-detection-app",
     image: fallWatch,
     alt: "Existing MySentry smartwatch screen showing a Fall Detected notification",
-    note: "Apple Watch Series 7 or newer with watchOS 11 or later; Samsung Galaxy Watch 6 or newer.",
+    note: "",
   },
   {
     id: "crash",
     title: "Crash Detection",
     problem: "What if a crash leaves you unable to respond?",
-    description: "Supported phone or wearable signals may begin a crash-alert workflow.",
+    description: "Phone or wearable signals may begin a crash-alert workflow.",
     href: "/features/crash-detection",
     image: crashScreen,
     alt: "Existing MySentry app screens showing the Crash Detected safety check and permitted Live video alert context",
@@ -97,7 +97,7 @@ const coreFeatures: FeatureDoor[] = [
     id: "monitoring",
     title: "24/7 Professional Monitoring & Emergency Response",
     problem: "Who follows up after an alert?",
-    description: "A monitoring professional at Rapid Response Monitoring reviews supported details and helps coordinate emergency assistance when appropriate. Included in all paid plans.",
+    description: "A monitoring professional at Rapid Response Monitoring reviews details and helps coordinate emergency assistance when appropriate.",
     href: "/features/24-7-professional-monitoring",
     image: safetyCheck,
     alt: "Existing MySentry Safety Check screen illustrating alert follow-up, not a monitoring dashboard",
@@ -111,7 +111,7 @@ const supportingFeatures: FeatureDoor[] = [
     id: "alert-video-context",
     title: "Alert Video Context",
     problem: "Give the alert more context.",
-    description: "During a supported safety workflow, permitted live video may add visual context for review. It is not continuous monitoring.",
+    description: "During a safety workflow, permitted live video may add visual context for review. It is not continuous monitoring.",
     href: "/features/live-video-response",
     image: crashScreen,
     alt: "Existing MySentry phone alert screens showing Live video context during a supported alert",
@@ -160,11 +160,12 @@ const supportingFeatures: FeatureDoor[] = [
 
 const coreSections: PageSection[] = coreFeatures.map((feature, index) => ({
   id: feature.id,
-  eyebrow: `${String(index + 1).padStart(2, "0")} / 06 · ${index === 0 ? "YOUR PRIMARY ENTRY POINT" : "CORE FEATURES"}`,
+  eyebrow: `${String(index + 1).padStart(2, "0")} / 06`,
   heading: feature.title,
   body:
     `<h3>${escapeHtml(feature.problem)}</h3>` +
     paragraph(feature.description) +
+    (feature.id === "critical-health" ? `<p class="gps-kicker">Wellness Signals</p>` + paragraph("View available heart rate, HRV, blood oxygen and activity from compatible wearables.") : "") +
     (feature.note ? paragraph(feature.note, "gps-note") : "") +
     featureLink(feature.title, feature.href),
   image: feature.image,
@@ -173,18 +174,18 @@ const coreSections: PageSection[] = coreFeatures.map((feature, index) => ({
 }));
 
 const supportingCards = supportingFeatures.map((feature) =>
-  `<article id="${escapeHtml(feature.id)}">${feature.image ? `<figure><img src="${escapeHtml(feature.image)}" alt="${escapeHtml(feature.alt)}" loading="lazy" decoding="async"></figure>` : ""}<h3>${escapeHtml(feature.title)}</h3><h4>${escapeHtml(feature.problem)}</h4>${paragraph(feature.description)}${feature.note ? paragraph(feature.note, "gps-note") : ""}${featureLink(feature.title, feature.href)}</article>`
+  `<article id="${escapeHtml(feature.id)}">${feature.image ? `<figure><img src="${escapeHtml(feature.image)}" alt="${escapeHtml(feature.alt)}" loading="lazy" decoding="async"></figure>` : ""}<h3>${escapeHtml(feature.problem)}</h3><p class="gps-kicker">${escapeHtml(feature.title)}</p>${paragraph(feature.description)}${feature.note ? paragraph(feature.note, "gps-note") : ""}${featureLink(feature.title, feature.href)}</article>`
 ).join("");
 
 const page: ApprovedPage = {
   path: "/features",
   eyebrow: "EXPLORE THE SERVICE · CRITICAL HEALTH FIRST",
   headline: "Safety that fits your everyday.",
-  intro: "Whatever life brings, have a way to stay connected and reach help.",
+  intro: "What if you can't call for help? Whatever life brings, have a way to stay connected and reach help.",
   heroImage: wellness,
   heroAlt: "Existing MySentry wellness readings interface on a phone and compatible watch",
   heroKind: "screen",
-  heroNote: `<a class="gps-link" href="/features/health-monitoring">Start with Critical Health Readings &amp; Alerts ↗</a><br>Critical Health Readings &amp; Alerts is the primary entry point to MySentry.<br>7-day free trial. No credit card needed. Cancel anytime.`,
+  heroNote: `24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.<br>7-day free trial. No credit card needed. Cancel anytime.<br>Apple Watch Series 7 or newer with watchOS 11 or later; Samsung Galaxy Watch 6 or newer. Core phone-based safety features do not require a smartwatch. Some detection features require a compatible wearable.`,
   cta: TRIAL_CTA,
   boundaries: BOUNDARIES,
   pricing: true,
@@ -193,12 +194,7 @@ const page: ApprovedPage = {
       id: "features-story",
       heading: "What if you can't call for help?",
       body:
-        paragraph("Mom feels unwell, and she is home alone. Who knows when she needs support?") +
-        paragraph("You deserve to live independently, with a way to reach help when it matters.", "gps-empathy") +
-        paragraph("An alert matters. So does what follows. MySentry connects supported phone and watch alerts, your trusted people and professional monitoring in one safety plan.") +
-        paragraph("Start with Critical Health Readings & Alerts. Choose MySentry alerts, check-ins, wellness context, and family updates.") +
-        paragraph("When a supported alert starts, MySentry organizes the context you permit, trusted-contact notifications, and professional review in one workflow.") +
-        paragraph("Go about your life. Have a plan for help."),
+        paragraph("Mom feels unwell, and she is home alone. Who knows when she needs support? You deserve to live independently, with a way to reach help when it matters."),
       image: "/images/happy-senior-watch-800w.jpg",
       imageAlt: "Older adult checking a watch",
       cta: true,
@@ -220,7 +216,7 @@ const page: ApprovedPage = {
         steps([
           {
             title: "An alert starts a safety check.",
-            text: "Raise a Panic Alarm, or use supported-device detection. Follow the safety check on your device.",
+            text: "Raise a Panic Alarm, or use device detection. Follow the safety check on your device.",
             image: safetyCheck,
             alt: "Existing MySentry Safety Check screen illustrating alert follow-up",
           },
@@ -237,7 +233,6 @@ const page: ApprovedPage = {
             alt: "Illustrative professional monitoring agent at the existing monitoring station photo",
           },
         ]) +
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
         paragraph("Call 911 or local emergency services directly whenever it is safe and appropriate.", "gps-note"),
       cta: true,
     },
@@ -246,7 +241,7 @@ const page: ApprovedPage = {
       heading: "Choose a plan for your people.",
       // Reuse the current-price helper verbatim; omit only the unrelated separate Ring offer on this index.
       body:
-        monthlyPricingSummaryHtml().replace("<p>Ring $4.99/month per device is a separate Ring offer.</p>", "") +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }).replace("<p>Ring $4.99/month per device is a separate Ring offer.</p>", "") +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
         '<p><a class="gps-link" href="/pricing">Compare plan details ↗</a></p>',
       cta: true,
@@ -259,11 +254,11 @@ const page: ApprovedPage = {
         faqs([
           {
             question: "Do I need a smartwatch?",
-            answer: "No. Core phone-based safety features do not require a smartwatch. Some detection features require a compatible wearable.",
+            answer: "No.",
           },
           {
             question: "Who provides professional monitoring?",
-            answer: "24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.",
+            answer: "24/7 professional monitoring is provided by Rapid Response Monitoring.",
           },
           {
             question: "Is live video always on?",

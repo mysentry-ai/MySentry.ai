@@ -89,10 +89,8 @@ const page: ApprovedPage = {
     {
       id: "partner-money",
       heading: "The simple money picture.",
-      body: paragraph("Every Family plan pays you $7.50 a month, 25 percent of $30. Every paid worker license pays you $2 a month, 25 percent of the $8 employer price.")
-        + `<table class="gps-table"><thead><tr><th scope="col">${escapeHtml("Scenario")}</th></tr></thead><tbody>`
-        + moneyStatements.map(text => `<tr><td>${escapeHtml(text)}</td></tr>`).join("")
-        + `</tbody></table>`        + `<p class="gps-note">${escapeHtml("Commissions are paid monthly. Check how discounts, annual plans and cancellations, including refunds, affect the amount before you quote a margin.")}</p>`,
+      body: paragraph("Every Family plan pays you $7.50 a month.")
+        + paragraph("Together that is $13,800 a month in month 12, and $89,700 across year one."),
       tone: "soft",
     },
     {
@@ -155,6 +153,11 @@ const page: ApprovedPage = {
           answer: "No. Rapid Response reviews the available information on each alarm and can request local emergency help when appropriate. Dispatch and arrival times vary, and customers should call 911 directly when they can.",
         },
       ])
+        + paragraph("Every Family plan pays you $7.50 a month, 25 percent of $30. Every paid worker license pays you $2 a month, 25 percent of the $8 employer price.")
+        + `<table class="gps-table"><thead><tr><th scope="col">${escapeHtml("Scenario")}</th></tr></thead><tbody>`
+        + moneyStatements.map(text => `<tr><td>${escapeHtml(text)}</td></tr>`).join("")
+        + `</tbody></table>`
+        + `<p class="gps-note">${escapeHtml("Commissions are paid monthly. Check how discounts, annual plans and cancellations, including refunds, affect the amount before you quote a margin.")}</p>`
         + `<div id="partner-close">${heading("You protect the property. Why stop at the door?")}`
         + `<p>${escapeHtml("Become a MySentry partner. Email Lynn Sarni at ")}<a href="mailto:lynn.sarni@rrms.com">lynn.sarni@rrms.com</a>${escapeHtml(" with your company name and the customers you serve. Margaret's dealer now protects Margaret, not just her house.")}</p>`
         + action(emailAction)

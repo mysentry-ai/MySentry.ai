@@ -9,7 +9,7 @@ export default function SafetyCheckInApp() {
       label="Feature"
       h1="Plan a Check-In Before You Go"
       h1Sub="Set a time for MySentry to check in after a planned activity."
-      heroDescription="Prepare a MySentry check-in for a meeting, visit, shift, commute, or solo activity. If you do not confirm your status, the configured alert workflow may continue using permitted context when supported."
+      heroDescription="Prepare a MySentry check-in for a meeting, visit, shift, commute, or solo activity. If you do not confirm your status, the configured alert workflow may continue using permitted context."
       problem="When you enter an unfamiliar or isolated situation, someone may not know where you are or when to expect you back."
       empathy="A scheduled check-in gives you a clear plan without constant texting or continuous surveillance. It is a planning tool, not a promise that help is already on the way."
       steps={[
@@ -17,18 +17,18 @@ export default function SafetyCheckInApp() {
         { title: "Respond to the Check-In", description: "When prompted, confirm that you are safe or use the available alert option if you want support." },
         { title: "Continue the Configured Workflow", description: "If you do not respond, an available alert may continue according to your plan, settings, permissions, connectivity, and region." },
       ]}
-      primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
       secondaryCta={{ text: "Review the Panic Alarm", href: "/features/panic-button-app" }}
       directAnswer="A MySentry safety check-in is a scheduled prompt that asks whether you are safe after a planned activity. If you do not confirm your status, the configured alert workflow may continue with permitted context according to your settings and available connection."
       howItWorks={[
-        "Add a supported activity or meeting and expected time in MySentry.",
+        "Add an activity or meeting and expected time in MySentry.",
         "Review the contacts, permissions, and alert preferences for the check-in.",
         "Respond to the Safety Check Alert when it appears.",
         "If the check-in remains unresolved, the configured workflow may continue with available permitted context.",
       ]}
       afterAlert={[
         "A monitoring agent may review available context for a configured alert.",
-        "The agent may attempt contact through supported channels.",
+        "The agent may attempt contact.",
         "Configured trusted contacts or emergency services may be notified when appropriate.",
         "",
       ]}
@@ -53,7 +53,7 @@ export default function SafetyCheckInApp() {
       }}
       proofBlocks={[
         { claim: "Scheduled safety prompt", detail: "A user may prepare a check-in before a meeting or activity and respond when MySentry asks for status." },
-        { claim: "Configurable next steps", detail: "Any later alert follows the supported plan, contacts, settings, permissions, connection, and region." },
+        { claim: "Configurable next steps", detail: "Any later alert follows the plan, contacts, settings, permissions, connection, and region." },
       ]}
       relatedLinks={[
         { text: "Panic Alarm", href: "/features/panic-button-app" },

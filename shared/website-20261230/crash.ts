@@ -23,7 +23,7 @@ const list = (items: string[]): string =>
 
 // Use the current shared price strip without an unrelated Ring promotion.
 // The helper and every Individual/Family price remain unchanged.
-const pricingHtml = monthlyPricingSummaryHtml().replace(
+const pricingHtml = monthlyPricingSummaryHtml({ includeMonitoring: false }).replace(
   "<p>Ring $4.99/month per device is a separate Ring offer.</p>",
   "",
 );
@@ -32,11 +32,11 @@ const page: ApprovedPage = {
   path: "/features/crash-detection",
   eyebrow: "CRASH DETECTION",
   headline: "What if a crash leaves you unable to respond?",
-  intro: "A supported phone may identify a crash-like event and begin a safety check-in.",
+  intro: "A phone may identify a crash-like event and begin a safety check-in.",
   heroImage: "/images/challenge-senior-crash-800w.jpg",
   heroAlt: "Older adult driving, illustrating travel-safety planning",
   heroKind: "photo",
-  heroNote: "7-day free trial. No credit card needed. Cancel anytime.",
+  heroNote: `7-day free trial. No credit card needed. Cancel anytime.<br>24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.<br>${escapeHtml("A currently supported smartphone and software version. Confirm eligibility before relying on crash detection. No watch is needed to start using phone safety tools. Apple Watch Series 7 or newer, with watchOS 11 or later. Samsung Galaxy Watch 6 or newer, with a compatible Android phone.")}`,
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: BOUNDARIES,
@@ -47,7 +47,7 @@ const page: ApprovedPage = {
       body:
         paragraph("After a serious vehicle incident, you may be unable to unlock a phone, explain where you are, or contact a trusted person.") +
         paragraph("Preparing an alert workflow before a drive may reduce uncertainty, but no app identifies or resolves every crash.", "gps-empathy") +
-        paragraph("MySentry crash detection is a supported-device safety feature. A compatible phone may identify crash-like motion and begin a safety check. If the alert continues, permitted location or other available context may be shared with trusted contacts and a qualifying monitoring workflow."),
+        paragraph("MySentry crash detection is a device safety feature. A compatible phone may identify crash-like motion and begin a safety check. If the alert continues, permitted location or other available context may be shared with trusted contacts and a qualifying monitoring workflow."),
       image: crashCheck,
       imageAlt: "Existing MySentry crash-detected safety check screen with I Need Help and I Am Safe options",
       cta: true,
@@ -61,7 +61,7 @@ const page: ApprovedPage = {
         steps([
           {
             title: "An alert starts a safety check.",
-            text: "A supported phone evaluates available motion data while the required app state and permissions are active. A possible crash may begin a Safety Check Alert for you to confirm your status.",
+            text: "A phone evaluates available motion data while the required app state and permissions are active. A possible crash may begin a Safety Check Alert for you to confirm your status.",
             image: crashCheck,
             alt: "Existing MySentry crash-detected screen asking whether you are safe or need help",
           },
@@ -78,8 +78,7 @@ const page: ApprovedPage = {
             alt: "Illustrative professional monitoring agent at a monitoring station",
           },
         ]) +
-        paragraph("If the alert continues, permitted context may be routed according to your plan, settings, connectivity, and region.") +
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans."),
+        paragraph("If the alert continues, permitted context may be routed according to your plan, settings, connectivity, and region."),
       cta: true,
     },
     {
@@ -136,7 +135,7 @@ const page: ApprovedPage = {
           },
           {
             title: "Keep the Required Settings Active",
-            text: "Carry the supported phone and maintain the app state, motion permissions, notifications, and connectivity required for the feature.",
+            text: "Carry the phone and maintain the app state, motion permissions, notifications, and connectivity required for the feature.",
             image: contactAlert,
             alt: "Existing MySentry contact alert screen illustrating the notification workflow",
           },
@@ -146,13 +145,6 @@ const page: ApprovedPage = {
             image: crashCheck,
             alt: "Existing MySentry crash safety check response screen",
           },
-        ]) +
-        paragraph("A currently supported smartphone and software version. Confirm eligibility before relying on crash detection.") +
-        `<h3>${escapeHtml("Optional watches for supported wearable features")}</h3>` +
-        paragraph("No watch is needed to start using phone safety tools.") +
-        list([
-          "Apple Watch Series 7 or newer, with watchOS 11 or later.",
-          "Samsung Galaxy Watch 6 or newer, with a compatible Android phone.",
         ]) +
         `<h3>${escapeHtml("Who this is for")}</h3>` +
         list([
@@ -170,7 +162,6 @@ const page: ApprovedPage = {
     },
     {
       id: "crash-pricing",
-      eyebrow: "MONITORING INCLUDED IN ALL PAID PLANS",
       heading: "Choose a plan for your people.",
       tone: "soft",
       body:
@@ -203,7 +194,7 @@ const page: ApprovedPage = {
           },
           {
             question: "What if my family misses the alert?",
-            answer: "24/7 professional monitoring is included in all paid plans. A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
+            answer: "A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
           },
         ]) +
         '<p><a class="gps-link" href="/features/panic-button-app">Panic Alarm ↗</a> · <a class="gps-link" href="/features/24-7-professional-monitoring">Professional Monitoring ↗</a> · <a class="gps-link" href="/use-cases/teen-driver-safety">Teen Driver Safety ↗</a> · <a class="gps-link" href="/how-it-works">How MySentry Works ↗</a></p>' +

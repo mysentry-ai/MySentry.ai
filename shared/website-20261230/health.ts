@@ -26,11 +26,11 @@ const page: ApprovedPage = {
   path: "/features/health-monitoring",
   eyebrow: "CRITICAL HEALTH - START HERE",
   headline: "A critical reading should not wait for a phone call.",
-  intro: "MySentry learns your usual resting heart rate from a supported watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.",
+  intro: "MySentry learns your usual resting heart rate from a watch. When a reading stays critical and you do not respond to the check, MySentry alerts your trusted contacts and 24/7 professional monitoring.",
   heroImage: wellnessScreen,
   heroAlt: "MySentry wellness monitoring interface showing supported readings on a phone and compatible watch",
   heroKind: "screen",
-  heroNote: "Critical health monitoring is the primary entry point to MySentry. 7-day free trial. No credit card needed. Cancel anytime.",
+  heroNote: `24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans. 7-day free trial. No credit card needed. Cancel anytime.<br>${escapeHtml("A currently supported wearable, phone, and software configuration. Confirm exact eligibility before enrollment.")}`,
   cta: TRIAL_CTA,
   pricing: true,
   boundaries: `${BOUNDARIES}`,
@@ -41,9 +41,9 @@ const page: ApprovedPage = {
       body:
         paragraph("When wellness data sits across devices and apps, it is harder to know what context is available while you review a safety concern.") +
         paragraph("You need to know which signals are available, which permissions share them, and where the information stops.", "gps-empathy") +
-        paragraph("MySentry adds supported critical health-reading alerts and wellness awareness, with trusted contacts and professional monitoring after an alert.") +
-        paragraph("Supported changes may start a safety check.") +
-        paragraph("Your supported readings and configured alerts are part of one personal safety plan. Review what is available, choose your permissions and know the next step if an alert moves forward."),
+        paragraph("MySentry adds critical health-reading alerts and wellness awareness, with trusted contacts and professional monitoring after an alert.") +
+        paragraph("Changes may start a safety check.") +
+        paragraph("Your readings and configured alerts are part of one personal safety plan. Review what is available, choose your permissions and know the next step if an alert moves forward."),
       image: olderAdultWatch,
       imageAlt: "Older man checking his watch outdoors, reused from the seniors health-awareness section",
       cta: true,
@@ -53,9 +53,9 @@ const page: ApprovedPage = {
       heading: "Start with your usual readings.",
       tone: "soft",
       body:
-        paragraph("MySentry brings supported signals from compatible devices, including heart rate, HRV, blood oxygen, and activity, into one personal safety workflow.") +
+        paragraph("MySentry brings signals from compatible devices, including heart rate, HRV, blood oxygen, and activity, into one personal safety workflow.") +
         paragraph("Private wellness data is not continuously exposed to family members.") +
-        paragraph("During a supported safety alert, permitted context may be available to the monitoring workflow when supported."),
+        paragraph("During a safety alert, permitted context may be available to the monitoring workflow."),
       // The exact dealer-webinar health demo has not been recovered locally.
       // Keep the approved existing interface; never invent a demo or reference a missing src.
       image: wellnessScreen,
@@ -69,59 +69,24 @@ const page: ApprovedPage = {
         steps([
           {
             title: "Start with your usual readings.",
-            text: "A supported watch helps MySentry establish your usual resting heart-rate pattern.",
+            text: "A watch helps MySentry establish your usual resting heart-rate pattern.",
             image: olderAdultWatch,
             alt: "Older man checking his watch outdoors",
           },
           {
             title: "Check unusual changes.",
-            text: "MySentry checks again when supported readings move far from your usual pattern.",
+            text: "MySentry checks again when readings move far from your usual pattern.",
             image: wellnessScreen,
             alt: "MySentry wellness interface showing supported readings on a phone and watch",
           },
           {
             title: "Critical readings can start an alert.",
-            text: "If supported readings remain critical, an alert can start a safety check, notify trusted contacts and reach professional monitoring.",
+            text: "If readings remain critical, an alert can start a safety check, notify trusted contacts and reach professional monitoring.",
             image: safetyCheck,
             alt: "Existing MySentry Safety Check screen showing an alert-follow-up request to reply or call",
           },
         ]),
       cta: true,
-    },
-    {
-      id: "health-after-alert",
-      heading: "What happens after a critical alert?",
-      tone: "soft",
-      body:
-        paragraph("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans.") +
-        steps([
-          {
-            title: "An alert starts a safety check.",
-            text: "A supported critical health reading, Panic Alarm or detected incident can start the alert process. Respond to the safety check if you can.",
-            image: safetyCheck,
-            alt: "MySentry Safety Check alert-follow-up screen, not a Panic trigger",
-          },
-          {
-            title: "Your trusted contacts are notified.",
-            text: "If the alert proceeds, the people you chose are notified. Keep their contact details current.",
-            image: contactAlert,
-            alt: "MySentry emergency contact alert screen with Respond and Not now options",
-          },
-          {
-            title: "A professional can help coordinate assistance.",
-            text: "A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
-            image: monitoringStation,
-            alt: "Illustrative professional monitoring agent at a monitoring station",
-          },
-        ]) +
-        list([
-          "A supported notification may prompt the user to review an available wellness signal.",
-          "Private wellness data is not continuously exposed to family members.",
-          "During a supported safety alert, permitted context may be available to the monitoring workflow when supported.",
-          "Seek professional medical care for symptoms or health concerns and call emergency services for urgent medical needs.",
-        ]) +
-        paragraph("Keep devices charged and connected, with required permissions enabled. Call 911 or your local emergency number directly if you can.", "gps-note") +
-        '<p><a class="gps-link" href="/features/24-7-professional-monitoring">Explore professional monitoring ↗</a></p>',
     },
     {
       id: "health-faq",
@@ -149,7 +114,7 @@ const page: ApprovedPage = {
         },
         {
           question: "What if my family misses the alert?",
-          answer: "24/7 professional monitoring is included in all paid plans. A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
+          answer: "A monitoring professional can review available alert details and help coordinate emergency assistance when appropriate.",
         },
         {
           question: "Does MySentry replace 911?",
@@ -159,11 +124,10 @@ const page: ApprovedPage = {
     },
     {
       id: "health-pricing",
-      eyebrow: "MONITORING INCLUDED IN ALL PAID PLANS",
       heading: "Choose the plan that fits your life.",
       tone: "soft",
       body:
-        monthlyPricingSummaryHtml() +
+        monthlyPricingSummaryHtml({ includeMonitoring: false }) +
         paragraph("Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.") +
         paragraph("Watch hardware is sold separately.", "gps-note") +
         '<p><a class="gps-link" href="/pricing">Compare Plans ↗</a></p>',
@@ -173,7 +137,6 @@ const page: ApprovedPage = {
       id: "health-close",
       heading: "Know the next step before you need it.",
       body:
-        paragraph("A currently supported wearable, phone, and software configuration. Confirm exact eligibility before enrollment.") +
         paragraph("Enable only the wellness, notification, background, and safety permissions required for the features you choose.") +
         '<p><a class="gps-link" href="/integrations/apple-watch">Apple Watch Integration ↗</a> · <a class="gps-link" href="/integrations/samsung-galaxy-watch">Samsung Galaxy Watch Integration ↗</a></p>' +
         paragraph("Sharing follows user permissions and active safety workflows.", "gps-note") +

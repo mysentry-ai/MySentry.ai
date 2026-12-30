@@ -36,7 +36,7 @@ describe("owner-approved website plan, phase one", () => {
   });
   it("preserves Rapid Response attribution and the exact three-step alert flow", () => {
     expect(monitoring.headline).toBe("An alert is only the beginning. A person reviews it.");
-    expect(monitoring.intro).toBe("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans. When a supported alert is not answered, a monitoring professional can review the details, try to reach you and help coordinate emergency assistance when appropriate.");
+    expect(monitoring.intro).toBe("24/7 professional monitoring is provided by Rapid Response Monitoring and included in all paid plans. When an alert is not answered, a monitoring professional can review the details, try to reach you and help coordinate emergency assistance when appropriate.");
     const html = text(renderApprovedPage(monitoring));
     for (const line of ["An alert starts a safety check.", "Your trusted people are notified.", "A person can review the details.", "What the monitoring professional can see", "Live audio and video only when enabled and permitted."]) expect(html).toContain(line);
   });

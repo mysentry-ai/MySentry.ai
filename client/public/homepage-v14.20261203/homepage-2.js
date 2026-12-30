@@ -1,7 +1,7 @@
 const track=document.querySelector('.aud-track'),cards=[...track.children],dots=[...document.querySelectorAll('[data-aud]')],reduce=matchMedia('(prefers-reduced-motion: reduce)');
 let ai=0,autoAud=null,manualPause=false,visible=false,hovered=false,focused=false,touchX=null,touchY=null;
 const pauseButton=document.querySelector('#audpause');
-function audUI(){cards.forEach((card,i)=>{let d=(i-ai+cards.length)%cards.length;if(d>2)d-=cards.length;card.dataset.position=d;card.setAttribute('aria-hidden',d===0?'false':'true');card.querySelector('a').tabIndex=d===0?0:-1;});dots.forEach((d,i)=>{d.classList.toggle('active',i===ai);d.setAttribute('aria-pressed',String(i===ai));});document.querySelector('#audcount').textContent=String(ai+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');}
+function audUI(){cards.forEach((card,i)=>{let d=(i-ai+cards.length)%cards.length;if(d>Math.floor(cards.length/2))d-=cards.length;card.dataset.position=d;card.setAttribute('aria-hidden',d===0?'false':'true');card.querySelector('a').tabIndex=d===0?0:-1;});dots.forEach((d,i)=>{d.classList.toggle('active',i===ai);d.setAttribute('aria-pressed',String(i===ai));});document.querySelector('#audcount').textContent=String(ai+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');}
 function aud(i){ai=(i+cards.length)%cards.length;audUI();}
 function stopAudAuto(){clearInterval(autoAud);autoAud=null;}
 function startAudAuto(){stopAudAuto();if(reduce.matches||manualPause||!visible||hovered||focused||document.hidden)return;autoAud=setInterval(()=>aud(ai+1),3000);}

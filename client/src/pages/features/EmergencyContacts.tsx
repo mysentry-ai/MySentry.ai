@@ -9,7 +9,7 @@ export default function EmergencyContacts() {
       label="Feature"
       h1="Keep Trusted Contacts Informed During an Alert"
       h1Sub="Prepare up to 5 people before you need to reach them."
-      heroDescription="MySentry lets you configure up to 5 trusted contacts for supported safety alerts."
+      heroDescription="MySentry lets you configure up to 5 trusted contacts for safety alerts."
       problem="In a stressful moment, contacting several people and explaining your location or status may be difficult."
       empathy="A prepared contact list may make communication simpler without giving anyone continuous access to your private information."
       steps={[
@@ -17,17 +17,17 @@ export default function EmergencyContacts() {
         { title: "Choose Permissions", description: "Enable only the contact, notification, and context-sharing options you want to use." },
         { title: "Start a Supported Alert", description: "A user-activated or supported-device alert may notify configured contacts with the context available for that workflow." },
       ]}
-      primaryCta={{ text: "Review Plans and Eligibility", href: "/pricing" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
       secondaryCta={{ text: "Review How MySentry Works", href: "/how-it-works" }}
-      directAnswer="MySentry supports up to 5 trusted contacts for supported safety alerts. Contacts may receive available alert type, location, or status context when the feature, plan, permissions, app state, and connection support it. They do not receive continuous access to private wellness data."
+      directAnswer="MySentry supports up to 5 trusted contacts for safety alerts. Contacts may receive available alert type, location, or status context when the feature, plan, permissions, app state, and connection support it. They do not receive continuous access to private wellness data."
       howItWorks={[
         "Invite the people you trust and confirm their contact details.",
-        "Choose which supported alerts and context each person may receive.",
-        "When a supported alert begins, MySentry attempts to deliver the configured notification and permitted context.",
+        "Choose which alerts and context each person may receive.",
+        "When an alert begins, MySentry attempts to deliver the configured notification and permitted context.",
         "Contacts may use that information to call you, check on you, or coordinate next steps.",
       ]}
       afterAlert={[
-        "Configured contacts may receive an alert through supported channels.",
+        "Configured contacts may receive an alert.",
         "Available location or status context may be included according to your permissions.",
         "An applicable professional monitoring workflow may run separately from contact notifications.",
         "",
