@@ -92,6 +92,6 @@ describe("current public pricing and route governance", () => {
     expect(html.match(/data-approved-capture="footer"/g)).toHaveLength(1);
     expect(html).not.toContain("Email sending is not active.");
     expect(html).toContain("Safety tips for the people you love.");
-    expect(html.match(/src="\/approved-capture\.20261230-signup\.js"/g)).toHaveLength(1);
+    expect(html.match(/src="\/approved-capture\.20261230-list\.js"/g)).toHaveLength(1);
   });
 });

@@ -218,7 +218,7 @@ export const appRouter = router({
           mode: "save-only" as const,
           emailSent: false,
           deliveryActive: false,
-          message: "Thanks for signing up.",
+          message: "Thanks! You're on the list.",
           id: result.id,
           alreadySubscribed: result.alreadySubscribed || false,
           reactivated: result.reactivated || false,
