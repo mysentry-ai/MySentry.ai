@@ -46,8 +46,11 @@ describe("Supplied Family V4 staging integration", () => {
     for (const token of ['Example Family GPS alert','Personal baseline','meet-stage meet-b','meet-stage meet-c','required phone notification settings','does not confirm attendance or school pickup','It is not a medical diagnosis','does not automatically dispatch help']) expect(FAMILY_V4_HTML).toContain(token);
     for (const token of ['<video','<iframe','AirTag','AggregateRating','testimonial']) expect(FAMILY_V4_HTML).not.toContain(token);
   });
-  it("preserves supplied promotions while keeping Ring billing and offer separate", () => {
-    for (const token of ['$30/mo','$20','$15/mo','$10','33% OFF','Up to 6 people','up to five family members','No automatic charge on the direct trial.','Ring billing is separate.']) expect(FAMILY_V4_HTML).toContain(token);
+  it("shows current public prices while keeping Ring billing and offer separate", () => {
+    for (const token of ['$30', '$15', '$144', '$288', 'Up to 6 people','up to five family members','No automatic charge on the direct trial.','Ring billing is separate.']) expect(FAMILY_V4_HTML).toContain(token);
+    expect(FAMILY_V4_HTML).toMatch(/save 20% with annual billing/i);
+    expect(FAMILY_V4_HTML).not.toMatch(/33%|until December 31|\$(?:10|20|120|240)\b/);
+    expect(FAMILY_V4_HTML).not.toMatch(/<del\b[^>]*>\$(?:15|30)<\/del>/);
     const ring=FAMILY_V4_HTML.split('id="ring"')[1].split('</section>')[0];
     expect(ring).not.toMatch(/\$\d|\d+%|works with Ring/i);
     expect(ring).toContain('Only Amazon Ring subscribers can share compatible Ring camera footage during a Panic Alarm.');

@@ -58,12 +58,12 @@ describe("December 30 authorized cognitive-load release", () => {
     expect(gps).not.toContain("mysentry-pricing-offer");
     expect(count(home, 'data-family-gps="home"')).toBe(1);
   });
-  it("formats both plan prices exactly without changing any monthly or annual figure", () => {
-    expect(text(currentPlanPriceHtml("family"))).toBe("Family $20/month until December 31 (regular $30). Yearly $240 (regular $288).");
-    expect(text(currentPlanPriceHtml("individual"))).toBe("Individual $10/month until December 31 (regular $15). Yearly $120 (regular $144).");
+  it("formats the authorized monthly prices and 20% annual savings exactly", () => {
+    expect(text(currentPlanPriceHtml("family"))).toBe("Family $30/month. Yearly $288, save 20% with annual billing.");
+    expect(text(currentPlanPriceHtml("individual"))).toBe("Individual $15/month. Yearly $144, save 20% with annual billing.");
     expect(monthlyPricingSummaryHtml({ includeMonitoring: false })).not.toContain("included in all paid plans");
     expect(monthlyPricingSummaryHtml()).toContain("Ring $4.99/month per device is a separate Ring offer.");
-    expect(text(yearEndOfferHtml())).toBe("Year-end offer until December 31. Monthly plans 33% off: Family $20/mo, Individual $10/mo. Yearly plans: Family $240/yr, Individual $120/yr.");
+    expect(text(yearEndOfferHtml())).toBe("Start the new year with a safety plan for your people. Keep your family connected with health awareness, safety alerts and a plan for help.");
   });
   it("keeps one health story and one private-wellness sentence", () => {
     const html = renderApprovedPage(health);

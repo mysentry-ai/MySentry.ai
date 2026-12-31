@@ -53,7 +53,10 @@ describe("approved guide schema preservation with the real Helmet provider", () 
 describe("current public pricing and route governance", () => {
   it("renders verified price figures before hydration and keeps trial and Ring billing destinations separate", async () => {
     const html = renderSeoHtml(template, await resolveMeta("/pricing", "https://mysentry.ai"));
-    for (const amount of [15, 10, 30, 20, 144, 120, 288, 240]) expect(html).toContain(`$${amount}`);
+    for (const amount of [15, 30, 144, 288]) expect(html).toContain(`$${amount}`);
+    expect(plain(html)).toMatch(/save 20% (?:with annual billing|compared with monthly billing)/i);
+    expect(html).not.toMatch(/33%|until December 31|\$(?:10|20|120|240)\b/);
+    expect(html).not.toMatch(/<del\b[^>]*>\$(?:15|30)<\/del>/);
     expect(html).toContain('id="pricing-plans"');
     expect(html).toContain(`href="${trialSignupUrl}">Start Your 7-Day Free Trial`);
     expect(html).toContain("$4.99/month per device");

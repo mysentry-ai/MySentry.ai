@@ -1,5 +1,5 @@
-import { CurrentPlanPrice, OfferLabel } from "@/components/MonthlyPrice";
-import { ANNUAL_PRICES, PROMOTIONAL_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
+import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
+import { ANNUAL_PRICES, REGULAR_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { Check, X, Shield, Zap, Users, Building2, Heart, AlertTriangle, Lock } from "lucide-react";
 import HeroSection from "@/components/HeroSection";
@@ -19,13 +19,13 @@ export default function Pricing() {
   const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const [selectedEmployerPlan, setSelectedEmployerPlan] = useState("");
 
-  // Consumer display prices and savings against regular annual pricing.
+  // Consumer display prices and annual savings compared with monthly billing.
   
-  const individualMonthly = PROMOTIONAL_MONTHLY.individual;
+  const individualMonthly = REGULAR_MONTHLY.individual;
   const individualYearlyTotal = ANNUAL_PRICES.individual;
   const individualYearlySavings = REGULAR_ANNUAL.individual - individualYearlyTotal;
 
-  const familyMonthly = PROMOTIONAL_MONTHLY.family;
+  const familyMonthly = REGULAR_MONTHLY.family;
   const familyYearlyTotal = ANNUAL_PRICES.family;
   const familyYearlySavings = REGULAR_ANNUAL.family - familyYearlyTotal;
 
@@ -186,10 +186,10 @@ export default function Pricing() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "What's included in any introductory offer displayed during enrollment?",
+              "name": "What should I review before subscribing?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Review the current plan, supported features, monitoring eligibility, billing terms, and any introductory offer displayed during enrollment before subscribing."
+                "text": "Review the current plan, supported features, monitoring eligibility, and billing terms before subscribing."
               }
             },
             {
@@ -329,19 +329,19 @@ export default function Pricing() {
                     {!plan.comingSoon ? (
                       <>
                         <span className={plan.id === "complete" ? "text-base font-bold text-[#1a1a1a]" : "text-5xl font-bold text-[#1a1a1a]"}>
-                          {plan.id === "complete" ? <CurrentPlanPrice plan={isFamily ? "family" : "individual"} /> : `$${isAnnual ? plan.annualPrice : plan.price}`}
+                          {plan.id === "complete" ? (isAnnual ? <AnnualPrice plan={isFamily ? "family" : "individual"} /> : <MonthlyPrice plan={isFamily ? "family" : "individual"} />) : `$${isAnnual ? plan.annualPrice : plan.price}`}
                         </span>
-                        {plan.id !== "complete" && <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/mo'}</span>}
+                        <span className="text-gray-500 font-medium">{isAnnual ? '/year' : '/month'}</span>
                       </>
                     ) : (
                       <span className="text-4xl font-bold text-[#1a1a1a]">Coming Soon</span>
                     )}
                   </div>
                   
-                  {!plan.comingSoon && !isAnnual && <p className="text-[#004F7B]"><OfferLabel /></p>}
+                  {!plan.comingSoon && isAnnual && <p className="text-[#004F7B]"><OfferLabel /></p>}
                   {!plan.comingSoon && isAnnual && plan.yearlySavings && (
                     <p className="text-sm text-green-600 font-medium">
-                      Save ${plan.yearlySavings.toFixed(0)}/year compared with regular annual pricing
+                      Save ${plan.yearlySavings.toFixed(0)}/year compared with monthly billing
                     </p>
                   )}
                   
@@ -535,7 +535,7 @@ export default function Pricing() {
           <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {[
               { step: "1", title: "Choose Your Plan", description: "Select Individual or Family, and pick Monthly or Yearly billing. Click 'Review Plans and Eligibility' to begin.", icon: "💳", link: getSignupUrl('individual', 'monthly') },
-              { step: "2", title: "Create Your Account Online", description: "You will be taken to the MySentry enrollment portal to review the current plan, billing terms, eligibility, and any introductory offer before subscribing.", icon: "🖥️", link: getSignupUrl('individual', 'monthly') },
+              { step: "2", title: "Create Your Account Online", description: "You will be taken to the MySentry enrollment portal to review the current plan, billing terms, and eligibility before subscribing.", icon: "🖥️", link: getSignupUrl('individual', 'monthly') },
               { step: "3", title: "Download the App & Log In", description: "Once your account is active, download the MySentry app from the App Store or Google Play. Log in with your credentials and you are protected.", icon: "📱", link: undefined }
             ].map((item, i) => (
               item.link ? (
@@ -568,8 +568,8 @@ export default function Pricing() {
           <div className="max-w-3xl mx-auto space-y-6">
             {[
               {
-                q: "What's included in any introductory offer displayed during enrollment?",
-                a: "Review the current plan, supported features, monitoring eligibility, billing terms, and any introductory offer displayed during enrollment before subscribing."
+                q: "What should I review before subscribing?",
+                a: "Review the current plan, supported features, monitoring eligibility, and billing terms before subscribing."
               },
               {
                 q: "Can I switch between Individual and Family plans?",
@@ -593,7 +593,7 @@ export default function Pricing() {
               },
               {
                 q: "Can I purchase MySentry through the App Store or Google Play?",
-                a: "No. All MySentry subscriptions are purchased directly through our website at mysentry.ai. After creating your account online, you simply download the free MySentry app and log in with your credentials. This allows us to offer you any introductory offer displayed during enrollment and flexible plan management."
+                a: "No. All MySentry subscriptions are purchased directly through our website at mysentry.ai. After creating your account online, you simply download the free MySentry app and log in with your credentials. You manage your plan through the website."
               }
             ].map((faq, i) => (
               <div key={i} className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">

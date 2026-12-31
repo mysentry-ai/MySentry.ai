@@ -33,7 +33,11 @@ describe("owner-approved website plan, phase one", () => {
     expect(html).toContain("Live Safe. Stay Healthy.");
     expect(renderApprovedPage(partners).match(/<details>/g)).toHaveLength(7);
     expect(renderApprovedPage(partners)).toContain('id="partner-close"');
-    expect(renderApprovedPage(partners)).toContain('href="mailto:lynn.sarni@rrms.com"');
+    expect(renderApprovedPage(partners)).toContain('href="/contact"');
+    expect(renderApprovedPage(partners)).not.toMatch(/lynn|sarni|mailto:lynn\.sarni@rrms\.com/i);
+    expect(renderApprovedPage(partners)).toContain('href="#partner-close"');
+    expect(html).toContain("Current public plans");
+    expect(html).not.toMatch(/current public sale|33%|December 31/i);
   });
   it("preserves Rapid Response attribution and the exact three-step alert flow", () => {
     expect(monitoring.headline).toBe("An alert is only the beginning. A person reviews it.");
@@ -48,8 +52,8 @@ describe("owner-approved website plan, phase one", () => {
       const actions = [...html.matchAll(/<a class="gps-button" href="([^"]+)">([^<]+)/g)];
       expect(actions.length).toBeGreaterThanOrEqual(4);
       for (const [, href, label] of actions) {
-        expect(label.trim()).toBe(page.path === "/partners" ? "Become a partner" : "Start Your 7-Day Free Trial");
-        expect(page.path === "/partners" ? ["#partner-close", "mailto:lynn.sarni@rrms.com"] : [trialSignupUrl]).toContain(href);
+        expect(label.trim()).toBe(page.path === "/partners" ? (href === "/contact" ? "Contact MySentry" : "Become a partner") : "Start Your 7-Day Free Trial");
+        expect(page.path === "/partners" ? ["#partner-close", "/contact"] : [trialSignupUrl]).toContain(href);
       }
     }
   });

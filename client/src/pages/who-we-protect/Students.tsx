@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "How much does MySentry cost for a student?",
-    a: "Review the current Individual plan, annual billing terms, supported-device requirements, and any introductory offer displayed during enrollment before subscribing.",
+    a: "The Individual plan is $15/month or $144/year. Save 20% with annual billing. Review the plan, billing terms, and supported-device requirements during enrollment before subscribing.",
   },
   {
     q: "Can a student add their parents as emergency contacts?",
@@ -76,7 +76,7 @@ const comparisonRows = [
   { feature: "Health monitoring (HRV, SpO2)", mysentry: true, findMy: false, lifeAlert: false },
   { feature: "Works on existing iPhone/Android", mysentry: true, findMy: true, lifeAlert: false },
   { feature: "No extra hardware required", mysentry: true, findMy: true, lifeAlert: false },
-  { feature: "Plans from $10/month (regular $15/month; 33% off until December 31)", mysentry: true, findMy: "Free", lifeAlert: false },
+  { feature: "Plans from $15/month", mysentry: true, findMy: "Free", lifeAlert: false },
 ];
 
 export default function Students() {
@@ -146,7 +146,7 @@ export default function Students() {
           </p>
           <div className="bg-[#f0f9f4] border-l-4 border-primary rounded-xl p-5 shadow-sm">
             <p className="text-sm font-bold text-primary uppercase tracking-wider mb-1">Quick Answer</p>
-            <p className="text-gray-700 leading-relaxed"><OfferText text={"MySentry is a safety and health monitoring service for students, connecting supported health readings, Panic Alarms, supported fall and crash alerts, shared location and trusted contacts. The phone app is one part of the service, alongside supported smartwatches and 24/7 professional monitoring included in all paid plans. Device support, setup, permissions and connectivity apply. Family is $20/month (regular $30/month; 33% off until December 31) or $240/year (regular $288/year) for you plus up to 5 loved ones, 6 people total."} /></p>
+            <p className="text-gray-700 leading-relaxed"><OfferText text={"MySentry is a safety and health monitoring service for students, connecting supported health readings, Panic Alarms, supported fall and crash alerts, shared location and trusted contacts. The phone app is one part of the service, alongside supported smartwatches and 24/7 professional monitoring included in all paid plans. Device support, setup, permissions and connectivity apply. Family is $30/month or $288/year for you plus up to 5 loved ones, 6 people total. Save 20% with annual billing."} /></p>
           </div>
         </div>
       </section>
@@ -235,7 +235,7 @@ export default function Students() {
             {[
               { step: "1", title: "Download the app", desc: "Available on iOS and Android. Pairs with Apple Watch (Series 7+) and Samsung Galaxy Watch (Watch 4+) for wrist-based alerts." },
               { step: "2", title: "Add emergency contacts", desc: "Add up to 3 contacts: parents, siblings, a roommate, or a trusted friend. They receive SMS, push notification, and email alerts with live GPS location." },
-              { step: "3", title: "Choose a plan", desc: "Individual plan from $10/month (regular $15/month; 33% off until December 31). Current offer terms and eligibility are shown during enrollment. No hardware to buy, no contract to sign." },
+              { step: "3", title: "Choose a plan", desc: "The Individual plan is $15/month or $144/year. Save 20% with annual billing. Plan terms and eligibility are shown during enrollment. No hardware to buy, no contract to sign." },
               { step: "4", title: "Go anywhere with confidence", desc: "Fall detection and health monitoring run in the background. Panic button is one tap away. MeetSafe timers keep contacts informed on late-night outings." },
             ].map((s, i) => (
               <div key={i} className="flex gap-6 items-start">
@@ -320,7 +320,7 @@ export default function Students() {
               { title: "Crash Detection", href: "/features/crash-detection", desc: "Automatic vehicle crash alerts" },
               { title: "Safety Service for Women", href: "/females", desc: "Personal safety for women on the go" },
               { title: "Personal Safety Service", href: "/personal-safety-app", desc: "The complete safety service overview" },
-              { title: "Pricing", href: "/pricing", desc: "Plans from $10/month (regular $15/month; 33% off until December 31)" },
+              { title: "Pricing", href: "/pricing", desc: "Individual plan at $15/month or $144/year. Save 20% with annual billing." },
             ].map((link, i) => (
               <Link key={i} href={link.href}>
                 <div className="bg-white rounded-xl p-4 border border-gray-100 hover:shadow-md transition-all cursor-pointer">

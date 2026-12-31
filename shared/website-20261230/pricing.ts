@@ -7,6 +7,7 @@ import {
   type ApprovedPage,
 } from "./template";
 import { getPlanSignupUrl, type SignupPlanType } from "../plan-signup";
+import { REGULAR_MONTHLY, ANNUAL_PRICES } from "../monthly-pricing";
 
 const TRIAL_TERMS =
   "Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.";
@@ -18,10 +19,8 @@ const plans = [
     id: "individual" as const,
     name: "Individual",
     description: "For you",
-    monthlyRegular: "$15",
-    monthlySale: "$10",
-    annualRegular: "$144",
-    annualSale: "$120",
+    monthly: `$${REGULAR_MONTHLY.individual}`,
+    annual: `$${ANNUAL_PRICES.individual}`,
     included: [
       "Critical health readings on supported devices",
       "Up to 5 trusted contacts",
@@ -33,10 +32,8 @@ const plans = [
     id: "family" as const,
     name: "Family",
     description: "For the whole family",
-    monthlyRegular: "$30",
-    monthlySale: "$20",
-    annualRegular: "$288",
-    annualSale: "$240",
+    monthly: `$${REGULAR_MONTHLY.family}`,
+    annual: `$${ANNUAL_PRICES.family}`,
     included: [
       "You plus up to 5 loved ones, 6 people total",
       "Personal safety features for the family",
@@ -80,10 +77,10 @@ function planCards(): string {
         <h3 id="${plan.id}-plan-title">${escapeHtml(plan.name)}</h3>
         <dl>
           <dt>${escapeHtml(plan.name)}</dt>
-          <dd><strong>${plan.monthlySale}</strong>/month until December 31 (regular <del aria-label="Regular monthly price ${plan.monthlyRegular}">${plan.monthlyRegular}</del>).</dd>
+          <dd><strong>${plan.monthly}</strong>/month.</dd>
           <dt>Yearly</dt>
-          <dd><strong>${plan.annualSale}</strong> (regular <del aria-label="Regular yearly price ${plan.annualRegular}">${plan.annualRegular}</del>).</dd>
-          <dd>Discounted yearly price, billed annually.</dd>
+          <dd><strong>${plan.annual}</strong>/year.</dd>
+          <dd>Save 20% compared with monthly billing, billed annually.</dd>
         </dl>
         ${list(plan.included)}
         ${planSignupActions(plan.id, plan.name)}

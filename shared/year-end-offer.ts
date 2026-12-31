@@ -1,4 +1,8 @@
-/** Display only. Checkout and plan pricing remain in their existing modules. */
+/** Public display copy only. Existing signup URLs and checkout remain unchanged. */
+export const NEW_YEAR_HEADLINE = "Start the new year with a safety plan for your people.";
+export const NEW_YEAR_MESSAGE = "Keep your family connected with health awareness, safety alerts and a plan for help.";
+
+/** Retain the existing template API and styling hook without an expired offer. */
 export function yearEndOfferHtml(): string {
-  return `<div class="year-end-offer" role="note" aria-label="Year-end monthly and yearly plan offer" style="white-space:normal">Year-end offer until December 31. Monthly plans 33% off: Family $20/mo, Individual $10/mo. Yearly plans: Family $240/yr, Individual $120/yr.</div>`;
+  return `<div class="year-end-offer new-year-banner" role="note" aria-label="New Year safety planning" style="white-space:normal"><span class="ye-heading">${NEW_YEAR_HEADLINE}</span> <span class="ye-message">${NEW_YEAR_MESSAGE}</span></div>`;
 }

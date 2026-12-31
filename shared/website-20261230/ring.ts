@@ -144,7 +144,7 @@ const page: ApprovedPage = {
           },
           {
             question: "How much are the MySentry service plans?",
-            answer: "Individual $10/month until December 31 (regular $15). Yearly $120 (regular $144). Family $20/month until December 31 (regular $30). Yearly $240 (regular $288). You plus up to 5 loved ones, 6 people total. A 7-day free trial is available. Cancel anytime.",
+            answer: "Individual $15/month or $144/year. Family $30/month or $288/year. Both yearly plans save 20% compared with monthly billing. You plus up to 5 loved ones, 6 people total. A 7-day free trial is available. Cancel anytime.",
           },
           {
             question: "Is the Ring offer the same as a MySentry service plan?",

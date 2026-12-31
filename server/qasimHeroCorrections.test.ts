@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { yearEndOfferHtml } from "../shared/year-end-offer";
+import { yearEndOfferHtml, NEW_YEAR_HEADLINE, NEW_YEAR_MESSAGE } from "../shared/year-end-offer";
 import { FAMILY_GPS_FEATURE_HTML, FAMILY_GPS_FAQS } from "../shared/family-gps";
 import { FAMILY_V4_HTML } from "../shared/family-v4";
 import { SENIORS_V6_HTML } from "../shared/seniors-v6";
@@ -10,19 +10,19 @@ import { HOW_IT_WORKS_V14_HTML } from "../shared/how-it-works-v14";
 const read = (p: string) => readFileSync(p, "utf8");
 const home = read("client/public/mysentry-homepage-v14.html");
 describe("Qasim December 22 hero corrections", () => {
-  it("shares all exact crossed-out monthly and annual values with a monthly-only discount label", () => {
+  it("replaces the expired hero sale with the exact new-year safety-planning note", () => {
     const bar = yearEndOfferHtml();
-    for (const p of [15,10,30,20,144,120,288,240]) expect(bar).toContain(`$${p}`);
-    expect(bar).toContain("Monthly 33% off until December 31");
-    expect(bar.match(/class="ye-deadline">([^<]+)/)?.[1]).toBe(" · Monthly 33% off until December 31");
-    expect(bar).not.toMatch(/\$(96|192)\b/);
-    expect((bar.match(/<del /g)||[]).length).toBe(4);
+    expect(bar).toContain('class="year-end-offer new-year-banner"');
+    expect(bar).toContain('role="note" aria-label="New Year safety planning"');
+    expect(bar).toContain(`<span class="ye-heading">${NEW_YEAR_HEADLINE}</span>`);
+    expect(bar).toContain(`<span class="ye-message">${NEW_YEAR_MESSAGE}</span>`);
+    expect(bar).not.toMatch(/33%|December|\$\d|<del\b|ye-deadline/);
   });
   for (const [name, html] of [["home",home],["Family GPS",FAMILY_GPS_FEATURE_HTML],["Families",FAMILY_V4_HTML],["Seniors",SENIORS_V6_HTML],["Nurses",NURSES_V15_HTML],["How",HOW_IT_WORKS_V14_HTML]]) {
-    it(`${name} has the single offer first in its hero and no GPS disclaimer`, () => {
+    it(`${name} has the single new-year note first in its hero and no GPS disclaimer`, () => {
       const hero=html.match(/<section class="(?:hero|gps-hero|service-hero)"[^>]*>([\s\S]*?)<\/section>/)![1];
       expect(hero.startsWith(yearEndOfferHtml())).toBe(true);
-      expect((hero.match(/class="year-end-offer"/g)||[]).length).toBe(1);
+      expect((hero.match(/class="year-end-offer new-year-banner"/g)||[]).length).toBe(1);
       expect(hero).not.toContain('class="mysentry-pricing-offer');
       expect(html).not.toMatch(/Supplied MySentry app mockup|Layout may vary|Example details; addresses redacted/);
     });

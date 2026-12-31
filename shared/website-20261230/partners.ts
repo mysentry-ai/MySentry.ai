@@ -3,7 +3,7 @@ import { action, escapeHtml, faqs, steps } from "./template";
 import { monthlyPricingSummaryHtml } from "../monthly-pricing-html";
 
 const partnerAction = { text: "Become a partner", href: "#partner-close" };
-const emailAction = { text: "Become a partner", href: "mailto:lynn.sarni@rrms.com" };
+const contactAction = { text: "Contact MySentry", href: "/contact" };
 const paragraph = (text: string) => `<p>${escapeHtml(text)}</p>`;
 const heading = (text: string) => `<h3>${escapeHtml(text)}</h3>`;
 
@@ -13,7 +13,7 @@ const assets = {
   portal: "/how-it-works-v14.20261204/partner-portal-v8.webp",
 };
 
-// Keep the current shared sale figures, without promoting the unrelated Ring offer.
+// Keep standard shared prices, without promoting the unrelated Ring offer.
 const currentPlanOffers = monthlyPricingSummaryHtml().replace(
   "<p>Ring $4.99/month per device is a separate Ring offer.</p>",
   "",
@@ -37,7 +37,7 @@ const page: ApprovedPage = {
   heroImage: assets.monitoring,
   heroAlt: "Illustrative professional monitoring agent at a monitoring station",
   heroKind: "photo",
-  heroNote: `Questions first? Email Lynn Sarni at <a href="mailto:lynn.sarni@rrms.com">lynn.sarni@rrms.com</a>`,
+  heroNote: `Questions about becoming a partner? <a href="/contact">Contact MySentry</a>.`,
   cta: partnerAction,
   sections: [
     {
@@ -52,12 +52,12 @@ const page: ApprovedPage = {
       id: "partner-service",
       heading: "One service. Hardware your customers already own.",
       body: paragraph("MySentry is personal safety, health monitoring and Family GPS on a phone and smartwatch: critical health readings and alerts first, a panic alarm by voice, watch tap or phone, supported fall and crash detection, and 24/7 professional monitoring provided by Rapid Response Monitoring. No new panel to install. No truck roll for the core service.")
-        + `<p class="gps-note">${escapeHtml("the $15 Individual plan, $30 Family plan and $8 employer price below are the example's regular-price basis, not the current public sale offers.")}</p>`
+        + `<p class="gps-note">${escapeHtml("The $15 Individual plan and $30 Family plan are current subscription prices. The $8 employer price below is the example's basis.")}</p>`
         + `<div class="gps-setup">`
         + `<article>${heading("For households")}${paragraph("A Family plan covers up to six people. An Individual plan, $15 a month, fits customers who live alone, like Margaret.")}</article>`
         + `<article>${heading("For employers")}${paragraph("A license for each participating worker. Employers pay per worker per month, $8 in the example below. Lone workers get MeetSafe check-ins and a panic alarm that reaches the monitoring team.")}</article>`
         + `</div>`
-        + heading("Current public plan offers")
+        + heading("Current public plans")
         + currentPlanOffers,
       image: assets.wellness,
       imageAlt: "MySentry wellness readings on a phone and compatible watch",
@@ -159,8 +159,8 @@ const page: ApprovedPage = {
         + `</tbody></table>`
         + `<p class="gps-note">${escapeHtml("Commissions are paid monthly. Check how discounts, annual plans and cancellations, including refunds, affect the amount before you quote a margin.")}</p>`
         + `<div id="partner-close">${heading("You protect the property. Why stop at the door?")}`
-        + `<p>${escapeHtml("Become a MySentry partner. Email Lynn Sarni at ")}<a href="mailto:lynn.sarni@rrms.com">lynn.sarni@rrms.com</a>${escapeHtml(" with your company name and the customers you serve. Margaret's dealer now protects Margaret, not just her house.")}</p>`
-        + action(emailAction)
+        + paragraph("Become a MySentry partner. Share your company name and the customers you serve through our contact page. Margaret's dealer now protects Margaret, not just her house.")
+        + action(contactAction)
         + paragraph("Live Safe. Stay Healthy.")
         + `<p class="gps-note">${escapeHtml("Partnerships are subject to approval and agreed commercial terms. Use the approved agreement and current support documentation to describe the service.")}</p>`
         + `</div>`,

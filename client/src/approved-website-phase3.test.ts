@@ -26,7 +26,7 @@ const home = read("client/public/mysentry-homepage-v14.html");
 const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const trial = "Start Your 7-Day Free Trial";
 const trialTerms = "Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.";
-const exactBanner = "Year-end offer until December 31. Monthly plans 33% off: Family $20/mo, Individual $10/mo. Yearly plans: Family $240/yr, Individual $120/yr.";
+const exactBanner = "Start the new year with a safety plan for your people. Keep your family connected with health awareness, safety alerts and a plan for help.";
 const monitoringCopy = "A monitoring professional at Rapid Response Monitoring reviews details and helps coordinate emergency assistance when appropriate.";
 const wellnessScreen = "/nurses-v15.20261207/mysentry-wellness-monitoring-interface-0f562b90.webp";
 
@@ -178,22 +178,26 @@ describe("approved website plan, phase three", () => {
     expect((text(html).match(/24\/7 professional monitoring included in all paid plans\./g) ?? [])).toHaveLength(1);
   });
 
-  it("preserves every Individual and Family regular/sale figure, description and included list", () => {
+  it("shows full monthly prices and correct annual comparisons, preserving descriptions and included lists", () => {
     const plans = section(renderApprovedPage(pricing), "pricing-plans");
     const cards = [...plans.matchAll(/<article class="approved-pricing-card"[\s\S]*?<\/article>/g)].map((match) => match[0]);
     expect(cards).toHaveLength(2);
     const expectations = [
-      { id: "individual", description: "For you", prices: ["$10", "$15", "$120", "$144"], included: ["Critical health readings on supported devices", "Up to 5 trusted contacts", "Supported safety and wellness features", "24/7 professional monitoring"] },
-      { id: "family", description: "For the whole family", prices: ["$20", "$30", "$240", "$288"], included: ["You plus up to 5 loved ones, 6 people total", "Personal safety features for the family", "Family GPS and shared zones", "Arrival and departure alerts", "Family admin and parental controls", "24/7 professional monitoring included"] },
+      { id: "individual", description: "For you", monthly: "$15", annual: "$144", basis: "$180", included: ["Critical health readings on supported devices", "Up to 5 trusted contacts", "Supported safety and wellness features", "24/7 professional monitoring"] },
+      { id: "family", description: "For the whole family", monthly: "$30", annual: "$288", basis: "$360", included: ["You plus up to 5 loved ones, 6 people total", "Personal safety features for the family", "Family GPS and shared zones", "Arrival and departure alerts", "Family admin and parental controls", "24/7 professional monitoring included"] },
     ];
     expectations.forEach((expected, i) => {
       const card = cards[i];
       expect(card).toContain(`id="${expected.id}-plan-title"`);
       expect(text(card)).toContain(expected.description);
-      expect([...card.matchAll(/<(?:del|strong)\b[^>]*>(\$[\d.]+)<\/(?:del|strong)>/g)].map((match) => match[1])).toEqual(expected.prices);
+      expect([...card.matchAll(/<strong\b[^>]*>(\$[\d.]+)<\/strong>/g)].map((match) => match[1])).toEqual([expected.monthly, expected.annual]);
+      expect(card).not.toMatch(/<del\b[^>]*>\$(?:15|30)<\/del>/);
+      expect(Number(expected.annual.slice(1)) * 100).toBe(Number(expected.basis.slice(1)) * 80);
       expect([...card.matchAll(/<li>([^<]+)<\/li>/g)].map((match) => text(match[1]))).toEqual(expected.included);
-      expect(text(card)).toContain("/month until December 31 (regular");
-      expect(text(card)).toContain("Discounted yearly price, billed annually.");
+      expect(card.replace(/<[^>]+>/g, "")).toContain(`${expected.monthly}/month`);
+      expect(text(card)).toMatch(/save 20% compared with monthly billing/i);
+      expect(text(card)).toMatch(/billed annually/i);
+      expect(card).not.toMatch(/33%|December 31|\$(?:10|20|120|240)\b/);
       expect(trialActions(card)).toEqual([]);
       const suffixes = expected.id === "individual" ? ["001", "002"] : ["003", "004"];
       for (const [index, cycle] of (["monthly", "yearly"] as const).entries()) {
@@ -217,18 +221,20 @@ describe("approved website plan, phase three", () => {
       expect(source).not.toMatch(/id="free(?:-plan)?"|\$0(?:[\s<]|\/)|Free plan includes/i);
     }
     const homePrices = section(home, "pricing");
-    for (const figure of ["$15", "$10", "$144", "$120", "$30", "$20", "$288", "$240", "$4.99"]) expect(homePrices).toContain(figure);
+    for (const figure of ["$15", "$180", "$144", "$30", "$360", "$288", "$4.99"]) expect(homePrices).toContain(figure);
+    expect(homePrices).not.toMatch(/33%|December 31|\$(?:10|20|120|240)\b/);
     expect(text(homePrices)).toContain("You plus up to 5 loved ones, 6 people total");
     expect(text(homePrices)).toContain("Ring offer billed separately.");
   });
 
-  it("uses the exact monthly/yearly banner sentence on all phase-three campaign pages", () => {
+  it("uses the exact new-year safety-planning banner on all phase-three campaign pages", () => {
     expect(text(yearEndOfferHtml())).toBe(exactBanner);
     for (const html of [SENIORS_V6_HTML, FAMILY_V4_HTML, HOW_IT_WORKS_V14_HTML, NURSES_V15_HTML, FAMILY_GPS_FEATURE_HTML, renderApprovedPage(pricing)]) expect(html).toContain(yearEndOfferHtml());
-    const banner = section(home, "hero").match(/<div\b[^>]*class="year-end-offer"[^>]*>[\s\S]*?<\/div>/)![0];
-    const visible = banner.replace(/<del\b[^>]*\bhidden=""[^>]*>[\s\S]*?<\/del>/g, "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+    const banner = section(home, "hero").match(/<div\b[^>]*class="year-end-offer new-year-banner"[^>]*>[\s\S]*?<\/div>/)![0];
+    const visible = text(banner);
     expect(visible).toBe(exactBanner);
-    expect(visible).not.toContain("Yearly plans 33% off");
+    expect(banner).toContain('role="note" aria-label="New Year safety planning"');
+    expect(banner).not.toMatch(/<del\b|33%|December|\$\d/);
   });
 
   it("numbers the families sections consecutively without skipping 05", () => {
