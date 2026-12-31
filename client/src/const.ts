@@ -1,3 +1,5 @@
+import { PLAN_SIGNUP_UUIDS } from "@shared/plan-signup";
+
 export { COOKIE_NAME, ONE_YEAR_MS } from "@shared/const";
 
 // Generate login URL at runtime so redirect URI reflects the current origin.
@@ -44,16 +46,7 @@ export type BillingCycle = 'monthly' | 'yearly';
 export type EnterpriseCoverage = 'employees_only' | 'employees_families';
 
 // UUID mapping for each plan type and billing cycle
-const PLAN_UUIDS: Record<PlanType, Record<BillingCycle, string>> = {
-  individual: {
-    monthly: '550e8400-e29b-41d4-a716-446655440001',
-    yearly: '550e8400-e29b-41d4-a716-446655440002',
-  },
-  family: {
-    monthly: '550e8400-e29b-41d4-a716-446655440003',
-    yearly: '550e8400-e29b-41d4-a716-446655440004',
-  },
-};
+const PLAN_UUIDS = PLAN_SIGNUP_UUIDS;
 
 // UUID mapping for Enterprise plans (coverage × billing)
 const ENTERPRISE_PLAN_UUIDS: Record<EnterpriseCoverage, Record<BillingCycle, string>> = {

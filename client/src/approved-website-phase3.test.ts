@@ -188,7 +188,11 @@ describe("approved website plan, phase three", () => {
       expect([...card.matchAll(/<li>([^<]+)<\/li>/g)].map((match) => text(match[1]))).toEqual(expected.included);
       expect(text(card)).toContain("/month until December 31 (regular");
       expect(text(card)).toContain("Discounted yearly price, billed annually.");
-      expect(trialActions(card)).toEqual([{ href: "/get", label: trial }]);
+      expect(trialActions(card)).toEqual([]);
+      const suffixes = expected.id === "individual" ? ["001", "002"] : ["003", "004"];
+      for (const [index, cycle] of (["monthly", "yearly"] as const).entries()) {
+        expect(card).toContain(`data-plan-signup="${expected.id}" data-billing-cycle="${cycle}" href="https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440${suffixes[index]}"`);
+      }
     });
     expect(text(plans)).toContain(trialTerms);
     expect(plans).not.toContain("$4.99");
@@ -201,7 +205,7 @@ describe("approved website plan, phase three", () => {
     expect(text(ring)).toContain("Ring and MySentry subscriptions have separate billing and terms.");
     expect(ring).toContain('href="https://ring.com/appstore/mysentry?q=mysen"');
     expect(trialActions(ring)).toHaveLength(0);
-    assertTrialActions(html, 5);
+    assertTrialActions(html, 4);
     for (const source of [html, section(home, "pricing")]) {
       expect(source).not.toMatch(/<h[1-6][^>]*>\s*Free(?: plan)?\s*<\//i);
       expect(source).not.toMatch(/id="free(?:-plan)?"|\$0(?:[\s<]|\/)|Free plan includes/i);

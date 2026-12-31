@@ -6,6 +6,7 @@ import {
   TRIAL_CTA,
   type ApprovedPage,
 } from "./template";
+import { getPlanSignupUrl, type SignupPlanType } from "../plan-signup";
 
 const TRIAL_TERMS =
   "Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.";
@@ -14,7 +15,7 @@ const TRIAL_TERMS =
 // The once-at-top all-paid-plans statement does not replace either included list.
 const plans = [
   {
-    id: "individual",
+    id: "individual" as const,
     name: "Individual",
     description: "For you",
     monthlyRegular: "$15",
@@ -29,7 +30,7 @@ const plans = [
     ],
   },
   {
-    id: "family",
+    id: "family" as const,
     name: "Family",
     description: "For the whole family",
     monthlyRegular: "$30",
@@ -53,6 +54,10 @@ const paragraph = (text: string, className?: string): string =>
 const list = (items: string[]): string =>
   `<ul>${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
 
+function planSignupActions(plan: SignupPlanType, name: string): string {
+  return `<div class="approved-pricing-actions" aria-label="${escapeHtml(name)} signup options">${(["monthly", "yearly"] as const).map(billing => `<a class="gps-button" data-plan-signup="${plan}" data-billing-cycle="${billing}" href="${getPlanSignupUrl(plan, billing)}" target="_blank" rel="noopener noreferrer" aria-label="Choose ${escapeHtml(name)} ${billing} plan">Choose ${billing} <span aria-hidden="true">↗</span></a>`).join("")}</div>`;
+}
+
 function planCards(): string {
   return `<style>
   .approved-website-page[data-approved-page="/pricing"] .approved-pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:28px 0}
@@ -65,7 +70,8 @@ function planCards(): string {
   .approved-website-page[data-approved-page="/pricing"] .approved-pricing-card del{color:#526474}
   .approved-website-page[data-approved-page="/pricing"] .approved-pricing-card ul{padding-left:22px;margin:0 0 24px}
   .approved-website-page[data-approved-page="/pricing"] .approved-pricing-card li{margin:10px 0}
-  .approved-website-page[data-approved-page="/pricing"] .approved-pricing-card .gps-button{align-self:flex-start;margin-top:auto}
+  .approved-website-page[data-approved-page="/pricing"] .approved-pricing-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+  .approved-website-page[data-approved-page="/pricing"] .approved-pricing-card .gps-button{align-self:flex-start;margin-top:0;white-space:nowrap}
   @media(max-width:680px){.approved-website-page[data-approved-page="/pricing"] .approved-pricing-grid{grid-template-columns:1fr}.approved-website-page[data-approved-page="/pricing"] .approved-pricing-card{padding:22px}}
   </style><div class="approved-pricing-grid" aria-label="Individual and Family plans">${plans
     .map(
@@ -80,7 +86,7 @@ function planCards(): string {
           <dd>Discounted yearly price, billed annually.</dd>
         </dl>
         ${list(plan.included)}
-        ${action(TRIAL_CTA)}
+        ${planSignupActions(plan.id, plan.name)}
       </article>`,
     )
     .join("")}</div>`;
