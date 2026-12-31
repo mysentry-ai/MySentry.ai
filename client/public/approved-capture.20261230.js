@@ -2,9 +2,9 @@
   "use strict";
   if (window.MySentryApprovedCapture20261230) return;
   var copy = {
-    success: "Your email address has been saved. No email has been sent.",
-    saveError: "We could not save your email address. Please try again later. No email has been sent.",
-    unconfirmedError: "We could not confirm that your email address was saved. Please try again. No email has been sent."
+    success: "Thanks for signing up.",
+    saveError: "We could not complete your signup. Please try again later.",
+    unconfirmedError: "We could not confirm your signup. Please try again."
   };
   var pendingForms = new WeakSet();
   function enableForms(root) {
@@ -28,7 +28,7 @@
     var timeout = setTimeout(function () { controller.abort(); }, 20000);
     pendingForms.add(form);
     button.disabled = true;
-    button.textContent = "Saving...";
+    button.textContent = "Signing up...";
     form.setAttribute("aria-busy", "true");
     status.textContent = "";
     status.removeAttribute("data-capture-result");

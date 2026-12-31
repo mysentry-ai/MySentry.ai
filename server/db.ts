@@ -1,4 +1,4 @@
-import { eq, desc } from "drizzle-orm";
+import { eq, desc, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
 import { 
   InsertUser, 
@@ -212,6 +212,25 @@ export async function getNewsletterSubscriptions(limit = 100) {
   }
   
   return db.select().from(newsletterSubscriptions).orderBy(desc(newsletterSubscriptions.subscribedAt)).limit(limit);
+}
+
+export async function getNewsletterSubscriberPage(page = 1, search = "") {
+  const db = await getDb();
+  if (!db) throw new Error("Subscriber list is unavailable");
+  const pageSize = 50;
+  const filter = search ? sql`${newsletterSubscriptions.email} LIKE ${`%${search.replace(/[\\%_]/g, "\\$&")}%`}` : undefined;
+  const [count] = await db.select({ total: sql<number>`count(*)` }).from(newsletterSubscriptions).where(filter);
+  const rows = await db.select().from(newsletterSubscriptions).where(filter)
+    .orderBy(desc(newsletterSubscriptions.subscribedAt), desc(newsletterSubscriptions.id))
+    .limit(pageSize).offset((page - 1) * pageSize);
+  return { rows, total: Number(count.total), page, pageSize };
+}
+
+export async function deleteNewsletterSubscription(id: number) {
+  const db = await getDb();
+  if (!db) throw new Error("Subscriber storage is unavailable");
+  const result = await db.delete(newsletterSubscriptions).where(eq(newsletterSubscriptions.id, id));
+  return { success: result[0].affectedRows === 1 };
 }
 
 // ==================== Trial Signups ====================

@@ -208,7 +208,7 @@ export const appRouter = router({
         } catch {
           throw new TRPCError({
             code: "SERVICE_UNAVAILABLE",
-            message: "We could not save your email address. Please try again later. No email has been sent.",
+            message: "We could not complete your signup. Please try again later.",
           });
         }
 
@@ -218,7 +218,7 @@ export const appRouter = router({
           mode: "save-only" as const,
           emailSent: false,
           deliveryActive: false,
-          message: "Your email address has been saved. No email has been sent.",
+          message: "Thanks for signing up.",
           id: result.id,
           alreadySubscribed: result.alreadySubscribed || false,
           reactivated: result.reactivated || false,
