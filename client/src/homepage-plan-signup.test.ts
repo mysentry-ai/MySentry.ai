@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
 import { describe, expect, it } from "vitest";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const html = readFileSync(
   new URL("../public/mysentry-homepage-v14.html", import.meta.url),
   "utf8",
@@ -88,9 +89,10 @@ function fixture(options: {
   const monthly = new ElementStub({ "aria-pressed": options.initialCycle === "yearly" ? "false" : "true" });
   const yearly = new ElementStub({ "aria-pressed": options.initialCycle === "yearly" ? "true" : "false" });
   const links = paidAnchors.map((anchor) => new ElementStub({ ...anchor.attrs }));
-  const trials = anchors(html).filter((anchor) => anchor.attrs.href === "/get")
+  const trials = anchors(html).filter((anchor) => anchor.label.trim() === "Start Your 7-Day Free Trial")
     .map((anchor) => new ElementStub({ ...anchor.attrs }));
   const ring = new ElementStub({ ...pricingAnchors.find((anchor) => anchor.attrs.href?.startsWith("https://ring.com/"))?.attrs });
+  const smartInstall = new ElementStub({ href: "/get" });
   // Even a marked anchor outside #pricing must not be modified.
   const outside = new ElementStub({
     "data-plan-signup": "individual",
@@ -133,7 +135,7 @@ function fixture(options: {
     scrollY: 0,
   };
   return {
-    monthly, yearly, links, trials, ring, outside, nodes,
+    monthly, yearly, links, trials, ring, smartInstall, outside, nodes,
     run() { runInNewContext(script, context); },
     runLegacy() { runInNewContext(legacyScript, context); },
   };
@@ -176,12 +178,12 @@ describe("homepage paid plan signup HTML", () => {
     expect(attributes(tags[0][1]).type).toBeUndefined();
   });
 
-  it("keeps the hidden billing controls, global trial/get links and separate Ring offer", () => {
+  it("keeps the hidden billing controls, direct global trial links and separate Ring offer", () => {
     expect(pricingHtml).toContain('class="switch" hidden="" style="display:none"');
     expect(pricingHtml).toContain('aria-pressed="true" id="monthly"');
     expect(pricingHtml).toContain('aria-pressed="false" id="yearly"');
-    expect(html).toContain('<a class="header-cta" href="/get">Start Your 7-Day Free Trial</a>');
-    expect(html).toContain('<a class="btn trial-link" href="/get">Start Your 7-Day Free Trial</a>');
+    expect(html).toContain(`<a class="header-cta" href="${trialSignupUrl}">Start Your 7-Day Free Trial</a>`);
+    expect(html).toContain(`<a class="btn trial-link" href="${trialSignupUrl}">Start Your 7-Day Free Trial</a>`);
     expect(pricingAnchors.find((anchor) => anchor.label === "Explore Ring offer ↗")?.attrs).toEqual({
       class: "btn outline", href: "https://ring.com/appstore/mysentry?q=mysen",
     });
@@ -235,10 +237,11 @@ describe("homepage paid plan signup controller (classic-script VM)", () => {
     expect(page.links.every((link) => link.onclick === null)).toBe(true);
   });
 
-  it("does not alter trial links, Ring, outside markers, target or rel", () => {
+  it("does not alter direct trial links, Ring, unrelated /get links, outside markers, target or rel", () => {
     const page = fixture();
-    const unrelated = [...page.trials, page.ring, page.outside];
+    const unrelated = [...page.trials, page.ring, page.smartInstall, page.outside];
     expect(page.trials.length).toBeGreaterThan(0);
+    for (const link of page.trials) expect(link.getAttribute("href")).toBe(trialSignupUrl);
     const original = unrelated.map((link) => ({ ...link.attrs }));
     page.run();
     page.yearly.click();

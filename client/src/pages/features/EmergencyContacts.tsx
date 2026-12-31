@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
 
 export default function EmergencyContacts() {
@@ -17,7 +18,7 @@ export default function EmergencyContacts() {
         { title: "Choose Permissions", description: "Enable only the contact, notification, and context-sharing options you want to use." },
         { title: "Start a Supported Alert", description: "A user-activated or supported-device alert may notify configured contacts with the context available for that workflow." },
       ]}
-      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}
       secondaryCta={{ text: "Review How MySentry Works", href: "/how-it-works" }}
       directAnswer="MySentry supports up to 5 trusted contacts for safety alerts. Contacts may receive available alert type, location, or status context when the feature, plan, permissions, app state, and connection support it. They do not receive continuous access to private wellness data."
       howItWorks={[

@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import { MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
 import PerformanceImage from "@/components/PerformanceImage";
 import { AnimatePresence, motion, MotionConfig } from "framer-motion";
@@ -148,7 +149,7 @@ export default function HomepageExperience() {
                 <div className="hp-hero-actions">
                   <a
                     className="hp-button"
-                    href="/pricing#pricing-plans"
+                    href={FREE_TRIAL_SIGNUP_URL}
                     onClick={trackLeadEvent}
                   >
                     Start Your 7-Day Free Trial{" "}

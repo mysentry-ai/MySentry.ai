@@ -11,6 +11,7 @@ import features from "../../shared/website-20261230/features";
 import { APPROVED_PAGE_HTML } from "../../shared/website-20261230/pages";
 import { renderApprovedPage, BOUNDARIES } from "../../shared/website-20261230/template";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const pages = [health, panic, fall, crash, females, ring, features];
 const root = path.resolve(import.meta.dirname, "../..");
 const text = (html: string) => html.replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
@@ -63,7 +64,7 @@ describe("approved website plan, phase two", () => {
       const actions = [...html.matchAll(/<a class="gps-button" href="([^"]+)">([^<]+)/g)];
       expect(actions.length, page.path).toBeGreaterThanOrEqual(3);
       for (const [, href, label] of actions) {
-        expect(href).toBe(page.path === "/integrations/ring" ? "https://ring.com/appstore/mysentry?q=mysen" : "/get");
+        expect(href).toBe(page.path === "/integrations/ring" ? "https://ring.com/appstore/mysentry?q=mysen" : trialSignupUrl);
         expect(label.trim()).toBe(page.path === "/integrations/ring" ? "Explore MySentry on the Ring App Store" : "Start Your 7-Day Free Trial");
       }
     }

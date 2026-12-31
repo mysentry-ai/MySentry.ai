@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
 
 export default function FamilyConnectivity() {
@@ -17,7 +18,7 @@ export default function FamilyConnectivity() {
         { title: "Set Alert Permissions", description: "Choose which supported alerts and permitted context each contact may receive, so the plan matches the person's privacy preferences." },
         { title: "Use the Configured Workflow", description: "When a supported alert begins, MySentry may notify contacts with the permitted context available at that time." },
       ]}
-      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}
       secondaryCta={{ text: "Review Family Plans", href: "/pricing" }}
       directAnswer="MySentry Family Connectivity is an alert-based family safety feature for people who want a shared plan without continuous family surveillance. Users prepare up to 5 trusted contacts and control which alerts and permitted context each contact may receive. Contacts do not receive unrestricted access to private wellness data."
       howItWorks={[

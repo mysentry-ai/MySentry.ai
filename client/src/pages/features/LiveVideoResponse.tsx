@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
 
 export default function LiveVideoResponse() {
@@ -17,7 +18,7 @@ export default function LiveVideoResponse() {
         { title: "Choose Your Settings", description: "Set the notifications, contacts, permissions, and available alert controls that fit the situations you want to prepare for." },
         { title: "Keep a Backup Plan", description: "Plan for low battery, unavailable connections, or urgent situations where calling 911 or local emergency services directly is appropriate." },
       ]}
-      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}
       secondaryCta={{ text: "See How It Works", href: "/how-it-works" }}
       directAnswer="During a MySentry alert workflow, live video may provide permitted visual context for review when the device, app state, permissions, connectivity, plan, region, and service conditions allow."
       howItWorks={[

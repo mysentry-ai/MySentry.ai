@@ -23,6 +23,7 @@ import {
 const root = path.resolve(import.meta.dirname, "../..");
 const read = (file: string) => fs.readFileSync(path.join(root, file), "utf8");
 const home = read("client/public/mysentry-homepage-v14.html");
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const trial = "Start Your 7-Day Free Trial";
 const trialTerms = "Your free trial ends after seven days without a charge. Choose a paid plan to continue. Cancel anytime.";
 const exactBanner = "Year-end offer until December 31. Monthly plans 33% off: Family $20/mo, Individual $10/mo. Yearly plans: Family $240/yr, Individual $120/yr.";
@@ -46,7 +47,12 @@ function section(html: string, id: string): string {
 }
 
 function trialActions(html: string): { href: string; label: string }[] {
-  return [...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
+  // Designated pricing-card anchors retain their original URLs, even with trial labels.
+  const nonPricingHtml = html.replace(/<article\b([^>]*)>[\s\S]*?<\/article>/g, (article: string, attributes: string) => {
+    const classes = attributes.match(/\bclass="([^"]*)"/)?.[1].split(/\s+/) ?? [];
+    return classes.includes("price-card") || classes.includes("plan") ? "" : article;
+  });
+  return [...nonPricingHtml.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
     .filter(([, , body]) => /Start (?:Your )?7-Day Free Trial/.test(body))
     .map(([, attributes, body]) => ({
       href: attributes.match(/\bhref="([^"]+)"/)?.[1] ?? "",
@@ -57,7 +63,7 @@ function trialActions(html: string): { href: string; label: string }[] {
 function assertTrialActions(html: string, minimum: number): void {
   const actions = trialActions(html);
   expect(actions.length).toBeGreaterThanOrEqual(minimum);
-  for (const action of actions) expect(action).toEqual({ href: "/get", label: trial });
+  for (const action of actions) expect(action).toEqual({ href: trialSignupUrl, label: trial });
 }
 
 function assertLocalMedia(html: string): void {
@@ -80,7 +86,7 @@ describe("approved website plan, phase three", () => {
 
   it("puts one exact primary hero trial CTA immediately above the store badges", () => {
     const hero = section(home, "hero");
-    expect(hero).toMatch(/<div class="hero-actions"><a class="btn trial-link" href="\/get">Start Your 7-Day Free Trial<\/a><\/div><div class="store-row">/);
+    expect(hero).toContain(`<div class="hero-actions"><a class="btn trial-link" href="${trialSignupUrl}">Start Your 7-Day Free Trial</a></div><div class="store-row">`);
     expect(trialActions(hero)).toHaveLength(1);
     expect(hero).toContain("download-on-the-app-store.webp");
     expect(hero).toContain("get-it-on-google-play.webp");
@@ -279,7 +285,7 @@ describe("approved website plan, phase three", () => {
     expect([...section(FAMILY_GPS_FEATURE_HTML, "gps-setup").matchAll(/class="gps-step-number">(\d{2})<\/span>/g)].map((match) => match[1])).toEqual(["01", "02", "03"]);
     const actions = trialActions(FAMILY_GPS_FEATURE_HTML);
     expect(actions).toHaveLength(4);
-    for (const action of actions) expect(action).toEqual({ href: "/get", label: `${trial} ↗` });
+    for (const action of actions) expect(action).toEqual({ href: trialSignupUrl, label: `${trial} ↗` });
     expect(text(FAMILY_GPS_FEATURE_HTML)).toContain("Zone crossings do not activate Panic, professional monitoring, emergency dispatch or Ring cameras.");
   });
 
@@ -314,7 +320,7 @@ describe("approved website plan, phase three", () => {
       [PUBLIC_BANNER_HTML, /<div class="topbar"[\s\S]*?<\/div>/],
       [PUBLIC_FOOTER_HTML, /<footer class="site-footer"[\s\S]*?<\/footer>/],
     ] as const) expect(markup).toBe(home.match(pattern)![0].replace(/src="assets\//g, 'src="/assets/'));
-    expect(PUBLIC_HEADER_HTML).toContain('<a class="header-cta" href="/get">Start Your 7-Day Free Trial</a>');
+    expect(PUBLIC_HEADER_HTML).toContain(`<a class="header-cta" href="${trialSignupUrl}">Start Your 7-Day Free Trial</a>`);
     expect(PUBLIC_HEADER_HTML).toContain('class="nav-item nav-partners" href="/partners"');
     for (const file of ["Dockerfile", "package.json", "pnpm-lock.yaml"]) {
       expect(read(file)).toBe(execFileSync("git", ["show", `HEAD:${file}`], { cwd: root, encoding: "utf8" }));

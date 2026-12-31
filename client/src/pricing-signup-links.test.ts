@@ -7,6 +7,7 @@ import { renderApprovedPage } from "../../shared/website-20261230/template";
 import { resolveMeta } from "../../server/seo/resolve-meta";
 import { renderSeoHtml } from "../../server/seo/render-seo-html";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const cases = [
   ["individual", "monthly", "550e8400-e29b-41d4-a716-446655440001"],
   ["individual", "yearly", "550e8400-e29b-41d4-a716-446655440002"],
@@ -46,7 +47,7 @@ describe("restored original pricing signup destinations", () => {
   it("keeps trial and Ring actions separate and leaves every published price unchanged", () => {
     const html = renderApprovedPage(pricing);
     expect((html.match(/data-plan-signup=/g) || [])).toHaveLength(4);
-    expect(html).toContain('href="/get">Start Your 7-Day Free Trial');
+    expect(html).toContain(`href="${trialSignupUrl}">Start Your 7-Day Free Trial`);
     expect(html).toContain('href="https://ring.com/appstore/mysentry?q=mysen"');
     for (const amount of ["$15", "$10", "$144", "$120", "$30", "$20", "$288", "$240", "$4.99"]) {
       expect(html).toContain(amount);

@@ -6,6 +6,7 @@ import monitoring from "../../shared/website-20261230/monitoring";
 import { APPROVED_PAGE_HTML } from "../../shared/website-20261230/pages";
 import { renderApprovedPage, BOUNDARIES } from "../../shared/website-20261230/template";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const root = path.resolve(import.meta.dirname, "../..");
 const text = (html: string) => html.replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
@@ -48,7 +49,7 @@ describe("owner-approved website plan, phase one", () => {
       expect(actions.length).toBeGreaterThanOrEqual(4);
       for (const [, href, label] of actions) {
         expect(label.trim()).toBe(page.path === "/partners" ? "Become a partner" : "Start Your 7-Day Free Trial");
-        expect(page.path === "/partners" ? ["#partner-close", "mailto:lynn.sarni@rrms.com"] : ["/get"]).toContain(href);
+        expect(page.path === "/partners" ? ["#partner-close", "mailto:lynn.sarni@rrms.com"] : [trialSignupUrl]).toContain(href);
       }
     }
   });

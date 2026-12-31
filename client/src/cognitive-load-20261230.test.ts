@@ -109,7 +109,7 @@ describe("December 30 authorized cognitive-load release", () => {
     expect(renderApprovedPage(fall)).toContain("Compatible iPhone needed for Apple Watch.");
     for (const name of ["AutomatedCall", "EmergencyContacts", "FamilyConnectivity", "LiveVideoResponse", "SafetyCheckInApp"]) {
       const source = read(`client/src/pages/features/${name}.tsx`);
-      expect(source).toContain('primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}');
+      expect(source).toContain('primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}');
       expect(source.match(/devices: /g)).toHaveLength(1);
     }
   });

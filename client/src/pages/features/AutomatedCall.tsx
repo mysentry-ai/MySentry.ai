@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
 
 export default function AutomatedCall() {
@@ -17,7 +18,7 @@ export default function AutomatedCall() {
         { title: "Set Your Exit Plan", description: "Choose a time, decide where you will go, and let a trusted person know the plan when that is appropriate." },
         { title: "Choose the Safer Next Step", description: "Leave when you can do so safely. If you face immediate danger, call 911 or local emergency services directly when it is safe and appropriate." },
       ]}
-      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}
       secondaryCta={{ text: "Explore Safety Check-Ins", href: "/features/safety-check-in-app" }}
       directAnswer="An available Automated Call feature can support a planned, discreet exit from an uncomfortable situation by scheduling a call on a device."
       howItWorks={[

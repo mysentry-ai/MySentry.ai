@@ -10,6 +10,7 @@ import { isNoindexPath } from "../shared/seo/indexability";
 import { resolveMeta } from "./seo/resolve-meta";
 import { renderSeoHtml } from "./seo/render-seo-html";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
 const state = vi.hoisted(() => ({ seo: [] as any[] }));
 vi.mock("@/components/Layout", () => ({ default: ({ children }: any) => React.createElement("div", null, children) }));
 vi.mock("@/components/SEO", () => ({ default: (props: any) => { state.seo.push(props); return null; } }));
@@ -54,7 +55,7 @@ describe("current public pricing and route governance", () => {
     const html = renderSeoHtml(template, await resolveMeta("/pricing", "https://mysentry.ai"));
     for (const amount of [15, 10, 30, 20, 144, 120, 288, 240]) expect(html).toContain(`$${amount}`);
     expect(html).toContain('id="pricing-plans"');
-    expect(html).toContain('href="/get"');
+    expect(html).toContain(`href="${trialSignupUrl}">Start Your 7-Day Free Trial`);
     expect(html).toContain("$4.99/month per device");
     expect(html).toContain('href="https://ring.com/appstore/mysentry?q=mysen"');
     expect(html).toContain('rel="canonical" href="https://mysentry.ai/pricing"');
