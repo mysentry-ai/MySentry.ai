@@ -2,7 +2,7 @@
   "use strict";
   if (window.MySentryApprovedCapture20261230) return;
   var copy = {
-    success: "Thanks for signing up.",
+    success: "Thanks! You're on the list.",
     saveError: "We could not complete your signup. Please try again later.",
     unconfirmedError: "We could not confirm your signup. Please try again."
   };

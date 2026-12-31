@@ -6,14 +6,14 @@ export const CAPTURE_COPY = {
   footerHeading: "Safety tips for the people you love.",
   footerLine: "One short email a week. No noise.",
   footerButton: "Keep me posted",
-  success: "Thanks for signing up.",
+  success: "Thanks! You're on the list.",
   saveError: "We could not complete your signup. Please try again later.",
   unconfirmedError: "We could not confirm your signup. Please try again.",
   noScript: "Please enable JavaScript to sign up.",
 } as const;
 
 export const APPROVED_CAPTURE_CSS = "/approved-capture.20261230.css";
-export const APPROVED_CAPTURE_JS = "/approved-capture.20261230-signup.js";
+export const APPROVED_CAPTURE_JS = "/approved-capture.20261230-list.js";
 export const APPROVED_CAPTURE_STYLESHEET = `<link rel="stylesheet" href="${APPROVED_CAPTURE_CSS}">`;
 export const APPROVED_CAPTURE_SCRIPT = `<script defer src="${APPROVED_CAPTURE_JS}"></script>`;
 

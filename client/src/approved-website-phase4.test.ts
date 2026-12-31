@@ -61,7 +61,7 @@ describe("approved website phase four static capture integration", () => {
     expect(CAPTURE_COPY.footerHeading).toBe("Safety tips for the people you love.");
     expect(CAPTURE_COPY.footerLine).toBe("One short email a week. No noise.");
     expect(CAPTURE_COPY.footerButton).toBe("Keep me posted");
-    expect(CAPTURE_COPY.success).toBe("Thanks for signing up.");
+    expect(CAPTURE_COPY.success).toBe("Thanks! You're on the list.");
   });
 
   it("puts exactly one homepage checklist directly after #who, before #problem and the alert flow", () => {
