@@ -85,12 +85,13 @@ describe("current public pricing and route governance", () => {
     }
   });
 
-  it.each(["/seniors", "/families", "/use-cases/family-safety-app", "/guides/senior-safety-planning", "/guides"])("keeps canonical/noindex and one save-only footer on %s", async path => {
+  it.each(["/seniors", "/families", "/use-cases/family-safety-app", "/guides/senior-safety-planning", "/guides"])("keeps canonical/noindex and one clean signup footer on %s", async path => {
     const html = renderSeoHtml(template, await resolveMeta(path, "https://mysentry.ai"));
     expect(html).toContain(`rel="canonical" href="https://mysentry.ai${path}"`);
     expect(html).toContain(`name="robots" content="${isNoindexPath(path) ? "noindex,follow" : "index,follow"}"`);
     expect(html.match(/data-approved-capture="footer"/g)).toHaveLength(1);
-    expect(html).toContain("Email sending is not active.");
-    expect(html.match(/src="\/approved-capture\.20261230\.js"/g)).toHaveLength(1);
+    expect(html).not.toContain("Email sending is not active.");
+    expect(html).toContain("Safety tips for the people you love.");
+    expect(html.match(/src="\/approved-capture\.20261230-signup\.js"/g)).toHaveLength(1);
   });
 });

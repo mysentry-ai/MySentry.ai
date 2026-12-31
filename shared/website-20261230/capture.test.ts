@@ -66,17 +66,17 @@ describe("approved capture exact markup", () => {
     const html = agingChecklistCaptureHtml("home-checklist", "homepage");
     for (const phrase of [CAPTURE_COPY.heading, CAPTURE_COPY.line, CAPTURE_COPY.button, CAPTURE_COPY.smallPrint]) expect(html).toContain(phrase);
     expect(html).toContain('data-approved-capture="checklist"');
-    expect(html.indexOf(CAPTURE_COPY.notice)).toBeLessThan(html.indexOf("<form"));
-    expect(html.indexOf(CAPTURE_COPY.planned)).toBeLessThan(html.indexOf(CAPTURE_COPY.line));
+    expect(html).not.toMatch(/Save-only signup|not active|Planned email offering|No email has been sent/);
+    expect(html).not.toContain("approved-capture-notice");
     expect(html).toContain('href="/privacy"');
     expect(html).toContain("data-capture-uninitialized disabled");
     expect(html).not.toContain("newsletter-form");
     expect(html).not.toMatch(/\u2014/);
   });
-  it("retains the footer offering while prominently explaining it is inactive", () => {
+  it("retains the clean consumer-facing footer offering", () => {
     const html = footerNewsletterCaptureHtml("footer-checklist");
-    for (const phrase of [CAPTURE_COPY.footerHeading, CAPTURE_COPY.footerLine, CAPTURE_COPY.footerButton, CAPTURE_COPY.notice]) expect(html).toContain(phrase);
-    expect(html.indexOf(CAPTURE_COPY.notice)).toBeLessThan(html.indexOf("<form"));
+    for (const phrase of [CAPTURE_COPY.footerHeading, CAPTURE_COPY.footerLine, CAPTURE_COPY.footerButton]) expect(html).toContain(phrase);
+    expect(html).not.toMatch(/Save-only signup|not active|Planned email offering|No email has been sent/);
     expect(html).not.toContain('id="newsletter-form"');
   });
   it("keeps unique IDs, related-guide context and safely escaped attributes", () => {
@@ -110,7 +110,7 @@ describe("React capture server rendering", () => {
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
     expect(new Set(ids).size).toBe(ids.length);
     expect(html).toContain(CAPTURE_COPY.line);
-    expect(html).toContain(CAPTURE_COPY.notice);
+    expect(html).not.toContain("Save-only signup");
   });
   it("renders the approved footer offer and preserves original legal and partner links", () => {
     const html = renderToStaticMarkup(React.createElement(Footer));

@@ -22,7 +22,7 @@ import {
   isSlugUnique,
   createRedirect,
 } from "../blogDb";
-import { getContactSubmissions } from "../db";
+import { getContactSubmissions, getNewsletterSubscriberPage, deleteNewsletterSubscription } from "../db";
 import { getDownloadActivitySummary } from "../downloadActivityDb";
 import {
   listPublicBlogCategories,
@@ -212,6 +212,23 @@ export const blogRouter = router({
       .query(async ({ ctx, input }) => {
         requireAdmin(ctx);
         return getContactSubmissions(input?.limit ?? 250);
+      }),
+  }),
+
+  // Reuse the existing blog admin session and newsletter_subscriptions table.
+  subscribers: router({
+    list: publicProcedure
+      .input(z.object({ page: z.number().int().min(1).default(1), search: z.string().trim().max(320).default("") }))
+      .query(async ({ ctx, input }) => {
+        requireAdmin(ctx);
+        ctx.res.setHeader("Cache-Control", "no-store");
+        return getNewsletterSubscriberPage(input.page, input.search);
+      }),
+    delete: publicProcedure
+      .input(z.object({ id: z.number().int().positive() }))
+      .mutation(async ({ ctx, input }) => {
+        requireAdmin(ctx);
+        return deleteNewsletterSubscription(input.id);
       }),
   }),
 

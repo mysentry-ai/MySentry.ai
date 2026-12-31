@@ -8,6 +8,7 @@ import AIWizard from "./AIWizard";
 import CategoryManager from "./CategoryManager";
 import SubmissionList from "./SubmissionList";
 import DownloadActivity from "./DownloadActivity";
+import SubscriberList from "./SubscriberList";
 import { Button } from "@/components/ui/button";
 import {
   FileText,
@@ -51,6 +52,7 @@ export default function AdminLayout() {
   const isCategories = location === "/categories";
   const isSubmissions = location === "/submissions";
   const isDownloadActivity = location === "/download-activity";
+  const isSubscribers = location === "/subscribers";
   const isList = location === "/" || location === "";
 
   useEffect(() => {
@@ -121,6 +123,12 @@ export default function AdminLayout() {
       icon: Inbox,
       active: isSubmissions,
       external: useManagedSubmissions,
+    },
+    {
+      href: "~/admin/blog/subscribers",
+      label: "Email Subscribers",
+      icon: Inbox,
+      active: isSubscribers,
     },
     {
       href: "~/admin/blog/categories",
@@ -242,6 +250,7 @@ export default function AdminLayout() {
           {isList && <BlogList token={token} />}
           {isSubmissions && <SubmissionList />}
           {isDownloadActivity && <DownloadActivity />}
+          {isSubscribers && <SubscriberList />}
           {isCategories && <CategoryManager token={token} />}
         </div>
       </div>

@@ -30,9 +30,9 @@ describe("owner-authorized deletion-only disclaimer release", () => {
     expect(html).toContain('/brand/logo.png');
     expect(html).toContain('href="/get">Start Your 7-Day Free Trial');
   });
-  it("keeps save-only notices and intentionally empty live-status nodes", () => {
+  it("removes internal signup notices and keeps intentionally empty live-status nodes", () => {
     const html=agingChecklistCaptureHtml("test-capture","/guides/test","Test");
-    expect(html).toContain("Email sending is not active. This form saves your email address only. No email will be sent when you submit.");
+    expect(html).not.toContain("Email sending is not active. This form saves your email address only. No email will be sent when you submit.");
     expect(html).toContain('data-capture-status role="status" aria-live="polite" aria-atomic="true"></p>');
   });
   it("retains partner figures and removes only the specified illustrative scenario labels", () => {

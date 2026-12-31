@@ -43,9 +43,7 @@ function assertChecklist(html: string, id: string, source: string, title?: strin
   const capture = agingChecklistCaptureHtml(id, source, title);
   expect(html).toContain(capture);
   expect(count(html, 'data-approved-capture="checklist"')).toBe(1);
-  expect(capture.indexOf(CAPTURE_COPY.notice)).toBeLessThan(capture.indexOf(CAPTURE_COPY.planned));
-  expect(capture.indexOf(CAPTURE_COPY.planned)).toBeLessThan(capture.indexOf(CAPTURE_COPY.line));
-  expect(capture.indexOf(CAPTURE_COPY.noticeHeading)).toBeLessThan(capture.indexOf("<form"));
+  expect(capture).not.toMatch(/Save-only signup|Email sending is not active|Planned email offering/);
   expect(capture).toContain('data-capture-uninitialized disabled');
   expect(capture).toContain('name="email" type="email"');
   expect(capture).toContain('role="status" aria-live="polite"');
@@ -55,7 +53,7 @@ function assertChecklist(html: string, id: string, source: string, title?: strin
 afterEach(() => vi.unstubAllGlobals());
 
 describe("approved website phase four static capture integration", () => {
-  it("retains the planned email sentences verbatim while explicitly separating save-only availability", () => {
+  it("retains the approved consumer-facing email sentences without internal notices", () => {
     expect(CAPTURE_COPY.heading).toBe("The Aging in Place Safety Checklist");
     expect(CAPTURE_COPY.line).toBe("A room-by-room checklist to plan home safety, communication and emergency contacts together. We will email it to you, free.");
     expect(CAPTURE_COPY.button).toBe("Send me the checklist");
@@ -63,10 +61,7 @@ describe("approved website phase four static capture integration", () => {
     expect(CAPTURE_COPY.footerHeading).toBe("Safety tips for the people you love.");
     expect(CAPTURE_COPY.footerLine).toBe("One short email a week. No noise.");
     expect(CAPTURE_COPY.footerButton).toBe("Keep me posted");
-    expect(CAPTURE_COPY.planned).toBe("Planned email offering:");
-    expect(CAPTURE_COPY.noticeHeading).toBe("Save-only signup");
-    expect(CAPTURE_COPY.notice).toBe("Email sending is not active. This form saves your email address only. No email will be sent when you submit.");
-    expect(CAPTURE_COPY.success).toBe("Your email address has been saved. No email has been sent.");
+    expect(CAPTURE_COPY.success).toBe("Thanks for signing up.");
   });
 
   it("puts exactly one homepage checklist directly after #who, before #problem and the alert flow", () => {
@@ -105,8 +100,6 @@ describe("approved website phase four static capture integration", () => {
     expect(footer).not.toContain('id="newsletter-form"');
     expect(replaceFooterNewsletterHtml(footer, "test-footer")).toBe(footer.replace(column, footerNewsletterCaptureHtml("test-footer")));
     for (const href of ["/privacy", "/terms", "/sms-consent", "/account-deletion", "/partners", "/contact"]) expect(footer).toContain(`href="${href}"`);
-    expect(footer.indexOf(CAPTURE_COPY.notice)).toBeLessThan(footer.indexOf(CAPTURE_COPY.footerLine));
-    expect(footer.indexOf(CAPTURE_COPY.planned)).toBeLessThan(footer.indexOf(CAPTURE_COPY.footerLine));
   });
 
   it("loads the exact capture stylesheet and deferred script once in the static homepage head", () => {
