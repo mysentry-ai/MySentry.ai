@@ -15,3 +15,6 @@ export const PLAN_SIGNUP_UUIDS: Record<SignupPlanType, Record<SignupBillingCycle
 export function getPlanSignupUrl(plan: SignupPlanType, billing: SignupBillingCycle): string {
   return `https://dashboard.mysentry.ai/website-auth/create-account?plan=${PLAN_SIGNUP_UUIDS[plan][billing]}`;
 }
+
+// General trial CTAs use this destination; designated pricing cards keep their own plans.
+export const FREE_TRIAL_SIGNUP_URL = getPlanSignupUrl("family", "monthly");

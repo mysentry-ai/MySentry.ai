@@ -4,6 +4,8 @@ import { APPROVED_PAGE_HTML } from "../../shared/website-20261230/pages";
 import { GUIDE_PAGE_HTML } from "../../shared/website-20261230/guides";
 import { agingChecklistCaptureHtml } from "../../shared/website-20261230/capture";
 
+const trialSignupUrl = "https://dashboard.mysentry.ai/website-auth/create-account?plan=550e8400-e29b-41d4-a716-446655440003";
+
 describe("owner-authorized deletion-only disclaimer release", () => {
   it("does not append a service-information block on any approved page or guide", () => {
     expect(BOUNDARIES).toBe("");
@@ -28,7 +30,7 @@ describe("owner-authorized deletion-only disclaimer release", () => {
     expect(html).toContain("Keep the headline");
     expect(html).toContain("Keep this heading");
     expect(html).toContain('/brand/logo.png');
-    expect(html).toContain('href="/get">Start Your 7-Day Free Trial');
+    expect(html).toContain(`href="${trialSignupUrl}">Start Your 7-Day Free Trial`);
   });
   it("removes internal signup notices and keeps intentionally empty live-status nodes", () => {
     const html=agingChecklistCaptureHtml("test-capture","/guides/test","Test");

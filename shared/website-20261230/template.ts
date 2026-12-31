@@ -1,8 +1,9 @@
 import { yearEndOfferHtml } from "../year-end-offer";
+import { FREE_TRIAL_SIGNUP_URL } from "../plan-signup";
 
 export type PageSection = { id: string; heading: string; eyebrow?: string; body: string; image?: string; imageAlt?: string; video?: string; poster?: string; tone?: "soft" | "dark"; cta?: boolean };
 export type ApprovedPage = { path: string; eyebrow: string; headline: string; intro: string; heroImage: string; heroAlt: string; heroNote?: string; heroKind?: "photo" | "screen"; cta?: { text: string; href: string }; sections: PageSection[]; boundaries?: string; pricing?: boolean };
-export const TRIAL_CTA = { text: "Start Your 7-Day Free Trial", href: "/get" };
+export const TRIAL_CTA = { text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL };
 export const BOUNDARIES = "";
 export function escapeHtml(s: string): string { return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\"/g,"&quot;"); }
 export function action(c = TRIAL_CTA): string { return `<a class="gps-button" href="${escapeHtml(c.href)}">${escapeHtml(c.text)} <span aria-hidden="true">↗</span></a>`; }

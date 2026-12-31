@@ -1,3 +1,4 @@
+import { FREE_TRIAL_SIGNUP_URL } from "../../../../shared/plan-signup";
 import SEOPageTemplate from "@/components/SEOPageTemplate";
 
 export default function SafetyCheckInApp() {
@@ -17,7 +18,7 @@ export default function SafetyCheckInApp() {
         { title: "Respond to the Check-In", description: "When prompted, confirm that you are safe or use the available alert option if you want support." },
         { title: "Continue the Configured Workflow", description: "If you do not respond, an available alert may continue according to your plan, settings, permissions, connectivity, and region." },
       ]}
-      primaryCta={{ text: "Start Your 7-Day Free Trial", href: "/get" }}
+      primaryCta={{ text: "Start Your 7-Day Free Trial", href: FREE_TRIAL_SIGNUP_URL }}
       secondaryCta={{ text: "Review the Panic Alarm", href: "/features/panic-button-app" }}
       directAnswer="A MySentry safety check-in is a scheduled prompt that asks whether you are safe after a planned activity. If you do not confirm your status, the configured alert workflow may continue with permitted context according to your settings and available connection."
       howItWorks={[

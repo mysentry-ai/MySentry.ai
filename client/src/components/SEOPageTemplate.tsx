@@ -7,6 +7,7 @@ import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
 import GetStartedSection from "@/components/GetStartedSection";
 import { useId, useState } from "react";
+import { FREE_TRIAL_SIGNUP_URL } from "../../../shared/plan-signup";
 
 interface FAQ {
   question: string;
@@ -519,7 +520,7 @@ export default function SEOPageTemplate({
       </section>
 
       {/* Get Started CTA */}
-      <GetStartedSection ctaText={isFeaturePage ? "Start Your 7-Day Free Trial" : undefined} ctaLink={isFeaturePage ? "/get" : undefined} />
+      <GetStartedSection ctaText={isFeaturePage ? "Start Your 7-Day Free Trial" : undefined} ctaLink={isFeaturePage ? FREE_TRIAL_SIGNUP_URL : undefined} />
     </Layout>
   );
 }
