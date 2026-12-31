@@ -44,14 +44,16 @@ describe("restored original pricing signup destinations", () => {
     }
   });
 
-  it("keeps trial and Ring actions separate and leaves every published price unchanged", () => {
+  it("keeps trial and Ring actions separate with the restored monthly and 20%-discounted yearly prices", () => {
     const html = renderApprovedPage(pricing);
     expect((html.match(/data-plan-signup=/g) || [])).toHaveLength(4);
     expect(html).toContain(`href="${trialSignupUrl}">Start Your 7-Day Free Trial`);
     expect(html).toContain('href="https://ring.com/appstore/mysentry?q=mysen"');
-    for (const amount of ["$15", "$10", "$144", "$120", "$30", "$20", "$288", "$240", "$4.99"]) {
+    for (const amount of ["$15", "$144", "$30", "$288", "$4.99"]) {
       expect(html).toContain(amount);
     }
+    expect(html).toContain("Save 20% compared with monthly billing");
+    expect(html).not.toMatch(/\$(?:10|20|120|240)\b|33%|December 31/);
     expect(html).toContain("6 people total");
     expect(html).not.toContain(">Free plan<");
   });

@@ -37,9 +37,11 @@ describe("Family GPS dedicated page", () => {
     }
     expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/[\u2013\u2014]|50.*2,000|maximum 20 zones|30-day history|15-minute|movement trail|route playback/);
   });
-  it("reuses the exact monthly and annual offer without changing billing", () => {
-    for (const price of [15,10,30,20,144,120,288,240]) expect(FAMILY_GPS_FEATURE_HTML).toContain(`$${price}`);
-    expect(FAMILY_GPS_FEATURE_HTML).toContain("Monthly: 33% off until December 31");
+  it("reuses current monthly plans and correct annual savings without changing billing", () => {
+    for (const price of [15,30,144,288]) expect(FAMILY_GPS_FEATURE_HTML).toContain(`$${price}`);
+    expect(FAMILY_GPS_FEATURE_HTML).toMatch(/save 20% with annual billing/i);
+    expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/33%|until December 31|\$(?:10|20|120|240)\b/);
+    expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/<del\b[^>]*>\$(?:15|30)<\/del>/);
     expect(FAMILY_GPS_FEATURE_HTML).toContain("6 people total"); expect(FAMILY_GPS_FEATURE_HTML).toContain("all paid plans");
     expect(FAMILY_GPS_FEATURE_HTML).toContain("7-Day Free Trial"); expect(FAMILY_GPS_FEATURE_HTML).toContain("Ring $4.99/month per device is a separate Ring offer");
     expect(FAMILY_GPS_FEATURE_HTML).not.toMatch(/\$(?:96|192)\b/);

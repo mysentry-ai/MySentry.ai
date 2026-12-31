@@ -63,8 +63,11 @@ describe("health-first Features and complete service positioning", () => {
     expect(home).toContain("Never Face an"); expect(home).toContain("Emergency Alone.");
     expect(home).toContain('data-family-gps="home"');
     expect(home).toMatch(/family-gps\.20261222\.[a-f0-9]+\.css/);
-    expect(home).toContain('Family <del class="mysentry-regular-price">$30</del> <span class="mysentry-sale-price">$20</span>/month or <span class="mysentry-annual-price" data-pricing-cycle="yearly"><del class="mysentry-regular-price mysentry-annual-regular">$288</del> <span class="mysentry-sale-price mysentry-annual-sale">$240</span></span>/year');
-    expect(home).toContain("33% off until December 31");
+    expect(home).toMatch(/<span\b[^>]*id="fprice"[^>]*>\$30<\/span>/);
+    expect(home).toContain("$288");
+    expect(home).toMatch(/save 20% with annual billing/i);
+    expect(home).not.toMatch(/33%|until December 31|\$(?:120|240)\b/);
+    expect(home).not.toMatch(/<del\b[^>]*>\$(?:15|30)<\/del>/);
     expect(home).not.toContain("Supplied MySentry app mockup");
     expect(home).toContain("MySentry Family GPS app screen");
   });

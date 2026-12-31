@@ -1,6 +1,6 @@
 # MySentry - Full Page Inventory for LLMs
 
-> MySentry is a Safety and Health monitoring app with Emergency Response. It combines panic alarm, fall detection, crash detection, real-time health monitoring (heart rate, HRV, SpO2), emergency contacts, live video response, and 24/7 professional monitoring into one app for individuals, families, seniors, and employers. Plans start at $10/month (regular $15/month) or $120/year (regular $144/year), with a 7-day free trial. Monthly: 33% off until December 31.
+> MySentry is a Safety and Health monitoring app with Emergency Response. It combines panic alarm, fall detection, crash detection, real-time health monitoring (heart rate, HRV, SpO2), emergency contacts, live video response, and 24/7 professional monitoring into one app for individuals, families, seniors, and employers. Individual plans are $15/month or $144/year. Family plans are $30/month or $288/year. Both yearly plans save 20% compared with monthly billing. A 7-day free trial is available.
 
 ## Product Overview
 
@@ -105,9 +105,9 @@ Lone worker protection, incident detection, compliance support, and 24/7 monitor
 ## Pricing
 
 URL: https://mysentry.ai/pricing
-- Individual (Personal): $10/month (regular $15/month) or $120/year (regular $144/year), equivalent to $10/month billed annually
-- Family: $20/month (regular $30/month) or $240/year (regular $288/year), equivalent to $20/month billed annually, for you plus up to 5 loved ones, 6 people total
-- Monthly: 33% off until December 31. 24/7 professional monitoring is included in all paid plans.
+- Individual (Personal): $15/month or $144/year, equivalent to $12/month billed annually; save 20% with annual billing
+- Family: $30/month or $288/year, equivalent to $24/month billed annually; save 20% with annual billing, for you plus up to 5 loved ones, 6 people total
+- 24/7 professional monitoring is included in all paid plans.
 - Enterprise: custom pricing based on employee count
 - 7-day free trial; credit card required, no charge if cancelled within 7 days
 

@@ -1,5 +1,5 @@
 import { AnnualPrice, MonthlyPrice, OfferLabel } from "@/components/MonthlyPrice";
-import { ANNUAL_PRICES, PROMOTIONAL_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
+import { ANNUAL_PRICES, REGULAR_MONTHLY, REGULAR_ANNUAL } from "@shared/monthly-pricing";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Users } from "lucide-react";
 import { useState } from "react";
@@ -11,11 +11,11 @@ export default function PricingSection() {
   const [employeeCount, setEmployeeCount] = useState(50);
 
   // Pricing Constants - Updated
-  const individualMonthly = PROMOTIONAL_MONTHLY.individual;
+  const individualMonthly = REGULAR_MONTHLY.individual;
   const individualYearlyTotal = ANNUAL_PRICES.individual;
   const individualYearlySavings = REGULAR_ANNUAL.individual - individualYearlyTotal;
   
-  const familyMonthly = PROMOTIONAL_MONTHLY.family;
+  const familyMonthly = REGULAR_MONTHLY.family;
   const familyYearlyTotal = ANNUAL_PRICES.family;
   const familyYearlySavings = REGULAR_ANNUAL.family - familyYearlyTotal;
 
@@ -40,7 +40,7 @@ export default function PricingSection() {
       name: "Individual",
       price: isAnnual ? `$${individualYearlyTotal}` : `$${individualMonthly}`,
       period: isAnnual ? "/year" : "/month",
-      billing: isAnnual ? `Save $${individualYearlySavings}/year compared with regular annual pricing` : "Billed monthly",
+      billing: isAnnual ? `Save $${individualYearlySavings}/year compared with monthly billing` : "Billed monthly",
       description: "Complete Protection\nSafety + Health + Monitoring",
       features: [
         "24/7 Professional Monitoring",
@@ -60,7 +60,7 @@ export default function PricingSection() {
       name: "Family",
       price: isAnnual ? `$${familyYearlyTotal}` : `$${familyMonthly}`,
       period: isAnnual ? "/year" : "/month",
-      billing: isAnnual ? `Save $${familyYearlySavings}/year compared with regular annual pricing` : "Billed monthly",
+      billing: isAnnual ? `Save $${familyYearlySavings}/year compared with monthly billing` : "Billed monthly",
       description: "Complete Protection\nSafety + Health + Monitoring",
       features: [
         "Everything in Individual",
@@ -155,7 +155,7 @@ export default function PricingSection() {
               </div>
               <p className={`text-sm font-medium mb-4 ${isAnnual && !plan.isEmployer ? "text-[#66d48f]" : "text-gray-400"}`}>{plan.billing}</p>
 
-              {!isAnnual && !plan.isEmployer && <p className="text-[#004F7B] mb-3"><OfferLabel /></p>}
+              {isAnnual && !plan.isEmployer && <p className="text-[#004F7B] mb-3"><OfferLabel /></p>}
 
               {/* Family Note */}
               {plan.familyNote && (
