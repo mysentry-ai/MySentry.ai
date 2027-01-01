@@ -218,6 +218,9 @@ export const downloadActivityEvents = mysqlTable("download_activity_events", {
   platform: mysqlEnum("platform", ["ios", "android", "other"]).notNull(),
   store: mysqlEnum("store", ["none", "ios", "android", "ring"]).notNull(),
   receivedAt: bigint("receivedAt", { mode: "number", unsigned: true }).notNull(),
+  utmSource: varchar("utmSource", { length: 255 }),
+  utmMedium: varchar("utmMedium", { length: 255 }),
+  utmCampaign: varchar("utmCampaign", { length: 255 }),
 }, table => [
   primaryKey({ columns: [table.visitId, table.eventType, table.store] }),
   index("download_activity_received_at_idx").on(table.receivedAt),

@@ -6,6 +6,9 @@ CREATE TABLE `download_activity_events` (
   `platform` enum('ios','android','other') NOT NULL,
   `store` enum('none','ios','android','ring') NOT NULL,
   `receivedAt` bigint unsigned NOT NULL,
+  `utmSource` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NULL,
+  `utmMedium` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NULL,
+  `utmCampaign` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NULL,
   CONSTRAINT `download_activity_events_visitId_eventType_store_pk`
     PRIMARY KEY (`visitId`, `eventType`, `store`),
   INDEX `download_activity_received_at_idx` (`receivedAt`)

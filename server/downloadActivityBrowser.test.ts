@@ -84,6 +84,7 @@ function browser({
     window,
     document,
     Element,
+    URLSearchParams,
     crypto: cryptoMissing ? undefined : { randomUUID },
   });
   const run = () => vm.runInContext(buildEarlyDownloadScript(), context);
@@ -209,22 +210,22 @@ describe("anonymous smart-link activity", () => {
     b.click("ring");
     expect(b.packets).toHaveLength(1);
   });
-  it("handles trailing slash navigation without reading or sending campaign/query/referrer data", () => {
+  it("handles trailing slash navigation with allowlisted campaign tags but no unrelated query/referrer data", () => {
     const b = browser();
     b.window.location.pathname = "/download/";
     b.window.location.search = "?email=private@example.invalid&utm_source=campaign";
     b.run();
     b.click("ring");
     expect(b.packets).toEqual([
-      { kind: "arrival", visitId, platform: "other" },
-      { kind: "store_click", visitId, platform: "other", store: "ring" },
+      { kind: "arrival", visitId, platform: "other", utmSource: "campaign" },
+      { kind: "store_click", visitId, platform: "other", store: "ring", utmSource: "campaign" },
     ]);
   });
   it("uses only navigation-scoped fields and recovers an arrival from a click packet", () => {
     const packet = downloadActivityPacketSchema.parse({ kind: "store_click", visitId, platform: "other", store: "ring" });
     expect(downloadActivityEventsForPacket(packet, 1770000000000)).toEqual([
-      { visitId, platform: "other", receivedAt: 1770000000000, eventType: "visit", store: "none" },
-      { visitId, platform: "other", receivedAt: 1770000000000, eventType: "store_click", store: "ring" },
+      { visitId, platform: "other", receivedAt: 1770000000000, eventType: "visit", store: "none", utmSource: null, utmMedium: null, utmCampaign: null },
+      { visitId, platform: "other", receivedAt: 1770000000000, eventType: "store_click", store: "ring", utmSource: null, utmMedium: null, utmCampaign: null },
     ]);
   });
   it("creates a fresh visit after SPA departure while keeping the delegated listener single", () => {
