@@ -72,6 +72,7 @@ beforeEach(() => {
     platforms: [],
     stores: [],
     daily: [],
+    attribution: { sources: [], mediums: [], campaigns: [], combinations: [] },
   });
 });
 
@@ -140,18 +141,24 @@ describe("download activity HTTP and access guards", () => {
   });
   it("rejects malformed, oversized, invalid, batched-array and extra data", async () => {
     expect((await post("{")).status).toBe(400);
-    expect((await post({ json: { ...packet, extra: "x".repeat(1100) } })).status).toBe(413);
+    expect((await post({ json: { ...packet, extra: "x".repeat(5000) } })).status).toBe(413);
     expect((await post({ json: { ...packet, visitId: "invalid" } })).status).toBe(400);
     expect((await post({ json: { ...packet, email: "private@example.invalid" } })).status).toBe(400);
     expect((await post({ json: { ...packet, autoStore: "ios" } })).status).toBe(400);
     expect((await post([{ json: packet }])).status).toBe(400);
     expect(recordDownloadActivity).not.toHaveBeenCalled();
   });
-  it("enforces the 1KB limit before the large upload parser", async () => {
+  it("enforces the bounded 4KB limit before the large upload parser", async () => {
     const response = await post({ json: { ...packet, extra: "x".repeat(4096) } });
     expect(response.status).toBe(413);
     expect(largeParser).not.toHaveBeenCalled();
     expect(recordDownloadActivity).not.toHaveBeenCalled();
+  });
+  it("accepts all three maximum-length Unicode tags without dropping the visit", async () => {
+    const tagged = { ...packet, utmSource: "😀".repeat(255), utmMedium: "界".repeat(255), utmCampaign: "😀".repeat(255) };
+    expect(Buffer.byteLength(JSON.stringify({ json: tagged }))).toBeLessThan(4096);
+    expect((await post({ json: tagged })).status).toBe(200);
+    expect(recordDownloadActivity).toHaveBeenCalledWith(tagged);
   });
   it("rejects GET, non-JSON and attempts to bypass the guard through batching", async () => {
     expect((await fetch(base + "/api/trpc/downloadActivity.record")).status).toBe(405);

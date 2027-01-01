@@ -1,14 +1,26 @@
 import { z } from "zod";
+import { normalizeDownloadActivityUtmValue } from "./download-activity-browser";
+export { normalizeDownloadActivityUtmValue } from "./download-activity-browser";
 
 export const DOWNLOAD_ACTIVITY_ENDPOINT = "/api/trpc/downloadActivity.record";
-export const DOWNLOAD_ACTIVITY_MAX_BYTES = 1024;
+// Room for three 255-character UTF-8 tags, while retaining a small body limit.
+export const DOWNLOAD_ACTIVITY_MAX_BYTES = 4096;
 export const DOWNLOAD_ACTIVITY_DAY_MS = 24 * 60 * 60 * 1000;
 export const DOWNLOAD_BOT_PATTERN =
   /bot\b|crawler|spider|slurp|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot|preview|lighthouse|googleother|bingpreview/i;
 
+export type DownloadActivityAttribution = {
+  utmSource?: string | null;
+  utmMedium?: string | null;
+  utmCampaign?: string | null;
+};
+const utmValue = z.string().transform(normalizeDownloadActivityUtmValue).nullable().optional();
 const common = {
   visitId: z.string().uuid(),
   platform: z.enum(["ios", "android", "other"]),
+  utmSource: utmValue,
+  utmMedium: utmValue,
+  utmCampaign: utmValue,
 };
 export const downloadActivityPacketSchema = z
   .discriminatedUnion("kind", [
@@ -48,6 +60,9 @@ export type DownloadActivityEvent = {
   platform: "ios" | "android" | "other";
   store: "none" | "ios" | "android" | "ring";
   receivedAt: number;
+  utmSource: string | null;
+  utmMedium: string | null;
+  utmCampaign: string | null;
 };
 
 export function downloadActivityEventsForPacket(
@@ -58,6 +73,9 @@ export function downloadActivityEventsForPacket(
     visitId: packet.visitId,
     platform: packet.platform,
     receivedAt,
+    utmSource: normalizeDownloadActivityUtmValue(packet.utmSource),
+    utmMedium: normalizeDownloadActivityUtmValue(packet.utmMedium),
+    utmCampaign: normalizeDownloadActivityUtmValue(packet.utmCampaign),
   };
   const events: DownloadActivityEvent[] = [
     { ...base, eventType: "visit", store: "none" },

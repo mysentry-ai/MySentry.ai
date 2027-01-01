@@ -1,9 +1,10 @@
-import type { DownloadActivityPacket } from "./download-activity";
+import type { DownloadActivityAttribution, DownloadActivityPacket } from "./download-activity";
 import type { DownloadPlatform } from "./smart-app-download";
 
 export interface DownloadActivityBrowserState {
   visitId: string;
   platform: DownloadPlatform;
+  attribution: DownloadActivityAttribution;
   arrivalSent: boolean;
   seenStores: Partial<Record<"ios" | "android" | "ring", boolean>>;
 }
@@ -49,6 +50,32 @@ export function createDownloadVisitId(): string | null {
   }
 }
 
+export function normalizeDownloadActivityUtmValue(
+  value: string | null | undefined
+): string | null {
+  if (value == null) return null;
+  const clean = value.replace(/[\u0000-\u001f\u007f]/g, "").trim();
+  return Array.from(clean).slice(0, 255).join("") || null;
+}
+
+export function readDownloadActivityAttribution(): DownloadActivityAttribution {
+  const attribution: DownloadActivityAttribution = {};
+  try {
+    const query = new URLSearchParams(window.location.search || "");
+    for (const [parameter, field] of [
+      ["utm_source", "utmSource"],
+      ["utm_medium", "utmMedium"],
+      ["utm_campaign", "utmCampaign"],
+    ] as const) {
+      const value = normalizeDownloadActivityUtmValue(query.get(parameter));
+      if (value !== null) attribution[field] = value;
+    }
+  } catch {
+    /* Missing campaign tags must not prevent existing activity or navigation. */
+  }
+  return attribution;
+}
+
 export function sendDownloadActivityPacket(
   packet: DownloadActivityPacket
 ): void {
@@ -81,6 +108,7 @@ export function recordFirstPartyDownloadStoreClick(
     visitId: state.visitId,
     platform: state.platform,
     store,
+    ...state.attribution,
   });
 }
 
@@ -132,6 +160,7 @@ export function initializeDownloadActivity(
       window.__mysentryDownloadActivity = {
         visitId,
         platform,
+        attribution: readDownloadActivityAttribution(),
         arrivalSent: false,
         seenStores: {},
       };
@@ -143,6 +172,7 @@ export function initializeDownloadActivity(
         kind: "arrival",
         visitId: state.visitId,
         platform,
+        ...state.attribution,
         ...(automaticRedirect && platform !== "other"
           ? { autoStore: platform }
           : {}),
@@ -158,6 +188,8 @@ export function buildDownloadActivityBrowserFunctions(): string {
   return [
     downloadActivityAllowed,
     createDownloadVisitId,
+    normalizeDownloadActivityUtmValue,
+    readDownloadActivityAttribution,
     sendDownloadActivityPacket,
     recordFirstPartyDownloadStoreClick,
     handleDownloadActivityClick,

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { trpc } from "@/lib/trpc";
 import { Button } from "@/components/ui/button";
+import DownloadAttribution from "./DownloadAttribution";
 import {
   Link2,
   MousePointerClick,
@@ -285,6 +286,7 @@ export default function DownloadActivity() {
               </table>
             </div>
           </section>
+          <DownloadAttribution summary={data.attribution} />
           <details className="rounded-2xl border border-slate-200 bg-white p-5">
             <summary className="cursor-pointer font-semibold text-[#004f7b]">
               Daily counts and CSV export
@@ -348,8 +350,10 @@ export default function DownloadActivity() {
             {data.startedAt
               ? `First recorded activity: ${new Date(data.startedAt).toLocaleString()}. `
               : "No activity has been recorded yet. "}
-            Tracking stores no IP addresses, names, email addresses, cookies, or
-            persistent visitor IDs. Privacy opt-outs and recognized automated
+            Tracking stores navigation-scoped events, device/store categories and
+            the three campaign tags. Do not put personal information in UTM values.
+            No IP addresses, full URLs, referrers, cookies or persistent visitor
+            IDs are collected. Privacy opt-outs and recognized automated
             requests are excluded. Blocked or undelivered requests may be
             missed. Store clicks are counted once per navigation per store, so
             clicking multiple stores can count more than one action for a visit.
